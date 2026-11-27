@@ -361,7 +361,7 @@ function applyText(languageData) {
   // Testimonials
   var titleTestimonials = document.querySelector("#titleTestimonials");
   if (titleTestimonials) titleTestimonials.textContent = languageData.titleTestimonials;
-  for (var t = 1; t <= 5; t++) {
+  for (var t = 1; t <= 6; t++) {
     var tText = document.querySelector("#testimonial" + t + "Text");
     if (tText) tText.textContent = languageData["testimonial" + t + "Text"];
     var tAuthor = document.querySelector("#testimonial" + t + "Author");

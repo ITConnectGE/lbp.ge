@@ -1448,7 +1448,7 @@ section {
 
 .post-row-media {
   position: relative;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 1200 / 630; /* matches the 1200x630 article banners */
   overflow: hidden;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
@@ -1647,7 +1647,7 @@ section {
 
 .post-card-media {
   position: relative;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 1200 / 630; /* matches the 1200x630 article banners */
   background: var(--color-bg-alt);
   overflow: hidden;
 }
@@ -1867,7 +1867,7 @@ section {
 
 .article-hero img {
   width: 100%;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 1200 / 630; /* matches the 1200x630 article banners */
   object-fit: cover;
   display: block;
 }
