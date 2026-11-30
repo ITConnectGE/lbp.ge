@@ -7,62 +7,74 @@ window.BLOG_CATEGORIES = [
   {
     "key": "corporate",
     "ka": "კორპორაციული სამართალი",
-    "en": "Corporate"
+    "en": "Corporate",
+    "ru": "Корпоративное право"
   },
   {
     "key": "tax",
     "ka": "საგადასახადო",
-    "en": "Tax"
+    "en": "Tax",
+    "ru": "Налоги"
   },
   {
     "key": "labour",
     "ka": "შრომითი სამართალი",
-    "en": "Employment"
+    "en": "Employment",
+    "ru": "Трудовое право"
   },
   {
     "key": "disputes",
     "ka": "დავები და აღსრულება",
-    "en": "Disputes"
+    "en": "Disputes",
+    "ru": "Споры и исполнение"
   },
   {
     "key": "crypto",
     "ka": "კრიპტო და ვირტ. აქტივები",
-    "en": "Crypto"
+    "en": "Crypto",
+    "ru": "Криптоактивы"
   },
   {
     "key": "criminal",
     "ka": "სისხლის სამართალი",
-    "en": "Criminal"
+    "en": "Criminal",
+    "ru": "Уголовное право"
   },
   {
     "key": "ip",
     "ka": "ინტელექტუალური საკუთრება",
-    "en": "IP"
+    "en": "IP",
+    "ru": "Интеллектуальная собственность"
   },
   {
     "key": "it",
     "ka": "IT და მონაცემთა დაცვა",
-    "en": "IT & Data"
+    "en": "IT & Data",
+    "ru": "IT и защита данных"
   },
   {
     "key": "permits",
     "ka": "ნებართვები და ლიცენზიები",
-    "en": "Permits & Licensing"
+    "en": "Permits & Licensing",
+    "ru": "Разрешения и лицензии"
   },
   {
     "key": "agri",
     "ka": "სამეურნეო სამართალი",
-    "en": "Agricultural"
+    "en": "Agricultural",
+    "ru": "Аграрное право"
   },
   {
     "key": "health",
     "ka": "სამედიცინო სამართალი",
-    "en": "Medical"
+    "en": "Medical",
+    "ru": "Медицинское право"
   },
   {
     "key": "sport",
     "ka": "სპორტის სამართალი",
-    "en": "Sport"
+    "en": "Sport",
+    "ru": "Спортивное право"
   }
 ];
 
@@ -85,6 +97,12 @@ window.BLOG_POSTS = [
       "subtitle": "What Sanctions Threaten Businesses",
       "excerpt": "A late declaration, an incorrectly selected commodity code, an inaccuracy in an accompanying document, this is often considered a simple technical mistake.",
       "author": ""
+    },
+    "ru": {
+      "title": "Нарушение таможенных правил при импорте",
+      "subtitle": "Какие санкции грозят бизнесу",
+      "excerpt": "Задержанная декларация, неправильно выбранный товарный код, неточность в сопроводительном документе, это часто считается простой технической ошибкой.",
+      "author": ""
     }
   },
   {
@@ -104,6 +122,12 @@ window.BLOG_POSTS = [
       "title": "Pharmaceutical Product Registration in Georgia",
       "subtitle": "How Long Does the Process Take",
       "excerpt": "One of the main and most important questions a pharmaceutical company asks when entering the Georgian market is how long registration will take and when it can enter the…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Регистрация фармацевтической продукции в Грузии",
+      "subtitle": "Сколько длится процесс",
+      "excerpt": "Один из главных и важнейших вопросов, который задаёт фармацевтическая компания при выходе на рынок Грузии, это то, сколько продлится регистрация и когда она сможет выйти на…",
       "author": ""
     }
   },
@@ -125,6 +149,12 @@ window.BLOG_POSTS = [
       "subtitle": "Tax Benefits and Conditions",
       "excerpt": "Since 2008, territories have been operating in Georgia where ordinary tax rules practically no longer apply.",
       "author": ""
+    },
+    "ru": {
+      "title": "Свободные индустриальные зоны в Грузии",
+      "subtitle": "Налоговые льготы и условия",
+      "excerpt": "С 2008 года в Грузии действуют территории, где обычные налоговые правила практически больше не действуют.",
+      "author": ""
     }
   },
   {
@@ -144,6 +174,12 @@ window.BLOG_POSTS = [
       "title": "Gambling Business Regulation in Georgia",
       "subtitle": "Who Gets a License and Under What Conditions",
       "excerpt": "Anyone thinking about opening a casino or a slot machine salon in Georgia will first encounter one law the Law of Georgia \"On the Arrangement of Lotteries, Gambling and…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Регулирование игорного бизнеса в Грузии",
+      "subtitle": "Кто получает лицензию и на каких условиях",
+      "excerpt": "Тот, кто задумывается об открытии казино или салона игровых автоматов в Грузии, в первую очередь столкнётся с одним законом Законом Грузии \"Об организации лотерей, азартных и…",
       "author": ""
     }
   },
@@ -165,6 +201,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "A foreign court's judgment, even if it has entered into legal force, does not enforce itself in Georgia.",
       "author": ""
+    },
+    "ru": {
+      "title": "Признание и исполнение решений иностранных судов в Грузии",
+      "subtitle": "",
+      "excerpt": "Решение иностранного суда, даже вступившее в законную силу, само по себе ничего не исполняет в Грузии.",
+      "author": ""
     }
   },
   {
@@ -184,6 +226,12 @@ window.BLOG_POSTS = [
       "title": "Co-Authorship Disputes in Creative Projects",
       "subtitle": "Who Owns the Final Product",
       "excerpt": "A group of people writes a song together, shoots a short film, creates a brand's visual identity, or works on a book.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Спор о соавторстве в творческих проектах",
+      "subtitle": "Кому принадлежит конечный продукт",
+      "excerpt": "Группа людей вместе пишет песню, снимает короткометражный фильм, создаёт визуальный образ бренда или работает над книгой.",
       "author": ""
     }
   },
@@ -205,6 +253,12 @@ window.BLOG_POSTS = [
       "subtitle": "What Fines a Business Faces",
       "excerpt": "The factory is running, smoke is rising, the machinery in the night shift is making noise at full volume, and the neighboring district has been writing complaints for months…",
       "author": ""
+    },
+    "ru": {
+      "title": "Нарушение норм шума, эмиссии и охраны окружающей среды на предприятии",
+      "subtitle": "Какие штрафы грозят бизнесу",
+      "excerpt": "Завод работает, поднимается дым, в ночную смену агрегат шумит на полную мощность, а соседний квартал уже месяцами пишет жалобы.",
+      "author": ""
     }
   },
   {
@@ -224,6 +278,12 @@ window.BLOG_POSTS = [
       "title": "Online Influencer and Brand Dispute",
       "subtitle": "Consequences of Breaching an Advertising Contract",
       "excerpt": "The brand pays the influencer to advertise a product, and the influencer does not publish the post, publishes it late, or publishes something different from what was agreed…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Спор онлайн-инфлюенсера и бренда",
+      "subtitle": "Последствия нарушения рекламного контракта",
+      "excerpt": "Бренд платит инфлюенсеру за рекламу продукта, а инфлюенсер не публикует пост, публикует его с опозданием или иначе, чем было согласовано, или наоборот: контент уже…",
       "author": ""
     }
   },
@@ -245,6 +305,12 @@ window.BLOG_POSTS = [
       "subtitle": "Two Different Mechanisms",
       "excerpt": "Two entrepreneurs open businesses in the same week: one a small brewery, the other a supermarket that, among other goods, will also sell wine and cigarettes.",
       "author": ""
+    },
+    "ru": {
+      "title": "Алкоголь и табак в Грузии",
+      "subtitle": "Два разных механизма",
+      "excerpt": "Два предпринимателя открывают бизнес на одной и той же неделе: один, небольшую пивоварню, другой, супермаркет, где, наряду с другими товарами, будет продавать вино и сигареты.",
+      "author": ""
     }
   },
   {
@@ -264,6 +330,12 @@ window.BLOG_POSTS = [
       "title": "Challenging the Results of Public Procurement",
       "subtitle": "What Options Does a Losing Bidder Have",
       "excerpt": "A company spent months preparing for a state tender and met every requirement, but another company won, and under circumstances that cast doubt on the integrity of the…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Обжалование результатов государственных закупок",
+      "subtitle": "Какой путь есть у проигравшего претендента",
+      "excerpt": "Компания месяцами готовилась к государственному тендеру, соответствовала всем требованиям, но победила другая компания, причём при обстоятельствах, которые ставят под…",
       "author": ""
     }
   },
@@ -285,6 +357,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "A cyberattack is both a technical and a legal problem for a company.",
       "author": ""
+    },
+    "ru": {
+      "title": "Кибератака и утечка данных",
+      "subtitle": "Какие обязанности есть у компании",
+      "excerpt": "Кибератака для компании является одновременно технической и юридической проблемой.",
+      "author": ""
     }
   },
   {
@@ -304,6 +382,12 @@ window.BLOG_POSTS = [
       "title": "Legal Regulation of Telemedicine in Georgia",
       "subtitle": "",
       "excerpt": "Online consultations with doctors, remote discussions of test results, or consultations between a regional doctor and a specialist in Tbilisi have already become common…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Правовое регулирование телемедицины в Грузии",
+      "subtitle": "",
+      "excerpt": "Онлайн-консультации с врачами, дистанционное обсуждение результатов анализов или консультации между региональным врачом и специалистом из Тбилиси уже стали обычной практикой.",
       "author": ""
     }
   },
@@ -325,6 +409,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Time often decides a sports dispute: the season ends, the transfer window closes, an athlete’s age limits a career.",
       "author": ""
+    },
+    "ru": {
+      "title": "Спортивный арбитраж (CAS): почему его выбирают и как подаётся жалоба",
+      "subtitle": "",
+      "excerpt": "Спортивный спор часто решает время: сезон заканчивается, трансферное окно закрывается, возраст спортсмена ограничивает карьеру.",
+      "author": ""
     }
   },
   {
@@ -344,6 +434,12 @@ window.BLOG_POSTS = [
       "title": "ADHD Medications and the Rules for Bringing Them into Georgia from Abroad",
       "subtitle": "",
       "excerpt": "Some medications used to treat ADHD, or attention deficit hyperactivity disorder, are subject to special legal control in Georgia.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Препараты для лечения СДВГ и правила их ввоза в Грузию из-за границы",
+      "subtitle": "",
+      "excerpt": "Некоторые препараты, используемые для лечения СДВГ, то есть синдрома дефицита внимания и гиперактивности, в Грузии подпадают под специальный правовой контроль.",
       "author": ""
     }
   },
@@ -365,6 +461,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Being accused of a drug-related offence does not automatically mean that a person is guilty.",
       "author": ""
+    },
+    "ru": {
+      "title": "Права обвиняемого в совершении наркопреступления на стадии расследования",
+      "subtitle": "",
+      "excerpt": "Обвинение в совершении наркопреступления автоматически не означает, что лицо виновно.",
+      "author": ""
     }
   },
   {
@@ -384,6 +486,12 @@ window.BLOG_POSTS = [
       "title": "When Is a Medicine Considered a Narcotic Drug Under Georgian Legislation?",
       "subtitle": "",
       "excerpt": "The therapeutic purpose of a medicine does not in itself mean that the rules on the circulation of narcotic or psychotropic substances do not apply to it.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Когда лекарственное средство считается наркотическим средством по законодательству Грузии?",
+      "subtitle": "",
+      "excerpt": "Лечебное назначение лекарственного средства само по себе не означает, что на него не распространяются правила оборота наркотических или психотропных веществ.",
       "author": ""
     }
   },
@@ -405,6 +513,12 @@ window.BLOG_POSTS = [
       "subtitle": "What Risk Exists",
       "excerpt": "Some medications in Georgia are subject to special control, and their use is governed by rules different from those applicable to ordinary medications.",
       "author": ""
+    },
+    "ru": {
+      "title": "Употребление психотропного препарата без назначения врача",
+      "subtitle": "Какой существует риск",
+      "excerpt": "Некоторые лекарственные препараты в Грузии подлежат специальному контролю, и их использование регулируется правилами, отличающимися от правил, применяемых к обычным…",
+      "author": ""
     }
   },
   {
@@ -424,6 +538,12 @@ window.BLOG_POSTS = [
       "title": "Legal Conditions for Receiving State Subsidies for Farming Activities",
       "subtitle": "",
       "excerpt": "Farmers often talk about state subsidies, but the current program formally provides co-financing.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Юридические условия получения государственной субсидии для фермерской деятельности",
+      "subtitle": "",
+      "excerpt": "Фермеры часто говорят о государственной субсидии, однако действующая программа формально предусматривает софинансирование.",
       "author": ""
     }
   },
@@ -445,6 +565,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Deals at the grape harvest are often made orally: the grower promises to supply grapes, and the winemaker promises a price and a payment deadline.",
       "author": ""
+    },
+    "ru": {
+      "title": "Особенности договоров поставки в виноделии",
+      "subtitle": "",
+      "excerpt": "Сделки во время сбора винограда часто заключаются устно: виноградарь обещает поставить виноград, а винодел обещает цену и срок оплаты.",
+      "author": ""
     }
   },
   {
@@ -464,6 +590,12 @@ window.BLOG_POSTS = [
       "title": "Irrigation Water Use Rights and Neighbor Disputes",
       "subtitle": "",
       "excerpt": "The distribution of irrigation water is often a source of tension between neighboring farmers, particularly during drought periods when water quantity is limited.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Право пользования оросительной водой и соседские споры",
+      "subtitle": "",
+      "excerpt": "Распределение оросительной воды часто становится источником напряжённости между соседними фермерами, особенно в засушливый период, когда количество воды ограничено.",
       "author": ""
     }
   },
@@ -485,6 +617,12 @@ window.BLOG_POSTS = [
       "subtitle": "How the Law Protects Farmers from Climate Risks",
       "excerpt": "Climate risks pose an annual challenge for Georgian agriculture. Hail, flooding, or storms can destroy an entire harvest in a single season.",
       "author": ""
+    },
+    "ru": {
+      "title": "Агрострахование",
+      "subtitle": "Как закон защищает фермера от климатических рисков",
+      "excerpt": "Климатические риски представляют собой ежегодный вызов для грузинского сельского хозяйства.",
+      "author": ""
     }
   },
   {
@@ -504,6 +642,12 @@ window.BLOG_POSTS = [
       "title": "Certification of Eco-Farming (Organic Products)",
       "subtitle": "What the Law Requires",
       "excerpt": "For consumers, the label “bio”, “eco” or “organic” means that a product has been made under special rules.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Сертификация экохозяйств (органической продукции)",
+      "subtitle": "Что требует закон",
+      "excerpt": "Для потребителя надпись «био», «эко» или «органический» означает, что продукт произведён по особым правилам.",
       "author": ""
     }
   },
@@ -525,6 +669,12 @@ window.BLOG_POSTS = [
       "subtitle": "Stages and Deadlines",
       "excerpt": "Extracting sand and gravel, mineral water or other minerals without a license is not allowed.",
       "author": ""
+    },
+    "ru": {
+      "title": "Лицензия на добычу полезных ископаемых",
+      "subtitle": "Этапы и сроки",
+      "excerpt": "Добывать песок и гравий, минеральную воду или другие полезные ископаемые без лицензии нельзя.",
+      "author": ""
     }
   },
   {
@@ -544,6 +694,12 @@ window.BLOG_POSTS = [
       "title": "Forest Resource Use Permit in Georgia",
       "subtitle": "Who Needs It and How to Obtain It",
       "excerpt": "Cutting firewood, gathering mushrooms or medicinal plants, setting up a temporary apiary, building a tourist facility in the forest: all of these are forest use, but the law…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Разрешение на пользование лесными ресурсами в Грузии",
+      "subtitle": "Кому оно нужно и как его получить",
+      "excerpt": "Рубка дров, сбор грибов или лекарственных растений, устройство временной пасеки, строительство туристического объекта в лесу: всё это лесопользование, но закон оценивает эти…",
       "author": ""
     }
   },
@@ -565,6 +721,12 @@ window.BLOG_POSTS = [
       "subtitle": "Using Hydropower Plants as an Example",
       "excerpt": "A hydropower plant (HPP) project cannot exist without water, and in Georgia water is the property of the state.",
       "author": ""
+    },
+    "ru": {
+      "title": "Разрешение на пользование водными ресурсами",
+      "subtitle": "На примере гидроэлектростанций",
+      "excerpt": "Проект гидроэлектростанции (ГЭС) невозможен без воды, а в Грузии вода является собственностью государства.",
+      "author": ""
     }
   },
   {
@@ -584,6 +746,12 @@ window.BLOG_POSTS = [
       "title": "Arbitration and International Dispute Resolution in Business in Georgia",
       "subtitle": "",
       "excerpt": "In business agreements, parties are increasingly choosing arbitration, an alternative method of dispute resolution over court proceedings, especially in international…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Арбитраж и разрешение международных споров в бизнесе в Грузии",
+      "subtitle": "",
+      "excerpt": "В деловых договорах стороны всё чаще выбирают альтернативный способ разрешения споров,арбитраж —-вместо судебного разбирательства, особенно в международных сделках, где…",
       "author": ""
     }
   },
@@ -605,6 +773,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Selling a business is, in most cases, not a simple procedure - the questions raised during this process are often more complex than agreeing on a price.",
       "author": ""
+    },
+    "ru": {
+      "title": "Продажа или передача бизнеса в Грузии",
+      "subtitle": "",
+      "excerpt": "Продажа бизнеса в большинстве случаев не является простой процедурой - вопросы, возникающие в ходе этого процесса, зачастую сложнее, чем согласование цены.",
+      "author": ""
     }
   },
   {
@@ -624,6 +798,12 @@ window.BLOG_POSTS = [
       "title": "Business Liquidation in Georgia",
       "subtitle": "What Closing a Company Actually Means",
       "excerpt": "Imagine your LLC's business is no longer profitable, or you're simply moving on to another project – and you want the company to \"just close.\"",
+      "author": ""
+    },
+    "ru": {
+      "title": "Ликвидация бизнеса в Грузии",
+      "subtitle": "Что на самом деле означает закрытие компании",
+      "excerpt": "Представьте, что деятельность вашего ООО больше не приносит прибыли, или вы просто переходите к другому проекту - и хотите, чтобы компания «просто закрылась».",
       "author": ""
     }
   },
@@ -645,6 +825,12 @@ window.BLOG_POSTS = [
       "subtitle": "What and When Do You Need to Pay?",
       "excerpt": "When starting a business, taxes are often the last thing on the list. First the idea, then clients, then sales - and taxes?",
       "author": ""
+    },
+    "ru": {
+      "title": "Налоговые обязательства бизнеса в Грузии",
+      "subtitle": "Что и когда нужно платить?",
+      "excerpt": "Когда начинаешь бизнес, налоги чаще всего стоят в конце списка. Сначала идея, потом клиенты, потом продажи - а налоги?",
+      "author": ""
     }
   },
   {
@@ -664,6 +850,12 @@ window.BLOG_POSTS = [
       "title": "Business Subsidies and State Support",
       "subtitle": "How to Access Them",
       "excerpt": "State support often seems like something distant and bureaucratic.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Субсидии для бизнеса и государственная поддержка",
+      "subtitle": "Как их получить",
+      "excerpt": "Государственная поддержка часто кажется чем-то далёким и бюрократическим.",
       "author": ""
     }
   },
@@ -685,6 +877,12 @@ window.BLOG_POSTS = [
       "subtitle": "Requirements and Terms",
       "excerpt": "For a foreign investor starting a business in Georgia, one of the first practical issues is arranging a residence permit.",
       "author": ""
+    },
+    "ru": {
+      "title": "Разрешение на проживание для инвесторов в Грузии",
+      "subtitle": "Требования и сроки",
+      "excerpt": "Для иностранного инвестора, начинающего бизнес в Грузии, одним из первых практических вопросов является именно урегулирование разрешения на проживание.",
+      "author": ""
     }
   },
   {
@@ -704,6 +902,12 @@ window.BLOG_POSTS = [
       "title": "Exporting to the EU",
       "subtitle": "What Certificates and Rules Are Required",
       "excerpt": "Imagine everything has been decided, the contract is signed, the buyer is waiting, the shipment is almost ready — and only at the last moment it turns out that the product is…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Экспорт в Европейский союз",
+      "subtitle": "Какие сертификаты и правила необходимы",
+      "excerpt": "Представьте, что всё уже решено, договор подписан, покупатель ждёт, груз почти готов - и только в последний момент выясняется, что продукции не хватает ветеринарного…",
       "author": ""
     }
   },
@@ -725,6 +929,12 @@ window.BLOG_POSTS = [
       "subtitle": "Tax Benefits and What Investors Should Know",
       "excerpt": "For years, Georgia has remained one of the most attractive jurisdictions for technology and digital asset businesses.",
       "author": ""
+    },
+    "ru": {
+      "title": "Регистрация предприятия в виртуальной зоне (IT/Tech/VASP) в Грузии",
+      "subtitle": "Налоговые льготы и то, что должен знать инвестор",
+      "excerpt": "Грузия годами остаётся одной из наиболее привлекательных юрисдикций для технологического бизнеса и бизнеса в сфере цифровых активов.",
+      "author": ""
     }
   },
   {
@@ -744,6 +954,12 @@ window.BLOG_POSTS = [
       "title": "Fraud or Dishonest Partner?",
       "subtitle": "Criteria for Criminal Assessment of Business Transactions in Georgia",
       "excerpt": "Your partner did not repay the debt. The supplier did not deliver the goods.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Мошенничество или недобросовестный партнер?",
+      "subtitle": "Критерии уголовно-правовой оценки бизнес-сделок в Грузии",
+      "excerpt": "Партнер не вернул долг. Поставщик не отгрузил товар.",
       "author": ""
     }
   },
@@ -765,6 +981,12 @@ window.BLOG_POSTS = [
       "subtitle": "Customs, Documents and Costs",
       "excerpt": "There are cases where cargo is already on its way to Georgia and the importer only then finds out that some document is missing, or didn't even know that a special permit was…",
       "author": ""
+    },
+    "ru": {
+      "title": "Начало импорта в Грузию",
+      "subtitle": "Таможня, документы и расходы",
+      "excerpt": "Бывают случаи, когда груз уже находится в пути в Грузию, а импортёр только тогда узнаёт, что не хватает какого-то документа, или вовсе не знал, что для его конкретного товара…",
+      "author": ""
     }
   },
   {
@@ -784,6 +1006,12 @@ window.BLOG_POSTS = [
       "title": "Cryptocurrency in Business",
       "subtitle": "Legal Regulations in Georgia",
       "excerpt": "It is often said that cryptocurrency is unregulated in Georgia. This has not been true for more than three years now.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Криптовалюта в бизнесе",
+      "subtitle": "Правовое регулирование в Грузии",
+      "excerpt": "Часто можно услышать мнение, что криптовалюта в Грузии никак не регулируется. Это утверждение не соответствует действительности уже более трёх лет.",
       "author": ""
     }
   },
@@ -805,6 +1033,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Alongside bank loans, microfinance organizations (MFOs) occupy an important place in Georgia's financial sector as an alternative credit channel, particularly accessible to…",
       "author": ""
+    },
+    "ru": {
+      "title": "Микрофинансовые организации и кредиты в Грузии",
+      "subtitle": "",
+      "excerpt": "Наряду с банковскими кредитами важное место в финансовом секторе Грузии занимают микрофинансовые организации (МФО) - альтернативный кредитный канал, особенно доступный малому…",
+      "author": ""
     }
   },
   {
@@ -824,6 +1058,12 @@ window.BLOG_POSTS = [
       "title": "Legal Requirements for Online Stores in Georgia",
       "subtitle": "",
       "excerpt": "For a long time, Georgia had no special law governing online trade: businesses operated under general civil law and consumer rights norms, which in practice left many open…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Правовые требования к онлайн-магазинам в Грузии",
+      "subtitle": "",
+      "excerpt": "В течение долгого времени в Грузии не было специального закона, регулирующего онлайн-торговлю: бизнес работал на основании общих норм гражданского права и защиты прав…",
       "author": ""
     }
   },
@@ -845,6 +1085,12 @@ window.BLOG_POSTS = [
       "subtitle": "GDPR-Like Rules",
       "excerpt": "The Association Agreement with the European Union imposed a lot of obligations on Georgia, but one of the most practical consequences for business was the update to the…",
       "author": ""
+    },
+    "ru": {
+      "title": "Защита персональных данных в Грузии",
+      "subtitle": "Правила, похожие на GDPR",
+      "excerpt": "Соглашение об ассоциации с Евросоюзом наложило на Грузию немало обязательств, но одним из самых практичных последствий для бизнеса стало обновление закона о защите…",
+      "author": ""
     }
   },
   {
@@ -864,6 +1110,12 @@ window.BLOG_POSTS = [
       "title": "How to Protect Your Brand, Logo, and Name in Georgia",
       "subtitle": "",
       "excerpt": "Imagine this: you spend years building a brand, investing time, money, and reputation, and one day a competitor appears on the market with the exact same name or logo.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Как защитить ваш бренд, логотип и название в Грузии",
+      "subtitle": "",
+      "excerpt": "Представьте себе: годами вы создавали бренд, вкладывали время, деньги, репутацию, и в один день конкурент появляется на рынке точно с таким же названием или логотипом.",
       "author": ""
     }
   },
@@ -885,6 +1137,12 @@ window.BLOG_POSTS = [
       "subtitle": "Where the Line Runs Between a Commercial Dispute and a Crime",
       "excerpt": "A director made a risky decision, the company suffered a loss, and a partner is threatening to go to the police.",
       "author": ""
+    },
+    "ru": {
+      "title": "Уголовная ответственность директора в бизнесе",
+      "subtitle": "Где проходит граница между коммерческим спором и преступлением",
+      "excerpt": "Директор принял рискованное решение, компания понесла убытки, а партнер угрожает обратиться в полицию.",
+      "author": ""
     }
   },
   {
@@ -904,6 +1162,12 @@ window.BLOG_POSTS = [
       "title": "Foreign Company Branch vs Subsidiary",
       "subtitle": "Registration in Georgia",
       "excerpt": "Imagine a foreign company deciding to enter the Georgian market.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Филиал иностранной компании или дочернее предприятие",
+      "subtitle": "Регистрация в Грузии",
+      "excerpt": "Представьте, что иностранная компания решила выйти на рынок Грузии. Скорее всего, первый вопрос, который возникает: открыть филиал или учредить независимую дочернюю компанию?",
       "author": ""
     }
   },
@@ -925,6 +1189,12 @@ window.BLOG_POSTS = [
       "subtitle": "Legal Framework",
       "excerpt": "Imagine wanting to open your own chain of cafés or beauty salons - not just one location, but several across different cities, run by someone else's hands and someone else's…",
       "author": ""
+    },
+    "ru": {
+      "title": "Франчайзинговое соглашение в Грузии",
+      "subtitle": "Правовая основа",
+      "excerpt": "Представьте, что вы хотите открыть собственную сеть кафе или салонов красоты - не одну точку, а несколько в разных городах, управляемых чужими руками и за чужой счет.",
+      "author": ""
     }
   },
   {
@@ -944,6 +1214,12 @@ window.BLOG_POSTS = [
       "title": "Transfer of a Share in an LLC",
       "subtitle": "Procedure and Stipulations in the Agreement",
       "excerpt": "There is a view that selling a share in an LLC is almost as bureaucratic a process as transferring real estate — that the consent of the other partners is required, that one…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Передача доли в ООО",
+      "subtitle": "Процедура и оговорки в договоре",
+      "excerpt": "Бытует мнение, что продажа доли в ООО - процесс почти такой же бюрократический, как отчуждение недвижимости: требуется согласие остальных партнёров, беготня к нотариусу и так…",
       "author": ""
     }
   },
@@ -965,6 +1241,12 @@ window.BLOG_POSTS = [
       "subtitle": "Can Electronic Correspondence Become the Basis for an Obligation?",
       "excerpt": "A price and deadline agreed over WhatsApp or email can be treated by a Georgian court as a binding contract — here is what judges actually look at.",
       "author": ""
+    },
+    "ru": {
+      "title": "Никто не подписывал договор",
+      "subtitle": "Может ли электронная переписка стать основанием возникновения обязательства?",
+      "excerpt": "Представьте ситуацию: две стороны договариваются о цене, сроках и условиях поставки.",
+      "author": ""
     }
   },
   {
@@ -984,6 +1266,12 @@ window.BLOG_POSTS = [
       "title": "Cryptocurrency Exchange Loses Its License",
       "subtitle": "Who Is Liable for Users' Lost Assets in Georgia",
       "excerpt": "The National Bank revokes a platform's registration and the account goes dark. What legal mechanisms actually remain available to the user.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Криптовалютная биржа лишилась лицензии",
+      "subtitle": "Кто несет ответственность за утраченные активы пользователей в Грузии",
+      "excerpt": "Предположим ситуацию, при которой ваши криптоактивы годами хранились на бирже, зарегистрированной в Тбилиси, и в один день вы узнаете, что Национальный банк аннулировал…",
       "author": ""
     }
   },
@@ -1005,6 +1293,12 @@ window.BLOG_POSTS = [
       "subtitle": "Procedure and Tax Consequences",
       "excerpt": "Branch or subsidiary LLC — the registration steps, the documents required, and the permanent-establishment tax regime that follows.",
       "author": ""
+    },
+    "ru": {
+      "title": "Регистрация филиала иностранной компании в Грузии",
+      "subtitle": "Процедура и налоговые последствия",
+      "excerpt": "Возьмём для примера немецкую инжиниринговую компанию, которая хочет работать над строительным проектом в Грузии, или турецкую торговую компанию, которой нужно местное…",
+      "author": ""
     }
   },
   {
@@ -1024,6 +1318,12 @@ window.BLOG_POSTS = [
       "title": "A Tax Inspector Is at the Company",
       "subtitle": "What You Do in the First 10 Minutes",
       "excerpt": "Six steps taken in the first minutes that decide how the entire tax procedure will unfold — and what you should never sign on the spot.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Налоговый инспектор в компании",
+      "subtitle": "Что делать в первые 10 минут",
+      "excerpt": "Эту сцену уже знают многие компании, остальные рано или поздно с ней столкнутся: у дверей стоит человек, показывает удостоверение и заявляет, что пришёл из налоговой службы.",
       "author": ""
     }
   },
@@ -1045,6 +1345,12 @@ window.BLOG_POSTS = [
       "subtitle": "Reformed Legislation",
       "excerpt": "What the reformed law offers a company that needs an organised, simultaneous settlement with all of its creditors rather than piecemeal litigation.",
       "author": ""
+    },
+    "ru": {
+      "title": "Процедура несостоятельности (банкротства) в Грузии",
+      "subtitle": "Реформированное законодательство",
+      "excerpt": "Речь идет о компании, которая после пандемии не смогла восстановить оборот, процентов по банковскому кредиту уже не хватает, а поставщики вместо скидок пишут иски.",
+      "author": ""
     }
   },
   {
@@ -1064,6 +1370,12 @@ window.BLOG_POSTS = [
       "title": "An Employee Took the Client Base to a Competitor",
       "subtitle": "Why the Non-Compete Clause Often Doesn't Work",
       "excerpt": "You have a non-compete clause in the contract and it still fails in court — what actually determines whether such a clause holds.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Сотрудник забрал клиентскую базу конкуренту",
+      "subtitle": "Почему пункт о запрете конкуренции часто не работает",
+      "excerpt": "Представьте ситуацию: менеджер по продажам, который проработал у вас три года и знает всю клиентскую базу, завтра переходит в конкурирующую компанию, и половина клиентов…",
       "author": ""
     }
   },
@@ -1085,6 +1397,12 @@ window.BLOG_POSTS = [
       "subtitle": "What Confiscation Means Under Georgian Law",
       "excerpt": "One term, two entirely different actions — and the line where the state's authority over a defendant's property ends.",
       "author": ""
+    },
+    "ru": {
+      "title": "Конфискация имущества в Грузии",
+      "subtitle": "Что означает конфискация по законодательству Грузии",
+      "excerpt": "Говоря об уголовном деле, мы обычно задаем два вопроса - сколько времени человек проведет в тюрьме или какой штраф заплатит.",
+      "author": ""
     }
   },
   {
@@ -1104,6 +1422,12 @@ window.BLOG_POSTS = [
       "title": "Deportation as a Type of Punishment",
       "subtitle": "In Which Cases Will the Court Not Expel a Convicted Foreigner from Georgia",
       "excerpt": "Expulsion after serving a sentence is not automatic — the law sets out specific grounds on which it does not apply at all.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Депортация как вид наказания",
+      "subtitle": "В каких случаях суд не выдворит осужденного иностранца из Грузии",
+      "excerpt": "Ситуация, когда гражданин иностранного государства годами живет в Грузии, у него открыт бизнес, и однажды он оказывается замешан в правонарушении, которое предусматривает…",
       "author": ""
     }
   },
@@ -1125,6 +1449,12 @@ window.BLOG_POSTS = [
       "subtitle": "Trademark, Patent, and Copyright",
       "excerpt": "Three different instruments on three different timelines — and the cheapest mistake to avoid in the Georgian startup environment.",
       "author": ""
+    },
+    "ru": {
+      "title": "Защита интеллектуальной собственности для стартапа",
+      "subtitle": "Товарный знак, патент и авторское право",
+      "excerpt": "Представьте ситуацию: вы два года работаете над стартапом, название и логотип уже узнаваемы, у вас есть клиенты, инвестор проявил интерес, и вдруг вы обнаруживаете, что…",
+      "author": ""
     }
   },
   {
@@ -1144,6 +1474,12 @@ window.BLOG_POSTS = [
       "title": "Termination of the Labor Contract in Georgia",
       "subtitle": "The Employer's Obligations and Risks",
       "excerpt": "The Labor Code sets a closed list of grounds. The most common failure in practice is not the wrong ground, but insufficient justification.",
+      "author": ""
+    },
+    "ru": {
+      "title": "Прекращение трудового договора в Грузии",
+      "subtitle": "Обязанности и риски работодателя",
+      "excerpt": "Представьте ситуацию: вы увольняете сотрудника, думаете, что сделали всё в соответствии с законом, а через год суд обязывает вас восстановить его на работе и выплатить ему…",
       "author": ""
     }
   },
@@ -1165,6 +1501,14 @@ window.BLOG_POSTS = [
       "subtitle": "LLC, Individual Entrepreneur or JSC — which one is appropriate to choose?",
       "excerpt": "LLC, individual entrepreneur or JSC — liability, taxation and governance side by side in one comparison table.",
       "author": "Irakli Tegadze, LBP Law Office"
+    },
+    "ru": {
+      "title": "Основные формы компаний в Грузии",
+      "subtitle": "ООО, индивидуальный предприниматель или другие: какую форму целесообразно выбрать?",
+      "excerpt": "Представьте, что вы начинаете бизнес. У вас есть идея, у вас есть клиенты, возможно, и партнёр.",
+      "author": "Иракли Тегадзе, LBP Law Office",
+      "card": "/img/blog/03-company-forms-ru.png",
+      "hero": "/img/blog/03-company-forms-ru.png"
     }
   },
   {
@@ -1185,6 +1529,14 @@ window.BLOG_POSTS = [
       "subtitle": "Five practical tips",
       "excerpt": "Five practical tips on state fees, powers of attorney, original agreements, and translations.",
       "author": "Tamar Mazanashvili, Associate at LBP Law Office"
+    },
+    "ru": {
+      "title": "Признание и исполнение арбитражных решений",
+      "subtitle": "Пять практических рекомендаций",
+      "excerpt": "Пять практических рекомендаций о государственной пошлине, доверенности, оригинале арбитражного соглашения и переводе документов.",
+      "author": "Тамар Мазанашвили, юрист LBP Law Office",
+      "card": "/img/blog/04-arbitral-award-ru.png",
+      "hero": "/img/blog/04-arbitral-award-ru.png"
     }
   },
   {
@@ -1205,6 +1557,14 @@ window.BLOG_POSTS = [
       "subtitle": "Step-by-step due diligence",
       "excerpt": "Step-by-step due diligence: registration, ownership, financial standing, litigation history.",
       "author": "Tamar Mazanashvili, Associate at LBP Law Office"
+    },
+    "ru": {
+      "title": "Как проверить надежность грузинской компании",
+      "subtitle": "Due diligence шаг за шагом",
+      "excerpt": "Пошаговая проверка контрагента (due diligence): регистрация, структура собственности, финансовое положение, история судебных споров.",
+      "author": "Тамар Мазанашвили, юрист LBP Law Office",
+      "card": "/img/blog/05-due-diligence-ru.png",
+      "hero": "/img/blog/05-due-diligence-ru.png"
     }
   },
   {
@@ -1225,6 +1585,14 @@ window.BLOG_POSTS = [
       "subtitle": "A practical guide for foreign businesses",
       "excerpt": "A practical guide for foreign businesses on recovering debts and obtaining financing in Georgia.",
       "author": "Tamar Mazanashvili, Associate at LBP Law Office"
+    },
+    "ru": {
+      "title": "Взыскание задолженности и бизнес-кредиты",
+      "subtitle": "Практическое руководство для иностранных компаний",
+      "excerpt": "Практическое руководство для иностранных компаний по взысканию задолженности и получению финансирования в Грузии.",
+      "author": "Тамар Мазанашвили, юрист LBP Law Office",
+      "card": "/img/blog/06-debt-recovery-ru.png",
+      "hero": "/img/blog/06-debt-recovery-ru.png"
     }
   },
   {
@@ -1245,6 +1613,14 @@ window.BLOG_POSTS = [
       "subtitle": "Why every business needs one",
       "excerpt": "Why Internal Labor Regulations are essential for every business with employees in Georgia.",
       "author": "Keta Medulashvili, Legal Assistant at LBP"
+    },
+    "ru": {
+      "title": "Правила внутреннего трудового распорядка",
+      "subtitle": "Почему они нужны каждому бизнесу",
+      "excerpt": "Почему правила внутреннего трудового распорядка необходимы каждой компании, имеющей работников в Грузии.",
+      "author": "Кета Медулашвили, помощник юриста LBP",
+      "card": "/img/blog/07-internal-rules-ru.png",
+      "hero": "/img/blog/07-internal-rules-ru.png"
     }
   },
   {
@@ -1265,6 +1641,14 @@ window.BLOG_POSTS = [
       "subtitle": "Regulation and New Practical Challenges",
       "excerpt": "Regulation, licensing, and practical challenges for cryptocurrency service providers under Georgian law.",
       "author": "Mariam Zautashvili, Leading Associate at LBP"
+    },
+    "ru": {
+      "title": "Виртуальные активы в Грузии",
+      "subtitle": "Регулирование и новые практические вызовы",
+      "excerpt": "Регулирование, регистрация и практические вызовы для провайдеров услуг в сфере виртуальных активов по законодательству Грузии.",
+      "author": "Мариам Зауташвили, ведущий юрист LBP",
+      "card": "/img/blog/08-virtual-assets-ru.png",
+      "hero": "/img/blog/08-virtual-assets-ru.png"
     }
   }
 ];

@@ -7,7 +7,7 @@
   if (!list || !window.BLOG_POSTS) return;
 
   var PER_PAGE = 8;
-  var lang = location.pathname.indexOf("/ka") === 0 ? "ka" : "en";
+  var lang = /^\/ru(\/|$)/.test(window.location.pathname) ? "ru" : (window.location.pathname.indexOf("/ka") === 0 ? "ka" : "en");
   var base = "/" + lang + "/blog/";
 
   var T = {
@@ -24,6 +24,20 @@
       reset: "ფილტრის გასუფთავება",
       countOne: "ნაპოვნია 1 პუბლიკაცია",
       countMany: "ნაპოვნია {n} პუბლიკაცია"
+    },
+    ru: {
+      all: "Все",
+      searchLabel: "Поиск по публикациям",
+      clear: "Очистить",
+      min: "мин чтения",
+      more: "Подробнее",
+      prev: "Назад",
+      next: "Далее",
+      emptyTitle: "Ничего не найдено",
+      emptyText: "Попробуйте другое ключевое слово или выберите другую категорию.",
+      reset: "Сбросить фильтры",
+      countOne: "Найдена 1 публикация",
+      countMany: "Найдено публикаций: {n}"
     },
     en: {
       all: "All",
@@ -44,6 +58,8 @@
   var MONTHS = {
     ka: ["იანვარი", "თებერვალი", "მარტი", "აპრილი", "მაისი", "ივნისი",
          "ივლისი", "აგვისტო", "სექტემბერი", "ოქტომბერი", "ნოემბერი", "დეკემბერი"],
+    ru: ["января", "февраля", "марта", "апреля", "мая", "июня",
+         "июля", "августа", "сентября", "октября", "ноября", "декабря"],
     en: ["January", "February", "March", "April", "May", "June",
          "July", "August", "September", "October", "November", "December"]
   }[lang];
@@ -107,7 +123,7 @@
   function rowHTML(p) {
     return '<a class="post-row" href="' + base + p.slug + '/">' +
       '<div class="post-row-media">' +
-        '<img src="' + p.card + '" alt="' + esc(p[lang].title) + '" loading="lazy" />' +
+        '<img src="' + (p[lang].card || p.card) + '" alt="' + esc(p[lang].title) + '" loading="lazy" />' +
       "</div>" +
       '<div class="post-row-body">' +
         '<div class="post-kicker">' +

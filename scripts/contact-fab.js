@@ -5,7 +5,7 @@
 (function () {
   if (document.querySelector(".contact-fab")) return;
 
-  var lang = window.location.pathname.indexOf("/ka") === 0 ? "ka" : "en";
+  var lang = /^\/ru(\/|$)/.test(window.location.pathname) ? "ru" : (window.location.pathname.indexOf("/ka") === 0 ? "ka" : "en");
 
   var T = {
     ka: {
@@ -16,6 +16,15 @@
       telegram: "Telegram",
       signal: "Signal",
       email: "მოგვწერეთ"
+    },
+    ru: {
+      open: "Свяжитесь с нами",
+      close: "Закрыть",
+      phone: "Позвоните нам",
+      whatsapp: "WhatsApp",
+      telegram: "Telegram",
+      signal: "Signal",
+      email: "Напишите нам"
     },
     en: {
       open: "Contact us",

@@ -3,7 +3,7 @@
 
   if (localStorage.getItem("cookie-consent")) return;
 
-  var lang = window.location.pathname.startsWith("/ka") ? "ka" : "en";
+  var lang = /^\/ru(\/|$)/.test(window.location.pathname) ? "ru" : (window.location.pathname.indexOf("/ka") === 0 ? "ka" : "en");
 
   var t = {
     en: {
@@ -18,6 +18,19 @@
       analytics: "Analytics",
       analyticsDesc: "Google Analytics — helps us understand how visitors use the site.",
       save: "Save Preferences"
+    },
+    ru: {
+      title: "Настройки cookie",
+      text: 'Мы используем файлы cookie, чтобы сделать работу с сайтом удобнее и анализировать посещаемость с помощью Google Analytics. Выберите настройки ниже. <a href="/' + lang + '/cookie-policy/" style="color:rgba(201,167,108,.9);text-decoration:underline">Подробнее</a>',
+      accept: "Принять все",
+      reject: "Отклонить все",
+      manage: "Настроить",
+      necessary: "Необходимые",
+      necessaryBadge: "Всегда включены",
+      necessaryDesc: "Нужны для корректной работы сайта.",
+      analytics: "Аналитические",
+      analyticsDesc: "Google Analytics помогает нам понять, как посетители используют сайт.",
+      save: "Сохранить настройки"
     },
     ka: {
       title: "ქუქი-ფაილების პარამეტრები",

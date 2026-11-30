@@ -6,7 +6,7 @@
   var article = document.querySelector(".article[data-slug]");
   if (!article) return;
 
-  var lang = location.pathname.indexOf("/ka") === 0 ? "ka" : "en";
+  var lang = /^\/ru(\/|$)/.test(window.location.pathname) ? "ru" : (window.location.pathname.indexOf("/ka") === 0 ? "ka" : "en");
   var base = "/" + lang + "/blog/";
 
   var T = {
@@ -16,6 +16,13 @@
       prev: "წინა სტატია",
       next: "შემდეგი სტატია",
       min: "წთ"
+    },
+    ru: {
+      related: "Похожие публикации",
+      all: "Все публикации",
+      prev: "Предыдущая статья",
+      next: "Следующая статья",
+      min: "мин"
     },
     en: {
       related: "Related publications",
@@ -29,6 +36,8 @@
   var MONTHS = {
     ka: ["იანვარი", "თებერვალი", "მარტი", "აპრილი", "მაისი", "ივნისი",
          "ივლისი", "აგვისტო", "სექტემბერი", "ოქტომბერი", "ნოემბერი", "დეკემბერი"],
+    ru: ["января", "февраля", "марта", "апреля", "мая", "июня",
+         "июля", "августа", "сентября", "октября", "ноября", "декабря"],
     en: ["January", "February", "March", "April", "May", "June",
          "July", "August", "September", "October", "November", "December"]
   }[lang];
@@ -91,7 +100,7 @@
       '<div class="related-grid">' + picks.map(function (p) {
         return '<a class="post-card" href="' + base + p.slug + '/">' +
           '<div class="post-card-media">' +
-            '<img src="' + p.card + '" alt="' + esc(p[lang].title) + '" loading="lazy" />' +
+            '<img src="' + (p[lang].card || p.card) + '" alt="' + esc(p[lang].title) + '" loading="lazy" />' +
             '<span class="post-badge">' + esc(catLabel(p.cat)) + "</span>" +
           "</div>" +
           '<div class="post-card-body"><h3>' + esc(p[lang].title) + "</h3>" +

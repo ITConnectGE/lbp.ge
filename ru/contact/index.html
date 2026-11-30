@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Контакты LBP - Legal & Business Partners, Тбилиси, Грузия. Свяжитесь с нашей командой юристов по электронной почте, по телефону или посетите наш офис в Axis Towers." />
+    <meta name="keywords" content="контакты LBP, юридическая фирма Тбилиси контакты, юридическая консультация Грузия, LBP email, телефон LBP" />
+    <link rel="canonical" href="https://lbp.ge/ru/contact/" />
+    <link rel="alternate" hreflang="en" href="https://lbp.ge/en/contact/" />
+    <link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/contact/" />
+    <link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/contact/" />
+    <link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/contact/" />
+    <!-- Open Graph -->
+    <meta property="og:title" content="Контакты LBP - Legal & Business Partners" />
+    <meta property="og:description" content="Свяжитесь с юридической фирмой LBP в Тбилиси, Грузия: по электронной почте, по телефону или в нашем офисе в Axis Towers." />
+    <meta property="og:image" content="https://img/iconi.png" />
+    <meta property="og:url" content="https://lbp.ge/ru/contact/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Контакты LBP - Legal & Business Partners" />
+    <meta name="twitter:description" content="Свяжитесь с юридической фирмой LBP в Тбилиси, Грузия: по электронной почте, по телефону или в нашем офисе в Axis Towers." />
+    <meta name="twitter:image" content="https://img/iconi.png" />
+    <link rel="shortcut icon" href="/img/iconi.png" />
+    <link rel="stylesheet" href="/css/global.css?v=20261127" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Noto+Serif+Georgian:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Контакты - LBP</title>
+    <style>
+      .contact-page {
+        padding: 80px 0;
+      }
+
+      .contact-page .content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+        align-items: start;
+      }
+
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+      }
+
+      .contact-info .subtitle {
+        font-size: 1.1rem;
+        color: var(--color-text-secondary);
+        line-height: 1.7;
+      }
+
+      .contact-detail {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px;
+        background: var(--color-white);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-sm);
+        transition: box-shadow var(--transition), transform var(--transition);
+      }
+
+      .contact-detail:hover {
+        box-shadow: var(--shadow-md);
+        transform: translateY(-2px);
+      }
+
+      .contact-detail .icon {
+        width: 40px;
+        height: 40px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--color-primary);
+        border-radius: 50%;
+        padding: 10px;
+      }
+
+      .contact-detail .icon img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        filter: brightness(0) invert(1);
+      }
+
+      .contact-detail .detail-content {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .contact-detail .detail-content h4 {
+        font-family: var(--font-heading);
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--color-primary);
+      }
+
+      .contact-detail .detail-content a,
+      .contact-detail .detail-content span {
+        font-size: 0.95rem;
+        color: var(--color-text-secondary);
+        transition: color var(--transition);
+      }
+
+      .contact-detail .detail-content a:hover {
+        color: var(--color-accent);
+      }
+
+      .contact-cta {
+        margin-top: 8px;
+      }
+
+      .contact-cta a::after {
+        display: none;
+      }
+
+      .contact-map {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      .contact-map h2 {
+        font-family: var(--font-heading);
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--color-primary);
+      }
+
+      .contact-map img.office-photo {
+        width: 100%;
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-md);
+        object-fit: cover;
+      }
+
+      .contact-map iframe {
+        width: 100%;
+        min-height: 400px;
+        border: 0;
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-md);
+      }
+
+      .directions-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 20px;
+        background: var(--color-accent);
+        color: #fff;
+        font-size: 0.9rem;
+        font-weight: 600;
+        border-radius: var(--radius-sm);
+        transition: background var(--transition), transform var(--transition);
+      }
+
+      .directions-link:hover {
+        background: var(--color-accent-hover);
+        transform: translateY(-2px);
+      }
+
+      .directions-link img {
+        width: 18px;
+        height: 18px;
+        filter: brightness(0) invert(1);
+      }
+
+      .contact-messengers {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .messenger-link {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 24px;
+        background: var(--color-white);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-sm);
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: var(--color-primary);
+        transition: box-shadow var(--transition), transform var(--transition);
+      }
+
+      .messenger-link:hover {
+        box-shadow: var(--shadow-md);
+        transform: translateY(-2px);
+      }
+
+      .messenger-link img {
+        width: 28px;
+        height: 28px;
+      }
+
+      @media (max-width: 1024px) {
+        .contact-page .content {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+      }
+
+      .contact-qr {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+        background: var(--color-white);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-sm);
+      }
+
+      .contact-qr img {
+        width: 120px;
+        height: 120px;
+        flex-shrink: 0;
+      }
+
+      .contact-qr .qr-text {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .contact-qr .qr-text h4 {
+        font-family: var(--font-heading);
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--color-primary);
+      }
+
+      .contact-qr .qr-text p {
+        font-size: 0.85rem;
+        color: var(--color-text-secondary);
+        line-height: 1.5;
+      }
+
+      @media (max-width: 1024px) {
+        .contact-qr {
+          display: none;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .contact-page .content {
+          gap: 32px;
+        }
+
+        .contact-detail {
+          padding: 16px;
+        }
+      }
+
+      [data-theme="dark"] .contact-detail .detail-content h4 {
+        color: var(--color-text);
+      }
+
+      [data-theme="dark"] .contact-map h2 {
+        color: var(--color-text);
+      }
+
+      /* FAQ Accordion */
+      .faq-section {
+        padding: 80px 0 40px;
+      }
+
+      .faq-section .section-title {
+        margin-bottom: 32px;
+      }
+
+      .faq-list {
+        max-width: 800px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .faq-item {
+        background: var(--color-white);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-sm);
+        overflow: hidden;
+        transition: box-shadow var(--transition);
+      }
+
+      .faq-item:hover {
+        box-shadow: var(--shadow-md);
+      }
+
+      .faq-question {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 20px 24px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--color-text);
+        text-align: left;
+        font-family: inherit;
+        transition: color var(--transition);
+      }
+
+      .faq-question::after {
+        content: "+";
+        font-size: 1.4rem;
+        font-weight: 400;
+        color: var(--color-accent);
+        flex-shrink: 0;
+        transition: transform var(--transition);
+      }
+
+      .faq-item.active .faq-question {
+        color: var(--color-accent);
+      }
+
+      .faq-item.active .faq-question::after {
+        content: "\2212";
+        transform: rotate(180deg);
+      }
+
+      .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+      }
+
+      .faq-answer p {
+        padding: 0 24px 20px;
+        font-size: 0.95rem;
+        line-height: 1.7;
+        color: var(--color-text-secondary);
+      }
+
+      @media (max-width: 600px) {
+        .faq-question {
+          padding: 16px 20px;
+          font-size: 0.9rem;
+        }
+
+        .faq-answer p {
+          padding: 0 20px 16px;
+          font-size: 0.9rem;
+        }
+      }
+
+      [data-theme="dark"] .faq-question {
+        color: var(--color-text);
+      }
+
+      [data-theme="dark"] .faq-item.active .faq-question {
+        color: var(--color-accent);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header"></header>
+
+    <div class="container">
+      <section class="contact-page">
+        <div class="section-title">
+          <h1 id="contactPageTitle">Свяжитесь с нами</h1>
+        </div>
+        <div class="content">
+          <div class="contact-info">
+            <p class="subtitle" id="contactPageSubtitle">Свяжитесь с нашей командой юристов</p>
+
+            <div class="contact-detail">
+              <div class="icon">
+                <img src="/img/email.svg" alt="Значок электронной почты" />
+              </div>
+              <div class="detail-content">
+                <h4 id="contactPageEmail">Электронная почта</h4>
+                <a href="mailto:info@lbp.ge">info@lbp.ge</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="icon">
+                <img src="/img/phone.svg" alt="Значок телефона" />
+              </div>
+              <div class="detail-content">
+                <h4 id="contactPagePhone">Телефон</h4>
+                <a href="tel:+995595223333">+995-595-223-333</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="icon">
+                <img src="/img/map.svg" alt="Значок адреса" />
+              </div>
+              <div class="detail-content">
+                <h4 id="contactPageAddress">Адрес</h4>
+                <span id="contactPageAddressValue">пр. Ильи Чавчавадзе 37м, Axis Towers, 5-й этаж, Тбилиси 0179, Грузия</span>
+              </div>
+            </div>
+
+            <p class="subtitle" id="contactPageMessengers">Для оперативной связи Вы также можете написать нам напрямую в WhatsApp, Telegram или Signal.</p>
+
+            <div class="contact-messengers">
+              <a href="https://wa.me/995595223333" class="messenger-link">
+                <img src="/img/whatsapp.svg" alt="WhatsApp" />
+                <span id="contactPageWhatsApp">WhatsApp</span>
+              </a>
+              <a href="https://t.me/FCCC27" class="messenger-link">
+                <img src="/img/telegram.svg" alt="Telegram" />
+                <span id="contactPageTelegram">Telegram</span>
+              </a>
+              <a href="https://signal.me/#p/+995595223333" class="messenger-link">
+                <img src="/img/signal.svg" alt="Signal" />
+                <span id="contactPageSignal">Signal</span>
+              </a>
+            </div>
+
+            <div class="contact-qr">
+              <img src="/img/contact-qr.svg" alt="QR-код для сохранения контактов LBP" />
+              <div class="qr-text">
+                <h4 id="contactPageQRTitle">Сохраните наши контакты</h4>
+                <p id="contactPageQRDesc">Отсканируйте этот QR-код, чтобы добавить контакты LBP в Ваш телефон.</p>
+              </div>
+            </div>
+
+            <div class="contact-cta">
+              <a href="mailto:info@lbp.ge">
+                <button class="button button-primary" id="contactPageCTA">Написать нам письмо</button>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-map">
+            <h2 id="contactPageMapTitle">Как нас найти</h2>
+            <img src="/img/mapPhoto.jpg" alt="Офис LBP в Axis Towers, Тбилиси" class="office-photo" loading="lazy" />
+            <iframe
+              src="https://maps.google.com/maps?q=Axis+Towers,+Tbilisi,+Georgia&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Расположение офиса LBP - Axis Towers, Тбилиси"
+            ></iframe>
+            <a href="https://www.google.com/maps/dir//Axis+Towers,+Tbilisi,+Georgia" target="_blank" rel="noopener noreferrer" class="directions-link" id="contactPageDirections">
+              <img src="/img/map.svg" alt="" /> Проложить маршрут
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section">
+        <div class="section-title">
+          <h1 id="faqTitle">Часто задаваемые вопросы</h1>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" id="faqQ1">Как записаться на консультацию в LBP?</button>
+            <div class="faq-answer">
+              <p id="faqA1">Вы можете записаться на консультацию, написав нам на info@lbp.ge, позвонив по номеру +995-595-223-333 или связавшись с нами через WhatsApp, Telegram или Signal. Как правило, мы отвечаем в течение одного рабочего дня.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" id="faqQ2">В каких областях права работает LBP?</button>
+            <div class="faq-answer">
+              <p id="faqA2">LBP работает более чем в 15 областях практики, включая корпоративное, уголовное и трудовое право, криптовалюты и цифровые активы, интеллектуальную собственность и персональные данные, инвестиции и недвижимость, судебные споры, спортивное право и другие направления.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" id="faqQ3">Работает ли LBP с иностранными клиентами?</button>
+            <div class="faq-answer">
+              <p id="faqA3">Да. LBP представляла интересы клиентов из Северной Америки, Западной Европы, Восточной Азии, Латинской Америки, Восточной Европы, Центральной Азии и Австралии. Мы имеем большой опыт работы с трансграничными делами.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" id="faqQ4">Какова стоимость услуг и порядок оплаты?</button>
+            <div class="faq-answer">
+              <p id="faqA4">Стоимость наших услуг зависит от характера и сложности дела. Мы предлагаем гибкие условия оплаты, включая фиксированное вознаграждение, почасовые ставки и абонентское обслуживание. Свяжитесь с нами, чтобы получить индивидуальное предложение.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" id="faqQ5">Оказываете ли Вы услуги на английском языке?</button>
+            <div class="faq-answer">
+              <p id="faqA5">Безусловно. Наша команда свободно владеет английским и грузинским языками. Мы регулярно готовим документы, ведем переговоры и представляем интересы клиентов на английском языке во всех областях практики.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" id="faqQ6">Сколько времени обычно занимает рассмотрение дела?</button>
+            <div class="faq-answer">
+              <p id="faqA6">Сроки зависят от конкретного дела. Простые консультации могут быть завершены за несколько дней, тогда как сложные судебные споры или корпоративные сделки могут занять несколько месяцев. Реалистичную оценку сроков мы даем на первичной консультации.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer"></footer>
+
+    <footer class="footer-mobile"></footer>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "name": "LBP — Legal & Business Partners",
+      "url": "https://lbp.ge",
+      "logo": "https://img/iconi.png",
+      "telephone": "+995-595-223-333",
+      "email": "info@lbp.ge",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "пр. Ильи Чавчавадзе 37м, Axis Towers, 5-й этаж",
+        "addressLocality": "Тбилиси",
+        "postalCode": "0179",
+        "addressCountry": "GE"
+      },
+      "areaServed": "GE",
+      "sameAs": [
+        "https://www.linkedin.com/company/lbp-law-office/",
+        "https://www.facebook.com/LBPLawOffice"
+      ]
+    }
+    </script>
+    <button class="back-to-top" aria-label="Наверх"></button>
+    <script src="/scripts/header.js"></script>
+    <script src="/scripts/footer.js"></script>
+    <script src="/scripts/contact-fab.js"></script>
+    <script src="/scripts/lang.js"></script>
+    <script src="/scripts/index.js"></script>
+    <script src="/scripts/cookie-consent.js"></script>
+  </body>
+</html>

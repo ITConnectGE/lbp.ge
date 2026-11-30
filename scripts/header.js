@@ -2,10 +2,31 @@
   "use strict";
 
   var path = window.location.pathname;
-  var lang = path.startsWith("/ka") ? "ka" : "en";
+  var lang = /^\/ru(\/|$)/.test(path) ? "ru" : (path.startsWith("/ka") ? "ka" : "en");
   var base = "/" + lang + "/";
 
-  var t = lang === "ka"
+  var t = lang === "ru"
+    ? {
+        home: "Главная",
+        about: "О нас",
+        aboutGroup: "О нас",
+        founder: "Основатель",
+        keyPeople: "Команда",
+        services: "Практики",
+        clientsGroup: "Клиенты",
+        clients: "Клиенты",
+        results: "Результаты",
+        jurisdictions: "Юрисдикции",
+        insightsGroup: "Ресурсы",
+        publications: "Публикации",
+        media: "СМИ",
+        gallery: "Галерея",
+        faq: "FAQ",
+        careers: "Карьера",
+        contact: "Контакты",
+        consultation: "Записаться на консультацию"
+      }
+    : lang === "ka"
     ? {
         home: "მთავარი",
         about: "ჩვენ შესახებ",
@@ -110,6 +131,7 @@
         '<select id="languageSelector" class="dekstop-selector" onchange="changeLanguage(this.value)">' +
           '<option value="en">En</option>' +
           '<option value="ka">ქა</option>' +
+          '<option value="ru">Ру</option>' +
         '</select>' +
       '</li>' +
       '<li><button id="themeToggle" aria-label="Switch to dark mode"></button></li>' +
@@ -118,6 +140,7 @@
       '<select id="languageSelectorMobile" onchange="changeLanguage(this.value)">' +
         '<option value="en">En</option>' +
         '<option value="ka">ქა</option>' +
+        '<option value="ru">Ру</option>' +
       '</select>' +
       '<button id="themeToggle" aria-label="Switch to dark mode"></button>' +
       '<div class="burger" onclick="toggleMenu()">' +
