@@ -93,27 +93,23 @@
   if (!header) return;
 
   var LANGS = [
-    { code: "en", label: "EN", name: "English", flag: "gb" },
-    { code: "ka", label: "KA", name: "ქართული", flag: "ge" },
-    { code: "ru", label: "RU", name: "Русский", flag: "ru" },
-    { code: "de", label: "DE", name: "Deutsch", flag: "de" }
+    { code: "en", label: "EN", name: "English" },
+    { code: "ka", label: "KA", name: "ქართული" },
+    { code: "ru", label: "RU", name: "Русский" },
+    { code: "de", label: "DE", name: "Deutsch" }
   ];
-
-  function flagImg(l) {
-    return '<img class="lang-flag" src="/img/flags/' + l.flag + '.svg" alt="" width="20" height="14" />';
-  }
 
   function langSwitcher(id) {
     var cur = LANGS.filter(function (l) { return l.code === lang; })[0] || LANGS[0];
     var items = LANGS.map(function (l) {
       return '<li><button type="button" role="option" data-lang="' + l.code + '"' +
         (l.code === lang ? ' class="active" aria-selected="true"' : ' aria-selected="false"') +
-        ' lang="' + l.code + '">' + flagImg(l) + '<span>' + l.name + '</span></button></li>';
+        ' lang="' + l.code + '"><span class="lang-item-code">' + l.label + '</span><span>' + l.name + '</span></button></li>';
     }).join('');
     return (
       '<div class="lang-switch" id="' + id + '">' +
         '<button type="button" class="lang-switch-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language: ' + cur.name + '">' +
-          flagImg(cur) + '<span class="lang-code">' + cur.label + '</span><span class="lang-caret" aria-hidden="true"></span>' +
+          '<span class="lang-code">' + cur.label + '</span><span class="lang-caret" aria-hidden="true"></span>' +
         '</button>' +
         '<ul class="lang-switch-menu" role="listbox">' + items + '</ul>' +
       '</div>'
@@ -187,7 +183,7 @@
       '</div>' +
     '</div>';
 
-  // Language switcher: flag button + dropdown list (a native <select> can't show images).
+  // Language switcher: button + dropdown list (a native <select> can't show images).
   document.querySelectorAll(".lang-switch").forEach(function (sw) {
     var btn = sw.querySelector(".lang-switch-btn");
     btn.addEventListener("click", function (e) {

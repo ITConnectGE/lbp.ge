@@ -3867,7 +3867,7 @@ html[lang="de"] button {
   html[lang="de"] .about .content .info p { text-align: left; }
 }
 
-/* ===== LANGUAGE SWITCHER (flags) ===== */
+/* ===== LANGUAGE SWITCHER ===== */
 .lang-switch {
   position: relative;
 }
@@ -3894,13 +3894,12 @@ html[lang="de"] button {
   border-color: var(--color-accent);
   background: rgba(255, 255, 255, 0.15);
 }
-.lang-flag {
-  width: 20px;
-  height: 14px;
-  object-fit: cover;
-  border-radius: 2px;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.25);
-  flex-shrink: 0;
+.lang-item-code {
+  min-width: 22px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  opacity: 0.6;
 }
 .lang-caret {
   width: 6px;
@@ -3986,7 +3985,7 @@ html[lang="de"] button {
   }
 }
 @media (max-width: 900px) {
-  /* keep the mobile flag button under the open slide-in menu, like the old <select> */
+  /* keep the mobile language button under the open slide-in menu, like the old <select> */
   .nav.open ~ .burder-content .lang-switch {
     visibility: hidden;
   }
