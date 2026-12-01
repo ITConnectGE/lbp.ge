@@ -6,7 +6,7 @@
   var article = document.querySelector(".article[data-slug]");
   if (!article) return;
 
-  var lang = /^\/ru(\/|$)/.test(window.location.pathname) ? "ru" : (window.location.pathname.indexOf("/ka") === 0 ? "ka" : "en");
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de)(\/|$)/) || [0, "en"])[1];
   var base = "/" + lang + "/blog/";
 
   var T = {
@@ -24,6 +24,13 @@
       next: "Следующая статья",
       min: "мин"
     },
+    de: {
+      related: "Ähnliche Publikationen",
+      all: "Alle Publikationen",
+      prev: "Vorheriger Artikel",
+      next: "Nächster Artikel",
+      min: "Min. Lesezeit"
+    },
     en: {
       related: "Related publications",
       all: "All publications",
@@ -38,6 +45,8 @@
          "ივლისი", "აგვისტო", "სექტემბერი", "ოქტომბერი", "ნოემბერი", "დეკემბერი"],
     ru: ["января", "февраля", "марта", "апреля", "мая", "июня",
          "июля", "августа", "сентября", "октября", "ноября", "декабря"],
+    de: ["Januar", "Februar", "März", "April", "Mai", "Juni",
+         "Juli", "August", "September", "Oktober", "November", "Dezember"],
     en: ["January", "February", "March", "April", "May", "June",
          "July", "August", "September", "October", "November", "December"]
   }[lang];
@@ -45,9 +54,9 @@
   function fmtDate(iso) {
     var p = iso.split("-");
     var month = MONTHS[parseInt(p[1], 10) - 1];
-    return lang === "ka"
-      ? parseInt(p[2], 10) + " " + month + ", " + p[0]
-      : parseInt(p[2], 10) + " " + month + " " + p[0];
+    if (lang === "ka") return parseInt(p[2], 10) + " " + month + ", " + p[0];
+    if (lang === "de") return parseInt(p[2], 10) + ". " + month + " " + p[0];
+    return parseInt(p[2], 10) + " " + month + " " + p[0];
   }
 
   function esc(s) {

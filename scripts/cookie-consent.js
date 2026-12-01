@@ -3,7 +3,7 @@
 
   if (localStorage.getItem("cookie-consent")) return;
 
-  var lang = /^\/ru(\/|$)/.test(window.location.pathname) ? "ru" : (window.location.pathname.indexOf("/ka") === 0 ? "ka" : "en");
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de)(\/|$)/) || [0, "en"])[1];
 
   var t = {
     en: {
@@ -31,6 +31,19 @@
       analytics: "Аналитические",
       analyticsDesc: "Google Analytics помогает нам понять, как посетители используют сайт.",
       save: "Сохранить настройки"
+    },
+    de: {
+      title: "Cookie-Einstellungen",
+      text: 'Wir verwenden Cookies, um Ihr Nutzungserlebnis zu verbessern und den Website-Traffic mit Google Analytics zu analysieren. Wählen Sie unten Ihre Einstellungen. <a href="/' + lang + '/cookie-policy/" style="color:rgba(201,167,108,.9);text-decoration:underline">Mehr erfahren</a>',
+      accept: "Alle akzeptieren",
+      reject: "Alle ablehnen",
+      manage: "Einstellungen",
+      necessary: "Notwendig",
+      necessaryBadge: "Immer aktiv",
+      necessaryDesc: "Für die ordnungsgemäße Funktion der Website erforderlich.",
+      analytics: "Analyse",
+      analyticsDesc: "Google Analytics hilft uns zu verstehen, wie Besucher die Website nutzen.",
+      save: "Einstellungen speichern"
     },
     ka: {
       title: "ქუქი-ფაილების პარამეტრები",

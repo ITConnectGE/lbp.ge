@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="LBP in den Medien: Presseberichte, Interviews und Auftritte." />
+    <link rel="canonical" href="https://lbp.ge/de/media/" />
+    <link rel="alternate" hreflang="en" href="https://lbp.ge/en/media/" />
+    <link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/media/" />
+    <link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/media/" />
+    <link rel="alternate" hreflang="de" href="https://lbp.ge/de/media/" />
+    <link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/media/" />
+    <link rel="shortcut icon" href="/img/iconi.png" />
+    <link rel="stylesheet" href="/css/global.css?v=20261201" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Noto+Serif+Georgian:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>Medien - LBP</title>
+    <style>
+      .media-page { padding: 80px 0; }
+      .media-page .section-title { margin-bottom: 16px; }
+      .media-subtitle { text-align: center; max-width: 720px; margin: 0 auto 40px; color: var(--color-text-secondary); line-height: 1.7; }
+      .media-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 24px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .media-grid > li {
+        display: flex;
+      }
+      .media-card {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        height: 100%;
+        background: var(--color-white);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        box-shadow: var(--shadow-sm);
+        transition: transform var(--transition), box-shadow var(--transition);
+        color: inherit;
+      }
+      .media-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-md);
+      }
+      .media-card::after { display: none; }
+      .media-thumb {
+        position: relative;
+        aspect-ratio: 16 / 9;
+        overflow: hidden;
+        background: var(--color-bg-alt);
+      }
+      .media-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.5s ease;
+      }
+      .media-card:hover .media-thumb img { transform: scale(1.05); }
+      .media-thumb .play-overlay {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(13, 27, 42, 0.18);
+        transition: background var(--transition);
+      }
+      .media-card:hover .play-overlay { background: rgba(13, 27, 42, 0.35); }
+      .play-overlay::after {
+        content: "";
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.95);
+        clip-path: polygon(30% 20%, 30% 80%, 78% 50%);
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+      }
+      .media-meta {
+        padding: 20px 22px 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        flex: 1;
+      }
+      .media-outlet {
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--color-accent);
+        font-weight: 700;
+      }
+      .media-title {
+        font-family: var(--font-heading);
+        font-size: 1.1rem;
+        line-height: 1.4;
+        color: var(--color-primary);
+        margin: 0;
+      }
+      .media-lang { font-size: 0.75rem; color: var(--color-text-secondary); font-style: italic; }
+      .media-date { font-size: 0.8rem; color: var(--color-text-secondary); margin-top: auto; padding-top: 8px; }
+      [data-theme="dark"] .media-card { background: #1a2638; }
+      [data-theme="dark"] .media-title { color: #eae8e4; }
+    </style>
+  </head>
+  <body>
+    <header class="header"></header>
+    <div class="container">
+      <section class="media-page">
+        <div class="section-title"><h1>Medien</h1></div>
+        <p class="media-subtitle">Presseberichte, Interviews, Podcast-Auftritte und Expertenkommentare des LBP-Teams.</p>
+
+        <ul class="media-grid">
+          <li>
+            <a href="https://bm.ge/news/yovlismomtsveli-strategiuli-partnioroba-ra-surs-chinets-da-ras-miighebs-saqartvelo" target="_blank" rel="noopener noreferrer" class="media-card">
+              <div class="media-thumb"><img src="/img/media/bm-china.jpg" alt="Umfassende strategische Partnerschaft" loading="lazy" /></div>
+              <div class="media-meta">
+                <span class="media-outlet">bm.ge</span>
+                <h3 class="media-title">„Umfassende strategische Partnerschaft“: Was China will und was Georgien gewinnt</h3>
+                <span class="media-lang">Artikel auf Georgisch</span>
+                <span class="media-date">11. Juni 2026</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.interpressnews.ge/ka/article/871642-giorgi-shalamberize-rusetis-survilia-7-ivnisis-archevnebshi-nikol-pashinianma-ar-gaimarjvos-tumca-unda-vivaraudot-rom-dasavletsac-sakmaod-aktiuri-monacileoba-ekneba-am-procesebshi/" target="_blank" rel="noopener noreferrer" class="media-card">
+              <div class="media-thumb"><img src="/img/media/interpress-armenia.jpg" alt="Giorgi Shalamberidze zu den Wahlen in Armenien" loading="lazy" /></div>
+              <div class="media-meta">
+                <span class="media-outlet">Interpressnews</span>
+                <h3 class="media-title">Giorgi Shalamberidze zu den Wahlen in Armenien</h3>
+                <span class="media-lang">Artikel auf Georgisch</span>
+                <span class="media-date">3. Juni 2026</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.youtube.com/watch?v=Nm5i97s_XE0" target="_blank" rel="noopener noreferrer" class="media-card">
+              <div class="media-thumb">
+                <img src="/img/media/youtube-rezume.jpg" alt="„Resume“ - TV-Interview" loading="lazy" />
+                <div class="play-overlay"></div>
+              </div>
+              <div class="media-meta">
+                <span class="media-outlet">YouTube</span>
+                <h3 class="media-title">„Resume“: TV-Interview mit Giorgi Shalamberidze</h3>
+                <span class="media-lang">Auf Georgisch</span>
+                <span class="media-date">26. November 2025</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.facebook.com/reel/2201356237376142" target="_blank" rel="noopener noreferrer" class="media-card">
+              <div class="media-thumb">
+                <img src="/img/media/facebook-reel.jpg" alt="LBP Facebook-Reel" loading="lazy" />
+                <div class="play-overlay"></div>
+              </div>
+              <div class="media-meta">
+                <span class="media-outlet">Facebook</span>
+                <h3 class="media-title">TV-Sendung „Kommentar“ zu den Verhandlungen zwischen den USA und Iran</h3>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="https://bm.ge/news/lbp-law-office---iuridiuli-kompania-axali-xedvebit-/90711" target="_blank" rel="noopener noreferrer" class="media-card">
+              <div class="media-thumb"><img src="/img/media/bm-lbp-views.jpg" alt="LBP Law Office - eine Kanzlei mit neuer Vision" loading="lazy" /></div>
+              <div class="media-meta">
+                <span class="media-outlet">bm.ge</span>
+                <h3 class="media-title">LBP Law Office: Eine Kanzlei mit neuer Vision</h3>
+                <span class="media-lang">Artikel auf Georgisch</span>
+                <span class="media-date">10. September 2021</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.entrepreneur.com/ka/zrdis-strategiebi/lbp-law-office-ambitsiuri/379272" target="_blank" rel="noopener noreferrer" class="media-card">
+              <div class="media-thumb"><img src="/img/media/entrepreneur-lbp.jpg" alt="LBP Law Office - ambitionierte Perspektiven" loading="lazy" /></div>
+              <div class="media-meta">
+                <span class="media-outlet">Entrepreneur Georgia</span>
+                <h3 class="media-title">LBP Law Office: Ambitionierte Perspektiven auf dem Markt für Rechtsdienstleistungen</h3>
+                <span class="media-lang">Artikel auf Georgisch</span>
+                <span class="media-date">3. August 2021</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+    <footer class="footer"></footer>
+    <footer class="footer-mobile"></footer>
+    <button class="back-to-top" aria-label="Nach oben"></button>
+    <script src="/scripts/header.js"></script>
+    <script src="/scripts/footer.js"></script>
+    <script src="/scripts/contact-fab.js"></script>
+    <script src="/scripts/lang.js"></script>
+    <script src="/scripts/index.js"></script>
+    <script src="/scripts/cookie-consent.js"></script>
+  </body>
+</html>

@@ -6,6 +6,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/" />
     <priority>1.0</priority>
   </url>
@@ -14,6 +15,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/" />
     <priority>1.0</priority>
   </url>
@@ -22,6 +24,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/" />
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/" />
     <priority>1.0</priority>
   </url>
@@ -30,6 +42,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/" />
     <priority>0.8</priority>
   </url>
@@ -38,6 +51,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/" />
     <priority>0.8</priority>
   </url>
@@ -46,6 +60,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/" />
     <priority>0.8</priority>
   </url>
@@ -54,6 +78,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CustomsViolations/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CustomsViolations/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CustomsViolations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CustomsViolations/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CustomsViolations/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -63,6 +88,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CustomsViolations/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CustomsViolations/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CustomsViolations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CustomsViolations/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CustomsViolations/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -72,6 +98,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CustomsViolations/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CustomsViolations/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CustomsViolations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CustomsViolations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CustomsViolations/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/CustomsViolations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CustomsViolations/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CustomsViolations/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CustomsViolations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CustomsViolations/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CustomsViolations/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -81,6 +118,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PharmaRegistration/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PharmaRegistration/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PharmaRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PharmaRegistration/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PharmaRegistration/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -90,6 +128,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PharmaRegistration/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PharmaRegistration/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PharmaRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PharmaRegistration/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PharmaRegistration/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -99,6 +138,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PharmaRegistration/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PharmaRegistration/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PharmaRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PharmaRegistration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PharmaRegistration/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/PharmaRegistration/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PharmaRegistration/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PharmaRegistration/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PharmaRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PharmaRegistration/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PharmaRegistration/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -108,6 +158,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FreeIndustrialZones/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FreeIndustrialZones/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FreeIndustrialZones/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FreeIndustrialZones/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FreeIndustrialZones/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -117,6 +168,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FreeIndustrialZones/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FreeIndustrialZones/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FreeIndustrialZones/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FreeIndustrialZones/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FreeIndustrialZones/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -126,6 +178,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FreeIndustrialZones/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FreeIndustrialZones/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FreeIndustrialZones/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FreeIndustrialZones/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FreeIndustrialZones/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/FreeIndustrialZones/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FreeIndustrialZones/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FreeIndustrialZones/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FreeIndustrialZones/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FreeIndustrialZones/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FreeIndustrialZones/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -135,6 +198,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/GamblingRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/GamblingRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/GamblingRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/GamblingRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/GamblingRegulation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -144,6 +208,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/GamblingRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/GamblingRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/GamblingRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/GamblingRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/GamblingRegulation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -153,6 +218,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/GamblingRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/GamblingRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/GamblingRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/GamblingRegulation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/GamblingRegulation/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/GamblingRegulation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/GamblingRegulation/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/GamblingRegulation/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/GamblingRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/GamblingRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/GamblingRegulation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -162,6 +238,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForeignJudgmentEnforcement/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForeignJudgmentEnforcement/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForeignJudgmentEnforcement/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForeignJudgmentEnforcement/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForeignJudgmentEnforcement/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -171,6 +248,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForeignJudgmentEnforcement/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForeignJudgmentEnforcement/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForeignJudgmentEnforcement/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForeignJudgmentEnforcement/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForeignJudgmentEnforcement/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -180,6 +258,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForeignJudgmentEnforcement/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForeignJudgmentEnforcement/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForeignJudgmentEnforcement/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForeignJudgmentEnforcement/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForeignJudgmentEnforcement/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/ForeignJudgmentEnforcement/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForeignJudgmentEnforcement/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForeignJudgmentEnforcement/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForeignJudgmentEnforcement/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForeignJudgmentEnforcement/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForeignJudgmentEnforcement/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -189,6 +278,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CoAuthorshipDisputes/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CoAuthorshipDisputes/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CoAuthorshipDisputes/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CoAuthorshipDisputes/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CoAuthorshipDisputes/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -198,6 +288,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CoAuthorshipDisputes/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CoAuthorshipDisputes/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CoAuthorshipDisputes/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CoAuthorshipDisputes/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CoAuthorshipDisputes/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -207,6 +298,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CoAuthorshipDisputes/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CoAuthorshipDisputes/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CoAuthorshipDisputes/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CoAuthorshipDisputes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CoAuthorshipDisputes/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/CoAuthorshipDisputes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CoAuthorshipDisputes/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CoAuthorshipDisputes/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CoAuthorshipDisputes/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CoAuthorshipDisputes/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CoAuthorshipDisputes/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -216,6 +318,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/EnvironmentalViolations/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/EnvironmentalViolations/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/EnvironmentalViolations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/EnvironmentalViolations/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/EnvironmentalViolations/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -225,6 +328,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/EnvironmentalViolations/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/EnvironmentalViolations/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/EnvironmentalViolations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/EnvironmentalViolations/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/EnvironmentalViolations/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -234,6 +338,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/EnvironmentalViolations/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/EnvironmentalViolations/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/EnvironmentalViolations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/EnvironmentalViolations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/EnvironmentalViolations/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/EnvironmentalViolations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/EnvironmentalViolations/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/EnvironmentalViolations/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/EnvironmentalViolations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/EnvironmentalViolations/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/EnvironmentalViolations/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -243,6 +358,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InfluencerBrandDispute/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InfluencerBrandDispute/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InfluencerBrandDispute/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InfluencerBrandDispute/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InfluencerBrandDispute/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -252,6 +368,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InfluencerBrandDispute/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InfluencerBrandDispute/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InfluencerBrandDispute/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InfluencerBrandDispute/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InfluencerBrandDispute/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -261,6 +378,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InfluencerBrandDispute/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InfluencerBrandDispute/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InfluencerBrandDispute/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InfluencerBrandDispute/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InfluencerBrandDispute/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/InfluencerBrandDispute/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InfluencerBrandDispute/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InfluencerBrandDispute/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InfluencerBrandDispute/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InfluencerBrandDispute/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InfluencerBrandDispute/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -270,6 +398,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/AlcoholTobaccoRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/AlcoholTobaccoRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/AlcoholTobaccoRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/AlcoholTobaccoRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/AlcoholTobaccoRegulation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -279,6 +408,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/AlcoholTobaccoRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/AlcoholTobaccoRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/AlcoholTobaccoRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/AlcoholTobaccoRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/AlcoholTobaccoRegulation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -288,6 +418,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/AlcoholTobaccoRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/AlcoholTobaccoRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/AlcoholTobaccoRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/AlcoholTobaccoRegulation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/AlcoholTobaccoRegulation/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/AlcoholTobaccoRegulation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/AlcoholTobaccoRegulation/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/AlcoholTobaccoRegulation/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/AlcoholTobaccoRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/AlcoholTobaccoRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/AlcoholTobaccoRegulation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -297,6 +438,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PublicProcurementAppeals/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PublicProcurementAppeals/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PublicProcurementAppeals/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PublicProcurementAppeals/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PublicProcurementAppeals/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -306,6 +448,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PublicProcurementAppeals/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PublicProcurementAppeals/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PublicProcurementAppeals/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PublicProcurementAppeals/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PublicProcurementAppeals/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -315,6 +458,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PublicProcurementAppeals/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PublicProcurementAppeals/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PublicProcurementAppeals/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PublicProcurementAppeals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PublicProcurementAppeals/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/PublicProcurementAppeals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PublicProcurementAppeals/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PublicProcurementAppeals/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PublicProcurementAppeals/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PublicProcurementAppeals/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PublicProcurementAppeals/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -324,6 +478,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CyberattackDataBreach/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CyberattackDataBreach/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CyberattackDataBreach/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CyberattackDataBreach/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CyberattackDataBreach/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -333,6 +488,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CyberattackDataBreach/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CyberattackDataBreach/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CyberattackDataBreach/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CyberattackDataBreach/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CyberattackDataBreach/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -342,6 +498,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CyberattackDataBreach/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CyberattackDataBreach/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CyberattackDataBreach/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CyberattackDataBreach/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CyberattackDataBreach/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/CyberattackDataBreach/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CyberattackDataBreach/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CyberattackDataBreach/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CyberattackDataBreach/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CyberattackDataBreach/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CyberattackDataBreach/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -351,6 +518,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/TelemedicineRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/TelemedicineRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/TelemedicineRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/TelemedicineRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/TelemedicineRegulation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -360,6 +528,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/TelemedicineRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/TelemedicineRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/TelemedicineRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/TelemedicineRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/TelemedicineRegulation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -369,6 +538,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/TelemedicineRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/TelemedicineRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/TelemedicineRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/TelemedicineRegulation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/TelemedicineRegulation/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/TelemedicineRegulation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/TelemedicineRegulation/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/TelemedicineRegulation/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/TelemedicineRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/TelemedicineRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/TelemedicineRegulation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -378,6 +558,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/SportsArbitrationCAS/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/SportsArbitrationCAS/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/SportsArbitrationCAS/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/SportsArbitrationCAS/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/SportsArbitrationCAS/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -387,6 +568,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/SportsArbitrationCAS/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/SportsArbitrationCAS/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/SportsArbitrationCAS/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/SportsArbitrationCAS/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/SportsArbitrationCAS/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -396,6 +578,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/SportsArbitrationCAS/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/SportsArbitrationCAS/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/SportsArbitrationCAS/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/SportsArbitrationCAS/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/SportsArbitrationCAS/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/SportsArbitrationCAS/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/SportsArbitrationCAS/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/SportsArbitrationCAS/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/SportsArbitrationCAS/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/SportsArbitrationCAS/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/SportsArbitrationCAS/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -405,6 +598,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ADHDMedicationImport/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ADHDMedicationImport/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ADHDMedicationImport/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ADHDMedicationImport/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ADHDMedicationImport/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -414,6 +608,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ADHDMedicationImport/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ADHDMedicationImport/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ADHDMedicationImport/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ADHDMedicationImport/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ADHDMedicationImport/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -423,6 +618,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ADHDMedicationImport/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ADHDMedicationImport/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ADHDMedicationImport/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ADHDMedicationImport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ADHDMedicationImport/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/ADHDMedicationImport/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ADHDMedicationImport/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ADHDMedicationImport/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ADHDMedicationImport/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ADHDMedicationImport/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ADHDMedicationImport/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -432,6 +638,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DrugCaseSuspectRights/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DrugCaseSuspectRights/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DrugCaseSuspectRights/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DrugCaseSuspectRights/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DrugCaseSuspectRights/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -441,6 +648,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DrugCaseSuspectRights/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DrugCaseSuspectRights/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DrugCaseSuspectRights/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DrugCaseSuspectRights/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DrugCaseSuspectRights/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -450,6 +658,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DrugCaseSuspectRights/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DrugCaseSuspectRights/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DrugCaseSuspectRights/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DrugCaseSuspectRights/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DrugCaseSuspectRights/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/DrugCaseSuspectRights/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DrugCaseSuspectRights/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DrugCaseSuspectRights/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DrugCaseSuspectRights/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DrugCaseSuspectRights/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DrugCaseSuspectRights/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -459,6 +678,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MedicineAsNarcotic/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MedicineAsNarcotic/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MedicineAsNarcotic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MedicineAsNarcotic/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MedicineAsNarcotic/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -468,6 +688,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MedicineAsNarcotic/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MedicineAsNarcotic/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MedicineAsNarcotic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MedicineAsNarcotic/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MedicineAsNarcotic/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -477,6 +698,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MedicineAsNarcotic/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MedicineAsNarcotic/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MedicineAsNarcotic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MedicineAsNarcotic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MedicineAsNarcotic/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/MedicineAsNarcotic/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MedicineAsNarcotic/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MedicineAsNarcotic/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MedicineAsNarcotic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MedicineAsNarcotic/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MedicineAsNarcotic/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -486,6 +718,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PsychotropicWithoutPrescription/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PsychotropicWithoutPrescription/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PsychotropicWithoutPrescription/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PsychotropicWithoutPrescription/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PsychotropicWithoutPrescription/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -495,6 +728,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PsychotropicWithoutPrescription/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PsychotropicWithoutPrescription/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PsychotropicWithoutPrescription/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PsychotropicWithoutPrescription/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PsychotropicWithoutPrescription/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -504,6 +738,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PsychotropicWithoutPrescription/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PsychotropicWithoutPrescription/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PsychotropicWithoutPrescription/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PsychotropicWithoutPrescription/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PsychotropicWithoutPrescription/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/PsychotropicWithoutPrescription/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PsychotropicWithoutPrescription/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PsychotropicWithoutPrescription/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PsychotropicWithoutPrescription/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PsychotropicWithoutPrescription/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PsychotropicWithoutPrescription/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -513,6 +758,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FarmSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FarmSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FarmSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FarmSubsidies/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FarmSubsidies/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -522,6 +768,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FarmSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FarmSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FarmSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FarmSubsidies/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FarmSubsidies/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -531,6 +778,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FarmSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FarmSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FarmSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FarmSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FarmSubsidies/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/FarmSubsidies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FarmSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FarmSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FarmSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FarmSubsidies/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FarmSubsidies/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -540,6 +798,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/WineSupplyContracts/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/WineSupplyContracts/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/WineSupplyContracts/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/WineSupplyContracts/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/WineSupplyContracts/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -549,6 +808,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/WineSupplyContracts/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/WineSupplyContracts/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/WineSupplyContracts/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/WineSupplyContracts/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/WineSupplyContracts/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -558,6 +818,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/WineSupplyContracts/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/WineSupplyContracts/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/WineSupplyContracts/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/WineSupplyContracts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/WineSupplyContracts/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/WineSupplyContracts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/WineSupplyContracts/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/WineSupplyContracts/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/WineSupplyContracts/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/WineSupplyContracts/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/WineSupplyContracts/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -567,6 +838,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/IrrigationWaterRights/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/IrrigationWaterRights/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/IrrigationWaterRights/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/IrrigationWaterRights/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/IrrigationWaterRights/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -576,6 +848,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/IrrigationWaterRights/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/IrrigationWaterRights/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/IrrigationWaterRights/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/IrrigationWaterRights/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/IrrigationWaterRights/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -585,6 +858,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/IrrigationWaterRights/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/IrrigationWaterRights/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/IrrigationWaterRights/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/IrrigationWaterRights/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/IrrigationWaterRights/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/IrrigationWaterRights/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/IrrigationWaterRights/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/IrrigationWaterRights/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/IrrigationWaterRights/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/IrrigationWaterRights/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/IrrigationWaterRights/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -594,6 +878,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/AgroInsurance/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/AgroInsurance/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/AgroInsurance/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/AgroInsurance/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/AgroInsurance/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -603,6 +888,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/AgroInsurance/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/AgroInsurance/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/AgroInsurance/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/AgroInsurance/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/AgroInsurance/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -612,6 +898,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/AgroInsurance/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/AgroInsurance/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/AgroInsurance/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/AgroInsurance/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/AgroInsurance/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/AgroInsurance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/AgroInsurance/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/AgroInsurance/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/AgroInsurance/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/AgroInsurance/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/AgroInsurance/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -621,6 +918,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/OrganicCertification/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/OrganicCertification/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/OrganicCertification/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/OrganicCertification/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/OrganicCertification/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -630,6 +928,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/OrganicCertification/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/OrganicCertification/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/OrganicCertification/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/OrganicCertification/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/OrganicCertification/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -639,6 +938,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/OrganicCertification/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/OrganicCertification/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/OrganicCertification/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/OrganicCertification/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/OrganicCertification/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/OrganicCertification/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/OrganicCertification/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/OrganicCertification/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/OrganicCertification/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/OrganicCertification/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/OrganicCertification/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -648,6 +958,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MineralExtractionLicence/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MineralExtractionLicence/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MineralExtractionLicence/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MineralExtractionLicence/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MineralExtractionLicence/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -657,6 +968,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MineralExtractionLicence/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MineralExtractionLicence/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MineralExtractionLicence/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MineralExtractionLicence/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MineralExtractionLicence/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -666,6 +978,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MineralExtractionLicence/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MineralExtractionLicence/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MineralExtractionLicence/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MineralExtractionLicence/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MineralExtractionLicence/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/MineralExtractionLicence/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MineralExtractionLicence/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MineralExtractionLicence/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MineralExtractionLicence/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MineralExtractionLicence/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MineralExtractionLicence/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -675,6 +998,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForestUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForestUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForestUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForestUsePermit/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForestUsePermit/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -684,6 +1008,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForestUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForestUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForestUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForestUsePermit/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForestUsePermit/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -693,6 +1018,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForestUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForestUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForestUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForestUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForestUsePermit/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/ForestUsePermit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForestUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForestUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForestUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForestUsePermit/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForestUsePermit/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -702,6 +1038,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/WaterUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/WaterUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/WaterUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/WaterUsePermit/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/WaterUsePermit/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -711,6 +1048,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/WaterUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/WaterUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/WaterUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/WaterUsePermit/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/WaterUsePermit/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -720,6 +1058,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/WaterUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/WaterUsePermit/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/WaterUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/WaterUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/WaterUsePermit/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/WaterUsePermit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/WaterUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/WaterUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/WaterUsePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/WaterUsePermit/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/WaterUsePermit/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -729,6 +1078,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ArbitrationInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ArbitrationInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ArbitrationInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ArbitrationInBusiness/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ArbitrationInBusiness/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -738,6 +1088,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ArbitrationInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ArbitrationInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ArbitrationInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ArbitrationInBusiness/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ArbitrationInBusiness/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -747,6 +1098,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ArbitrationInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ArbitrationInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ArbitrationInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ArbitrationInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ArbitrationInBusiness/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/ArbitrationInBusiness/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ArbitrationInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ArbitrationInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ArbitrationInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ArbitrationInBusiness/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ArbitrationInBusiness/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -756,6 +1118,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessSale/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessSale/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessSale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessSale/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessSale/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -765,6 +1128,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessSale/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessSale/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessSale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessSale/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessSale/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -774,6 +1138,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessSale/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessSale/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessSale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessSale/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessSale/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/BusinessSale/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessSale/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessSale/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessSale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessSale/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessSale/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -783,6 +1158,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessLiquidation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessLiquidation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessLiquidation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessLiquidation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessLiquidation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -792,6 +1168,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessLiquidation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessLiquidation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessLiquidation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessLiquidation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessLiquidation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -801,6 +1178,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessLiquidation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessLiquidation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessLiquidation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessLiquidation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessLiquidation/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/BusinessLiquidation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessLiquidation/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessLiquidation/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessLiquidation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessLiquidation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessLiquidation/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -810,6 +1198,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessTaxObligations/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessTaxObligations/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessTaxObligations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessTaxObligations/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessTaxObligations/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -819,6 +1208,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessTaxObligations/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessTaxObligations/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessTaxObligations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessTaxObligations/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessTaxObligations/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -828,6 +1218,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessTaxObligations/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessTaxObligations/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessTaxObligations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessTaxObligations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessTaxObligations/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/BusinessTaxObligations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessTaxObligations/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessTaxObligations/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessTaxObligations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessTaxObligations/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessTaxObligations/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -837,6 +1238,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessSubsidies/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessSubsidies/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -846,6 +1248,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessSubsidies/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessSubsidies/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -855,6 +1258,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessSubsidies/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessSubsidies/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/BusinessSubsidies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BusinessSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BusinessSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BusinessSubsidies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BusinessSubsidies/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BusinessSubsidies/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -864,6 +1278,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InvestorResidencePermit/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InvestorResidencePermit/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InvestorResidencePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InvestorResidencePermit/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InvestorResidencePermit/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -873,6 +1288,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InvestorResidencePermit/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InvestorResidencePermit/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InvestorResidencePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InvestorResidencePermit/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InvestorResidencePermit/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -882,6 +1298,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InvestorResidencePermit/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InvestorResidencePermit/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InvestorResidencePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InvestorResidencePermit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InvestorResidencePermit/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/InvestorResidencePermit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InvestorResidencePermit/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InvestorResidencePermit/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InvestorResidencePermit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InvestorResidencePermit/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InvestorResidencePermit/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -891,6 +1318,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ExportToEU/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ExportToEU/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ExportToEU/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ExportToEU/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ExportToEU/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -900,6 +1328,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ExportToEU/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ExportToEU/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ExportToEU/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ExportToEU/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ExportToEU/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -909,6 +1338,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ExportToEU/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ExportToEU/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ExportToEU/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ExportToEU/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ExportToEU/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/ExportToEU/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ExportToEU/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ExportToEU/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ExportToEU/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ExportToEU/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ExportToEU/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -918,6 +1358,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/VirtualZoneRegistration/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/VirtualZoneRegistration/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/VirtualZoneRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/VirtualZoneRegistration/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/VirtualZoneRegistration/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -927,6 +1368,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/VirtualZoneRegistration/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/VirtualZoneRegistration/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/VirtualZoneRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/VirtualZoneRegistration/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/VirtualZoneRegistration/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -936,6 +1378,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/VirtualZoneRegistration/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/VirtualZoneRegistration/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/VirtualZoneRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/VirtualZoneRegistration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/VirtualZoneRegistration/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/VirtualZoneRegistration/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/VirtualZoneRegistration/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/VirtualZoneRegistration/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/VirtualZoneRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/VirtualZoneRegistration/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/VirtualZoneRegistration/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -945,6 +1398,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FraudOrBadFaithPartner/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FraudOrBadFaithPartner/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FraudOrBadFaithPartner/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FraudOrBadFaithPartner/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FraudOrBadFaithPartner/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -954,6 +1408,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FraudOrBadFaithPartner/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FraudOrBadFaithPartner/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FraudOrBadFaithPartner/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FraudOrBadFaithPartner/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FraudOrBadFaithPartner/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -963,6 +1418,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FraudOrBadFaithPartner/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FraudOrBadFaithPartner/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FraudOrBadFaithPartner/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FraudOrBadFaithPartner/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FraudOrBadFaithPartner/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/FraudOrBadFaithPartner/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FraudOrBadFaithPartner/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FraudOrBadFaithPartner/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FraudOrBadFaithPartner/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FraudOrBadFaithPartner/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FraudOrBadFaithPartner/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -972,6 +1438,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/StartingImport/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/StartingImport/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/StartingImport/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/StartingImport/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/StartingImport/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -981,6 +1448,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/StartingImport/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/StartingImport/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/StartingImport/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/StartingImport/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/StartingImport/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -990,6 +1458,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/StartingImport/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/StartingImport/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/StartingImport/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/StartingImport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/StartingImport/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/StartingImport/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/StartingImport/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/StartingImport/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/StartingImport/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/StartingImport/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/StartingImport/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -999,6 +1478,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CryptoInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CryptoInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CryptoInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CryptoInBusiness/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CryptoInBusiness/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1008,6 +1488,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CryptoInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CryptoInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CryptoInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CryptoInBusiness/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CryptoInBusiness/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1017,6 +1498,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CryptoInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CryptoInBusiness/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CryptoInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CryptoInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CryptoInBusiness/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/CryptoInBusiness/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CryptoInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CryptoInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CryptoInBusiness/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CryptoInBusiness/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CryptoInBusiness/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1026,6 +1518,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MicrofinanceLoans/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MicrofinanceLoans/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MicrofinanceLoans/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MicrofinanceLoans/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MicrofinanceLoans/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1035,6 +1528,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MicrofinanceLoans/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MicrofinanceLoans/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MicrofinanceLoans/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MicrofinanceLoans/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MicrofinanceLoans/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1044,6 +1538,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MicrofinanceLoans/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MicrofinanceLoans/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MicrofinanceLoans/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MicrofinanceLoans/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MicrofinanceLoans/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/MicrofinanceLoans/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/MicrofinanceLoans/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/MicrofinanceLoans/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/MicrofinanceLoans/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/MicrofinanceLoans/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/MicrofinanceLoans/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1053,6 +1558,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/OnlineStoreRequirements/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/OnlineStoreRequirements/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/OnlineStoreRequirements/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/OnlineStoreRequirements/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/OnlineStoreRequirements/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1062,6 +1568,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/OnlineStoreRequirements/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/OnlineStoreRequirements/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/OnlineStoreRequirements/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/OnlineStoreRequirements/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/OnlineStoreRequirements/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1071,6 +1578,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/OnlineStoreRequirements/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/OnlineStoreRequirements/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/OnlineStoreRequirements/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/OnlineStoreRequirements/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/OnlineStoreRequirements/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/OnlineStoreRequirements/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/OnlineStoreRequirements/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/OnlineStoreRequirements/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/OnlineStoreRequirements/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/OnlineStoreRequirements/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/OnlineStoreRequirements/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1080,6 +1598,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PersonalDataProtection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PersonalDataProtection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PersonalDataProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PersonalDataProtection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PersonalDataProtection/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1089,6 +1608,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PersonalDataProtection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PersonalDataProtection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PersonalDataProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PersonalDataProtection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PersonalDataProtection/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1098,6 +1618,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PersonalDataProtection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PersonalDataProtection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PersonalDataProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PersonalDataProtection/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PersonalDataProtection/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/PersonalDataProtection/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PersonalDataProtection/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PersonalDataProtection/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PersonalDataProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PersonalDataProtection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PersonalDataProtection/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1107,6 +1638,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BrandProtection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BrandProtection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BrandProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BrandProtection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BrandProtection/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1116,6 +1648,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BrandProtection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BrandProtection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BrandProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BrandProtection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BrandProtection/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1125,6 +1658,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BrandProtection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BrandProtection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BrandProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BrandProtection/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BrandProtection/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/BrandProtection/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BrandProtection/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BrandProtection/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BrandProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BrandProtection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BrandProtection/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1134,6 +1678,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DirectorCriminalLiability/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DirectorCriminalLiability/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DirectorCriminalLiability/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DirectorCriminalLiability/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DirectorCriminalLiability/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1143,6 +1688,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DirectorCriminalLiability/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DirectorCriminalLiability/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DirectorCriminalLiability/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DirectorCriminalLiability/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DirectorCriminalLiability/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1152,6 +1698,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DirectorCriminalLiability/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DirectorCriminalLiability/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DirectorCriminalLiability/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DirectorCriminalLiability/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DirectorCriminalLiability/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/DirectorCriminalLiability/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DirectorCriminalLiability/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DirectorCriminalLiability/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DirectorCriminalLiability/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DirectorCriminalLiability/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DirectorCriminalLiability/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1161,6 +1718,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BranchVsSubsidiary/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BranchVsSubsidiary/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BranchVsSubsidiary/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BranchVsSubsidiary/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BranchVsSubsidiary/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1170,6 +1728,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BranchVsSubsidiary/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BranchVsSubsidiary/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BranchVsSubsidiary/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BranchVsSubsidiary/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BranchVsSubsidiary/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1179,6 +1738,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BranchVsSubsidiary/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BranchVsSubsidiary/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BranchVsSubsidiary/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BranchVsSubsidiary/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BranchVsSubsidiary/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/BranchVsSubsidiary/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/BranchVsSubsidiary/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/BranchVsSubsidiary/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/BranchVsSubsidiary/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/BranchVsSubsidiary/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/BranchVsSubsidiary/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1188,6 +1758,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FranchiseAgreement/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FranchiseAgreement/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FranchiseAgreement/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FranchiseAgreement/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FranchiseAgreement/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1197,6 +1768,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FranchiseAgreement/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FranchiseAgreement/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FranchiseAgreement/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FranchiseAgreement/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FranchiseAgreement/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1206,6 +1778,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FranchiseAgreement/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FranchiseAgreement/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FranchiseAgreement/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FranchiseAgreement/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FranchiseAgreement/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/FranchiseAgreement/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/FranchiseAgreement/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/FranchiseAgreement/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/FranchiseAgreement/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/FranchiseAgreement/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/FranchiseAgreement/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1215,6 +1798,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ShareTransferLLC/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ShareTransferLLC/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ShareTransferLLC/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ShareTransferLLC/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ShareTransferLLC/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1224,6 +1808,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ShareTransferLLC/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ShareTransferLLC/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ShareTransferLLC/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ShareTransferLLC/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ShareTransferLLC/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1233,6 +1818,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ShareTransferLLC/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ShareTransferLLC/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ShareTransferLLC/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ShareTransferLLC/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ShareTransferLLC/" />
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/ShareTransferLLC/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ShareTransferLLC/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ShareTransferLLC/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ShareTransferLLC/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ShareTransferLLC/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ShareTransferLLC/" />
     <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
@@ -1242,6 +1838,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/UnsignedContract/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/UnsignedContract/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/UnsignedContract/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/UnsignedContract/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/UnsignedContract/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1251,6 +1848,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/UnsignedContract/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/UnsignedContract/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/UnsignedContract/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/UnsignedContract/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/UnsignedContract/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1260,6 +1858,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/UnsignedContract/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/UnsignedContract/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/UnsignedContract/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/UnsignedContract/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/UnsignedContract/" />
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/UnsignedContract/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/UnsignedContract/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/UnsignedContract/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/UnsignedContract/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/UnsignedContract/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/UnsignedContract/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1269,6 +1878,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CryptoExchangeLicence/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CryptoExchangeLicence/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CryptoExchangeLicence/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CryptoExchangeLicence/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CryptoExchangeLicence/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1278,6 +1888,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CryptoExchangeLicence/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CryptoExchangeLicence/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CryptoExchangeLicence/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CryptoExchangeLicence/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CryptoExchangeLicence/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1287,6 +1898,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CryptoExchangeLicence/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CryptoExchangeLicence/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CryptoExchangeLicence/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CryptoExchangeLicence/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CryptoExchangeLicence/" />
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/CryptoExchangeLicence/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CryptoExchangeLicence/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CryptoExchangeLicence/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CryptoExchangeLicence/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CryptoExchangeLicence/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CryptoExchangeLicence/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1296,6 +1918,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForeignBranchRegistration/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForeignBranchRegistration/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForeignBranchRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForeignBranchRegistration/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForeignBranchRegistration/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1305,6 +1928,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForeignBranchRegistration/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForeignBranchRegistration/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForeignBranchRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForeignBranchRegistration/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForeignBranchRegistration/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1314,6 +1938,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForeignBranchRegistration/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForeignBranchRegistration/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForeignBranchRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForeignBranchRegistration/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForeignBranchRegistration/" />
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/ForeignBranchRegistration/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ForeignBranchRegistration/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ForeignBranchRegistration/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ForeignBranchRegistration/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ForeignBranchRegistration/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ForeignBranchRegistration/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1323,6 +1958,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/TaxInspection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/TaxInspection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/TaxInspection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/TaxInspection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/TaxInspection/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1332,6 +1968,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/TaxInspection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/TaxInspection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/TaxInspection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/TaxInspection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/TaxInspection/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1341,6 +1978,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/TaxInspection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/TaxInspection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/TaxInspection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/TaxInspection/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/TaxInspection/" />
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/TaxInspection/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/TaxInspection/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/TaxInspection/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/TaxInspection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/TaxInspection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/TaxInspection/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1350,6 +1998,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InsolvencyProcedure/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InsolvencyProcedure/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InsolvencyProcedure/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InsolvencyProcedure/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InsolvencyProcedure/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1359,6 +2008,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InsolvencyProcedure/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InsolvencyProcedure/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InsolvencyProcedure/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InsolvencyProcedure/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InsolvencyProcedure/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1368,6 +2018,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InsolvencyProcedure/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InsolvencyProcedure/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InsolvencyProcedure/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InsolvencyProcedure/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InsolvencyProcedure/" />
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/InsolvencyProcedure/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/InsolvencyProcedure/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/InsolvencyProcedure/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/InsolvencyProcedure/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/InsolvencyProcedure/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/InsolvencyProcedure/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1377,6 +2038,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ClientDatabaseTheft/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ClientDatabaseTheft/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ClientDatabaseTheft/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ClientDatabaseTheft/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ClientDatabaseTheft/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1386,6 +2048,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ClientDatabaseTheft/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ClientDatabaseTheft/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ClientDatabaseTheft/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ClientDatabaseTheft/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ClientDatabaseTheft/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1395,6 +2058,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ClientDatabaseTheft/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ClientDatabaseTheft/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ClientDatabaseTheft/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ClientDatabaseTheft/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ClientDatabaseTheft/" />
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/ClientDatabaseTheft/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ClientDatabaseTheft/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ClientDatabaseTheft/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ClientDatabaseTheft/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ClientDatabaseTheft/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ClientDatabaseTheft/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1404,6 +2078,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PropertyConfiscation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PropertyConfiscation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PropertyConfiscation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PropertyConfiscation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PropertyConfiscation/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1413,6 +2088,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PropertyConfiscation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PropertyConfiscation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PropertyConfiscation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PropertyConfiscation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PropertyConfiscation/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1422,6 +2098,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PropertyConfiscation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PropertyConfiscation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PropertyConfiscation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PropertyConfiscation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PropertyConfiscation/" />
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/PropertyConfiscation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/PropertyConfiscation/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/PropertyConfiscation/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/PropertyConfiscation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/PropertyConfiscation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/PropertyConfiscation/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1431,6 +2118,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DeportationAsPunishment/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DeportationAsPunishment/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DeportationAsPunishment/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DeportationAsPunishment/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DeportationAsPunishment/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1440,6 +2128,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DeportationAsPunishment/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DeportationAsPunishment/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DeportationAsPunishment/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DeportationAsPunishment/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DeportationAsPunishment/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1449,6 +2138,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DeportationAsPunishment/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DeportationAsPunishment/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DeportationAsPunishment/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DeportationAsPunishment/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DeportationAsPunishment/" />
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/DeportationAsPunishment/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DeportationAsPunishment/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DeportationAsPunishment/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DeportationAsPunishment/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DeportationAsPunishment/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DeportationAsPunishment/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1458,6 +2158,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/StartupIPProtection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/StartupIPProtection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/StartupIPProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/StartupIPProtection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/StartupIPProtection/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1467,6 +2168,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/StartupIPProtection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/StartupIPProtection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/StartupIPProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/StartupIPProtection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/StartupIPProtection/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1476,6 +2178,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/StartupIPProtection/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/StartupIPProtection/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/StartupIPProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/StartupIPProtection/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/StartupIPProtection/" />
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/StartupIPProtection/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/StartupIPProtection/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/StartupIPProtection/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/StartupIPProtection/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/StartupIPProtection/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/StartupIPProtection/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1485,6 +2198,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/EmploymentTermination/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/EmploymentTermination/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/EmploymentTermination/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/EmploymentTermination/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/EmploymentTermination/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1494,6 +2208,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/EmploymentTermination/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/EmploymentTermination/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/EmploymentTermination/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/EmploymentTermination/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/EmploymentTermination/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1503,6 +2218,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/EmploymentTermination/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/EmploymentTermination/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/EmploymentTermination/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/EmploymentTermination/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/EmploymentTermination/" />
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/EmploymentTermination/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/EmploymentTermination/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/EmploymentTermination/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/EmploymentTermination/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/EmploymentTermination/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/EmploymentTermination/" />
     <lastmod>2026-08-22</lastmod>
     <priority>0.7</priority>
@@ -1512,6 +2238,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CompanyForms/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CompanyForms/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CompanyForms/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CompanyForms/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CompanyForms/" />
     <lastmod>2026-07-03</lastmod>
     <priority>0.7</priority>
@@ -1521,6 +2248,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CompanyForms/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CompanyForms/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CompanyForms/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CompanyForms/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CompanyForms/" />
     <lastmod>2026-07-03</lastmod>
     <priority>0.7</priority>
@@ -1530,6 +2258,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CompanyForms/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CompanyForms/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CompanyForms/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CompanyForms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CompanyForms/" />
+    <lastmod>2026-07-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/CompanyForms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CompanyForms/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CompanyForms/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CompanyForms/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CompanyForms/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CompanyForms/" />
     <lastmod>2026-07-03</lastmod>
     <priority>0.7</priority>
@@ -1539,6 +2278,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ArbitralAward/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ArbitralAward/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ArbitralAward/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ArbitralAward/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ArbitralAward/" />
     <lastmod>2026-06-11</lastmod>
     <priority>0.7</priority>
@@ -1548,6 +2288,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ArbitralAward/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ArbitralAward/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ArbitralAward/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ArbitralAward/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ArbitralAward/" />
     <lastmod>2026-06-11</lastmod>
     <priority>0.7</priority>
@@ -1557,6 +2298,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ArbitralAward/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ArbitralAward/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ArbitralAward/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ArbitralAward/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ArbitralAward/" />
+    <lastmod>2026-06-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/ArbitralAward/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/ArbitralAward/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/ArbitralAward/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/ArbitralAward/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/ArbitralAward/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/ArbitralAward/" />
     <lastmod>2026-06-11</lastmod>
     <priority>0.7</priority>
@@ -1566,6 +2318,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CompanyReliability/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CompanyReliability/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CompanyReliability/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CompanyReliability/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CompanyReliability/" />
     <lastmod>2026-06-11</lastmod>
     <priority>0.7</priority>
@@ -1575,6 +2328,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CompanyReliability/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CompanyReliability/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CompanyReliability/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CompanyReliability/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CompanyReliability/" />
     <lastmod>2026-06-11</lastmod>
     <priority>0.7</priority>
@@ -1584,6 +2338,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CompanyReliability/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CompanyReliability/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CompanyReliability/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CompanyReliability/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CompanyReliability/" />
+    <lastmod>2026-06-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/CompanyReliability/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/CompanyReliability/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/CompanyReliability/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/CompanyReliability/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/CompanyReliability/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/CompanyReliability/" />
     <lastmod>2026-06-11</lastmod>
     <priority>0.7</priority>
@@ -1593,6 +2358,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DebtRecoveryAndLoans/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DebtRecoveryAndLoans/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DebtRecoveryAndLoans/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DebtRecoveryAndLoans/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DebtRecoveryAndLoans/" />
     <lastmod>2026-06-11</lastmod>
     <priority>0.7</priority>
@@ -1602,6 +2368,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DebtRecoveryAndLoans/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DebtRecoveryAndLoans/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DebtRecoveryAndLoans/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DebtRecoveryAndLoans/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DebtRecoveryAndLoans/" />
     <lastmod>2026-06-11</lastmod>
     <priority>0.7</priority>
@@ -1611,6 +2378,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DebtRecoveryAndLoans/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DebtRecoveryAndLoans/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DebtRecoveryAndLoans/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DebtRecoveryAndLoans/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DebtRecoveryAndLoans/" />
+    <lastmod>2026-06-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/DebtRecoveryAndLoans/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/DebtRecoveryAndLoans/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/DebtRecoveryAndLoans/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/DebtRecoveryAndLoans/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/DebtRecoveryAndLoans/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/DebtRecoveryAndLoans/" />
     <lastmod>2026-06-11</lastmod>
     <priority>0.7</priority>
@@ -1620,6 +2398,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/LabourRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/LabourRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/LabourRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/LabourRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/LabourRegulation/" />
     <lastmod>2026-02-28</lastmod>
     <priority>0.7</priority>
@@ -1629,6 +2408,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/LabourRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/LabourRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/LabourRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/LabourRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/LabourRegulation/" />
     <lastmod>2026-02-28</lastmod>
     <priority>0.7</priority>
@@ -1638,6 +2418,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/LabourRegulation/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/LabourRegulation/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/LabourRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/LabourRegulation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/LabourRegulation/" />
+    <lastmod>2026-02-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/LabourRegulation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/LabourRegulation/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/LabourRegulation/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/LabourRegulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/LabourRegulation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/LabourRegulation/" />
     <lastmod>2026-02-28</lastmod>
     <priority>0.7</priority>
@@ -1647,6 +2438,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/VirtualAssets/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/VirtualAssets/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/VirtualAssets/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/VirtualAssets/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/VirtualAssets/" />
     <lastmod>2026-02-28</lastmod>
     <priority>0.7</priority>
@@ -1656,6 +2448,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/VirtualAssets/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/VirtualAssets/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/VirtualAssets/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/VirtualAssets/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/VirtualAssets/" />
     <lastmod>2026-02-28</lastmod>
     <priority>0.7</priority>
@@ -1665,6 +2458,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/VirtualAssets/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/VirtualAssets/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/VirtualAssets/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/VirtualAssets/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/VirtualAssets/" />
+    <lastmod>2026-02-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/blog/VirtualAssets/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/blog/VirtualAssets/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/blog/VirtualAssets/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/blog/VirtualAssets/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/blog/VirtualAssets/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/blog/VirtualAssets/" />
     <lastmod>2026-02-28</lastmod>
     <priority>0.7</priority>
@@ -1674,6 +2478,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/contact/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/contact/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/contact/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/contact/" />
     <priority>0.9</priority>
   </url>
@@ -1682,6 +2487,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/contact/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/contact/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/contact/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/contact/" />
     <priority>0.9</priority>
   </url>
@@ -1690,6 +2496,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/contact/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/contact/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/contact/" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/contact/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/contact/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/contact/" />
     <priority>0.9</priority>
   </url>
@@ -1698,6 +2514,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/giorgi-shalamberidze/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/giorgi-shalamberidze/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/giorgi-shalamberidze/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/giorgi-shalamberidze/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/giorgi-shalamberidze/" />
     <priority>0.7</priority>
   </url>
@@ -1706,6 +2523,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/giorgi-shalamberidze/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/giorgi-shalamberidze/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/giorgi-shalamberidze/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/giorgi-shalamberidze/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/giorgi-shalamberidze/" />
     <priority>0.7</priority>
   </url>
@@ -1714,6 +2532,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/giorgi-shalamberidze/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/giorgi-shalamberidze/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/giorgi-shalamberidze/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/giorgi-shalamberidze/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/giorgi-shalamberidze/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/lawyers/giorgi-shalamberidze/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/giorgi-shalamberidze/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/giorgi-shalamberidze/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/giorgi-shalamberidze/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/giorgi-shalamberidze/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/giorgi-shalamberidze/" />
     <priority>0.7</priority>
   </url>
@@ -1722,6 +2550,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/mikheil-rekhviashvili/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/mikheil-rekhviashvili/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/mikheil-rekhviashvili/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/mikheil-rekhviashvili/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/mikheil-rekhviashvili/" />
     <priority>0.7</priority>
   </url>
@@ -1730,6 +2559,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/mikheil-rekhviashvili/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/mikheil-rekhviashvili/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/mikheil-rekhviashvili/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/mikheil-rekhviashvili/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/mikheil-rekhviashvili/" />
     <priority>0.7</priority>
   </url>
@@ -1738,6 +2568,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/mikheil-rekhviashvili/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/mikheil-rekhviashvili/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/mikheil-rekhviashvili/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/mikheil-rekhviashvili/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/mikheil-rekhviashvili/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/lawyers/mikheil-rekhviashvili/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/mikheil-rekhviashvili/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/mikheil-rekhviashvili/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/mikheil-rekhviashvili/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/mikheil-rekhviashvili/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/mikheil-rekhviashvili/" />
     <priority>0.7</priority>
   </url>
@@ -1746,6 +2586,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/saba-kevkhishvili/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/saba-kevkhishvili/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/saba-kevkhishvili/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/saba-kevkhishvili/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/saba-kevkhishvili/" />
     <priority>0.7</priority>
   </url>
@@ -1754,6 +2595,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/saba-kevkhishvili/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/saba-kevkhishvili/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/saba-kevkhishvili/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/saba-kevkhishvili/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/saba-kevkhishvili/" />
     <priority>0.7</priority>
   </url>
@@ -1762,6 +2604,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/saba-kevkhishvili/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/saba-kevkhishvili/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/saba-kevkhishvili/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/saba-kevkhishvili/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/saba-kevkhishvili/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/lawyers/saba-kevkhishvili/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/lawyers/saba-kevkhishvili/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/lawyers/saba-kevkhishvili/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/lawyers/saba-kevkhishvili/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/lawyers/saba-kevkhishvili/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/lawyers/saba-kevkhishvili/" />
     <priority>0.7</priority>
   </url>
@@ -1770,6 +2622,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/" />
     <priority>0.8</priority>
   </url>
@@ -1778,6 +2631,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/" />
     <priority>0.8</priority>
   </url>
@@ -1786,6 +2640,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/vacancies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/" />
     <priority>0.8</priority>
   </url>
@@ -1794,6 +2658,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/administraciuli-asistenti/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/administraciuli-asistenti/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/administraciuli-asistenti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/administraciuli-asistenti/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/administraciuli-asistenti/" />
     <priority>0.7</priority>
   </url>
@@ -1802,6 +2667,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/administraciuli-asistenti/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/administraciuli-asistenti/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/administraciuli-asistenti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/administraciuli-asistenti/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/administraciuli-asistenti/" />
     <priority>0.7</priority>
   </url>
@@ -1810,6 +2676,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/administraciuli-asistenti/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/administraciuli-asistenti/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/administraciuli-asistenti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/administraciuli-asistenti/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/administraciuli-asistenti/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/vacancies/administraciuli-asistenti/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/administraciuli-asistenti/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/administraciuli-asistenti/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/administraciuli-asistenti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/administraciuli-asistenti/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/administraciuli-asistenti/" />
     <priority>0.7</priority>
   </url>
@@ -1818,6 +2694,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/iuridiuli-mkvlevari/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/iuridiuli-mkvlevari/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/iuridiuli-mkvlevari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/iuridiuli-mkvlevari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/iuridiuli-mkvlevari/" />
     <priority>0.7</priority>
   </url>
@@ -1826,6 +2703,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/iuridiuli-mkvlevari/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/iuridiuli-mkvlevari/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/iuridiuli-mkvlevari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/iuridiuli-mkvlevari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/iuridiuli-mkvlevari/" />
     <priority>0.7</priority>
   </url>
@@ -1834,6 +2712,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/iuridiuli-mkvlevari/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/iuridiuli-mkvlevari/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/iuridiuli-mkvlevari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/iuridiuli-mkvlevari/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/iuridiuli-mkvlevari/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/vacancies/iuridiuli-mkvlevari/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/iuridiuli-mkvlevari/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/iuridiuli-mkvlevari/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/iuridiuli-mkvlevari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/iuridiuli-mkvlevari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/iuridiuli-mkvlevari/" />
     <priority>0.7</priority>
   </url>
@@ -1842,6 +2730,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/marketingis-spetsialisti/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/marketingis-spetsialisti/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/marketingis-spetsialisti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/marketingis-spetsialisti/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/marketingis-spetsialisti/" />
     <priority>0.7</priority>
   </url>
@@ -1850,6 +2739,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/marketingis-spetsialisti/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/marketingis-spetsialisti/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/marketingis-spetsialisti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/marketingis-spetsialisti/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/marketingis-spetsialisti/" />
     <priority>0.7</priority>
   </url>
@@ -1858,6 +2748,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/marketingis-spetsialisti/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/marketingis-spetsialisti/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/marketingis-spetsialisti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/marketingis-spetsialisti/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/marketingis-spetsialisti/" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/vacancies/marketingis-spetsialisti/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/vacancies/marketingis-spetsialisti/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/vacancies/marketingis-spetsialisti/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/vacancies/marketingis-spetsialisti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/vacancies/marketingis-spetsialisti/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/vacancies/marketingis-spetsialisti/" />
     <priority>0.7</priority>
   </url>
@@ -1866,6 +2766,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/privacy-policy/" />
     <priority>0.3</priority>
   </url>
@@ -1874,6 +2775,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/privacy-policy/" />
     <priority>0.3</priority>
   </url>
@@ -1882,6 +2784,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/privacy-policy/" />
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/privacy-policy/" />
     <priority>0.3</priority>
   </url>
@@ -1890,6 +2802,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/cookie-policy/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/cookie-policy/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/cookie-policy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/cookie-policy/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/cookie-policy/" />
     <priority>0.3</priority>
   </url>
@@ -1898,6 +2811,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/cookie-policy/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/cookie-policy/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/cookie-policy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/cookie-policy/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/cookie-policy/" />
     <priority>0.3</priority>
   </url>
@@ -1906,6 +2820,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/cookie-policy/" />
     <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/cookie-policy/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/cookie-policy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/cookie-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/cookie-policy/" />
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lbp.ge/de/cookie-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lbp.ge/en/cookie-policy/" />
+    <xhtml:link rel="alternate" hreflang="ka" href="https://lbp.ge/ka/cookie-policy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lbp.ge/ru/cookie-policy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lbp.ge/de/cookie-policy/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lbp.ge/en/cookie-policy/" />
     <priority>0.3</priority>
   </url>

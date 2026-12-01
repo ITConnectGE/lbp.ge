@@ -2,10 +2,31 @@
   "use strict";
 
   var path = window.location.pathname;
-  var lang = /^\/ru(\/|$)/.test(path) ? "ru" : (path.startsWith("/ka") ? "ka" : "en");
+  var lang = (path.match(/^\/(ka|ru|de)(\/|$)/) || [0, "en"])[1];
   var base = "/" + lang + "/";
 
-  var t = lang === "ru"
+  var t = lang === "de"
+    ? {
+        home: "Start",
+        about: "Über uns",
+        aboutGroup: "Über uns",
+        founder: "Gründer",
+        keyPeople: "Team",
+        services: "Rechtsgebiete",
+        clientsGroup: "Mandanten",
+        clients: "Mandanten",
+        results: "Ergebnisse",
+        jurisdictions: "Jurisdiktionen",
+        insightsGroup: "Insights",
+        publications: "Publikationen",
+        media: "Medien",
+        gallery: "Galerie",
+        faq: "FAQ",
+        careers: "Karriere",
+        contact: "Kontakt",
+        consultation: "Beratung buchen"
+      }
+    : lang === "ru"
     ? {
         home: "Главная",
         about: "О нас",
@@ -132,6 +153,7 @@
           '<option value="en">En</option>' +
           '<option value="ka">ქა</option>' +
           '<option value="ru">Ру</option>' +
+          '<option value="de">De</option>' +
         '</select>' +
       '</li>' +
       '<li><button id="themeToggle" aria-label="Switch to dark mode"></button></li>' +
@@ -141,6 +163,7 @@
         '<option value="en">En</option>' +
         '<option value="ka">ქა</option>' +
         '<option value="ru">Ру</option>' +
+        '<option value="de">De</option>' +
       '</select>' +
       '<button id="themeToggle" aria-label="Switch to dark mode"></button>' +
       '<div class="burger" onclick="toggleMenu()">' +

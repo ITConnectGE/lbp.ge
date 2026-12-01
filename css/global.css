@@ -3850,3 +3850,19 @@ body.contact-fab-open .back-to-top {
     bottom: 136px;
   }
 }
+
+/* German: long compound words - let the browser hyphenate so justified text and buttons don't break */
+html[lang="de"] body {
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+html[lang="de"] .header,
+html[lang="de"] .button,
+html[lang="de"] button {
+  -webkit-hyphens: manual;
+  hyphens: manual;
+}
+@media (max-width: 768px) {
+  html[lang="de"] .about .content .info p { text-align: left; }
+}

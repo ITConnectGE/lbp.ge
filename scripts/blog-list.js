@@ -7,7 +7,7 @@
   if (!list || !window.BLOG_POSTS) return;
 
   var PER_PAGE = 8;
-  var lang = /^\/ru(\/|$)/.test(window.location.pathname) ? "ru" : (window.location.pathname.indexOf("/ka") === 0 ? "ka" : "en");
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de)(\/|$)/) || [0, "en"])[1];
   var base = "/" + lang + "/blog/";
 
   var T = {
@@ -39,6 +39,20 @@
       countOne: "Найдена 1 публикация",
       countMany: "Найдено публикаций: {n}"
     },
+    de: {
+      all: "Alle",
+      searchLabel: "Publikationen durchsuchen",
+      clear: "Löschen",
+      min: "Min. Lesezeit",
+      more: "Weiterlesen",
+      prev: "Zurück",
+      next: "Weiter",
+      emptyTitle: "Keine Ergebnisse",
+      emptyText: "Versuchen Sie ein anderes Stichwort oder wählen Sie eine andere Kategorie.",
+      reset: "Filter zurücksetzen",
+      countOne: "1 Publikation gefunden",
+      countMany: "{n} Publikationen gefunden"
+    },
     en: {
       all: "All",
       searchLabel: "Search publications",
@@ -60,6 +74,8 @@
          "ივლისი", "აგვისტო", "სექტემბერი", "ოქტომბერი", "ნოემბერი", "დეკემბერი"],
     ru: ["января", "февраля", "марта", "апреля", "мая", "июня",
          "июля", "августа", "сентября", "октября", "ноября", "декабря"],
+    de: ["Januar", "Februar", "März", "April", "Mai", "Juni",
+         "Juli", "August", "September", "Oktober", "November", "Dezember"],
     en: ["January", "February", "March", "April", "May", "June",
          "July", "August", "September", "October", "November", "December"]
   }[lang];
@@ -67,9 +83,9 @@
   function fmtDate(iso) {
     var p = iso.split("-");
     var month = MONTHS[parseInt(p[1], 10) - 1];
-    return lang === "ka"
-      ? parseInt(p[2], 10) + " " + month + ", " + p[0]
-      : parseInt(p[2], 10) + " " + month + " " + p[0];
+    if (lang === "ka") return parseInt(p[2], 10) + " " + month + ", " + p[0];
+    if (lang === "de") return parseInt(p[2], 10) + ". " + month + " " + p[0];
+    return parseInt(p[2], 10) + " " + month + " " + p[0];
   }
 
   function esc(s) {

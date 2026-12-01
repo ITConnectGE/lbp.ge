@@ -1,8 +1,7 @@
 function getLanguageFromURL() {
   const path = window.location.pathname;
-  if (/^\/ru(\/|$)/.test(path)) return 'ru';
-  if (path.startsWith('/ka/') || path.startsWith('/ka')) return 'ka';
-  return 'en';
+  const m = path.match(/^\/(ka|ru|de)(\/|$)/);
+  return m ? m[1] : 'en';
 }
 
 function loadLanguageFile(language) {
@@ -501,7 +500,7 @@ function changeLanguage(language) {
 
   if (language === currentLang) return;
 
-  const newPath = path.replace(/^\/(en|ka|ru)(\/|$)/, '/' + language + '$2');
+  const newPath = path.replace(/^\/(en|ka|ru|de)(\/|$)/, '/' + language + '$2');
 
   window.location.href = newPath + window.location.hash;
 }

@@ -8,73 +8,85 @@ window.BLOG_CATEGORIES = [
     "key": "corporate",
     "ka": "კორპორაციული სამართალი",
     "en": "Corporate",
-    "ru": "Корпоративное право"
+    "ru": "Корпоративное право",
+    "de": "Gesellschaftsrecht"
   },
   {
     "key": "tax",
     "ka": "საგადასახადო",
     "en": "Tax",
-    "ru": "Налоги"
+    "ru": "Налоги",
+    "de": "Steuerrecht"
   },
   {
     "key": "labour",
     "ka": "შრომითი სამართალი",
     "en": "Employment",
-    "ru": "Трудовое право"
+    "ru": "Трудовое право",
+    "de": "Arbeitsrecht"
   },
   {
     "key": "disputes",
     "ka": "დავები და აღსრულება",
     "en": "Disputes",
-    "ru": "Споры и исполнение"
+    "ru": "Споры и исполнение",
+    "de": "Streitbeilegung & Vollstreckung"
   },
   {
     "key": "crypto",
     "ka": "კრიპტო და ვირტ. აქტივები",
     "en": "Crypto",
-    "ru": "Криптоактивы"
+    "ru": "Криптоактивы",
+    "de": "Krypto-Assets"
   },
   {
     "key": "criminal",
     "ka": "სისხლის სამართალი",
     "en": "Criminal",
-    "ru": "Уголовное право"
+    "ru": "Уголовное право",
+    "de": "Strafrecht"
   },
   {
     "key": "ip",
     "ka": "ინტელექტუალური საკუთრება",
     "en": "IP",
-    "ru": "Интеллектуальная собственность"
+    "ru": "Интеллектуальная собственность",
+    "de": "Geistiges Eigentum"
   },
   {
     "key": "it",
     "ka": "IT და მონაცემთა დაცვა",
     "en": "IT & Data",
-    "ru": "IT и защита данных"
+    "ru": "IT и защита данных",
+    "de": "IT & Datenschutz"
   },
   {
     "key": "permits",
     "ka": "ნებართვები და ლიცენზიები",
     "en": "Permits & Licensing",
-    "ru": "Разрешения и лицензии"
+    "ru": "Разрешения и лицензии",
+    "de": "Genehmigungen & Lizenzen"
   },
   {
     "key": "agri",
     "ka": "სამეურნეო სამართალი",
     "en": "Agricultural",
-    "ru": "Аграрное право"
+    "ru": "Аграрное право",
+    "de": "Agrarrecht"
   },
   {
     "key": "health",
     "ka": "სამედიცინო სამართალი",
     "en": "Medical",
-    "ru": "Медицинское право"
+    "ru": "Медицинское право",
+    "de": "Medizinrecht"
   },
   {
     "key": "sport",
     "ka": "სპორტის სამართალი",
     "en": "Sport",
-    "ru": "Спортивное право"
+    "ru": "Спортивное право",
+    "de": "Sportrecht"
   }
 ];
 
@@ -103,6 +115,12 @@ window.BLOG_POSTS = [
       "subtitle": "Какие санкции грозят бизнесу",
       "excerpt": "Задержанная декларация, неправильно выбранный товарный код, неточность в сопроводительном документе, это часто считается простой технической ошибкой.",
       "author": ""
+    },
+    "de": {
+      "title": "Verstöße gegen Zollvorschriften bei der Einfuhr",
+      "subtitle": "Welche Sanktionen Unternehmen drohen",
+      "excerpt": "Eine verspätete Anmeldung, ein falsch gewählter Warencode, eine Ungenauigkeit in einem Begleitdokument – all das gilt oft als einfacher technischer Fehler.",
+      "author": ""
     }
   },
   {
@@ -128,6 +146,12 @@ window.BLOG_POSTS = [
       "title": "Регистрация фармацевтической продукции в Грузии",
       "subtitle": "Сколько длится процесс",
       "excerpt": "Один из главных и важнейших вопросов, который задаёт фармацевтическая компания при выходе на рынок Грузии, это то, сколько продлится регистрация и когда она сможет выйти на…",
+      "author": ""
+    },
+    "de": {
+      "title": "Registrierung pharmazeutischer Produkte in Georgien",
+      "subtitle": "Wie lange dauert das Verfahren?",
+      "excerpt": "Eine der wichtigsten Fragen, die sich ein Pharmaunternehmen beim Eintritt in den georgischen Markt stellt, lautet: Wie lange dauert die Registrierung und wann kann es auf den Markt…",
       "author": ""
     }
   },
@@ -155,6 +179,12 @@ window.BLOG_POSTS = [
       "subtitle": "Налоговые льготы и условия",
       "excerpt": "С 2008 года в Грузии действуют территории, где обычные налоговые правила практически больше не действуют.",
       "author": ""
+    },
+    "de": {
+      "title": "Freie Industriezonen in Georgien",
+      "subtitle": "Steuervorteile und Bedingungen",
+      "excerpt": "Seit 2008 gibt es in Georgien Gebiete, in denen die gewöhnlichen Steuerregeln praktisch nicht mehr gelten.",
+      "author": ""
     }
   },
   {
@@ -180,6 +210,12 @@ window.BLOG_POSTS = [
       "title": "Регулирование игорного бизнеса в Грузии",
       "subtitle": "Кто получает лицензию и на каких условиях",
       "excerpt": "Тот, кто задумывается об открытии казино или салона игровых автоматов в Грузии, в первую очередь столкнётся с одним законом Законом Грузии \"Об организации лотерей, азартных и…",
+      "author": ""
+    },
+    "de": {
+      "title": "Regulierung des Glücksspielgeschäfts in Georgien",
+      "subtitle": "Wer eine Lizenz erhält und unter welchen Bedingungen",
+      "excerpt": "Wer in Georgien ein Kasino oder eine Spielautomatenhalle eröffnen möchte, stößt zuerst auf das Gesetz Georgiens „Über die Veranstaltung von Lotterien, Glücksspielen und Gewinnspielen“…",
       "author": ""
     }
   },
@@ -207,6 +243,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Решение иностранного суда, даже вступившее в законную силу, само по себе ничего не исполняет в Грузии.",
       "author": ""
+    },
+    "de": {
+      "title": "Anerkennung und Vollstreckung ausländischer Gerichtsurteile in Georgien",
+      "subtitle": "",
+      "excerpt": "Das Urteil eines ausländischen Gerichts wird in Georgien nicht von selbst vollstreckt, selbst wenn es rechtskräftig geworden ist.",
+      "author": ""
     }
   },
   {
@@ -232,6 +274,12 @@ window.BLOG_POSTS = [
       "title": "Спор о соавторстве в творческих проектах",
       "subtitle": "Кому принадлежит конечный продукт",
       "excerpt": "Группа людей вместе пишет песню, снимает короткометражный фильм, создаёт визуальный образ бренда или работает над книгой.",
+      "author": ""
+    },
+    "de": {
+      "title": "Streitigkeiten über Miturheberschaft in kreativen Projekten",
+      "subtitle": "Wem gehört das Endprodukt?",
+      "excerpt": "Eine Gruppe von Menschen schreibt gemeinsam einen Song, dreht einen Kurzfilm, entwickelt das visuelle Erscheinungsbild einer Marke oder arbeitet an einem Buch.",
       "author": ""
     }
   },
@@ -259,6 +307,12 @@ window.BLOG_POSTS = [
       "subtitle": "Какие штрафы грозят бизнесу",
       "excerpt": "Завод работает, поднимается дым, в ночную смену агрегат шумит на полную мощность, а соседний квартал уже месяцами пишет жалобы.",
       "author": ""
+    },
+    "de": {
+      "title": "Verstöße gegen Lärm-, Emissions- und Umweltstandards in Unternehmen",
+      "subtitle": "Welche Geldbußen einem Unternehmen drohen",
+      "excerpt": "Die Fabrik läuft, Rauch steigt auf, die Anlagen der Nachtschicht lärmen mit voller Lautstärke, und das Nachbarviertel schreibt seit Monaten Beschwerden…",
+      "author": ""
     }
   },
   {
@@ -284,6 +338,12 @@ window.BLOG_POSTS = [
       "title": "Спор онлайн-инфлюенсера и бренда",
       "subtitle": "Последствия нарушения рекламного контракта",
       "excerpt": "Бренд платит инфлюенсеру за рекламу продукта, а инфлюенсер не публикует пост, публикует его с опозданием или иначе, чем было согласовано, или наоборот: контент уже…",
+      "author": ""
+    },
+    "de": {
+      "title": "Streit zwischen Online-Influencer und Marke",
+      "subtitle": "Folgen der Verletzung eines Werbevertrags",
+      "excerpt": "Die Marke bezahlt den Influencer für die Bewerbung eines Produkts, und der Influencer veröffentlicht den Beitrag nicht, zu spät oder anders als vereinbart…",
       "author": ""
     }
   },
@@ -311,6 +371,12 @@ window.BLOG_POSTS = [
       "subtitle": "Два разных механизма",
       "excerpt": "Два предпринимателя открывают бизнес на одной и той же неделе: один, небольшую пивоварню, другой, супермаркет, где, наряду с другими товарами, будет продавать вино и сигареты.",
       "author": ""
+    },
+    "de": {
+      "title": "Alkohol und Tabak in Georgien",
+      "subtitle": "Zwei unterschiedliche Mechanismen",
+      "excerpt": "Zwei Unternehmer eröffnen in derselben Woche ein Geschäft: der eine eine kleine Brauerei, der andere einen Supermarkt, der neben anderen Waren auch Wein und Zigaretten verkaufen wird.",
+      "author": ""
     }
   },
   {
@@ -336,6 +402,12 @@ window.BLOG_POSTS = [
       "title": "Обжалование результатов государственных закупок",
       "subtitle": "Какой путь есть у проигравшего претендента",
       "excerpt": "Компания месяцами готовилась к государственному тендеру, соответствовала всем требованиям, но победила другая компания, причём при обстоятельствах, которые ставят под…",
+      "author": ""
+    },
+    "de": {
+      "title": "Anfechtung der Ergebnisse öffentlicher Vergabeverfahren",
+      "subtitle": "Welche Möglichkeiten hat ein unterlegener Bieter?",
+      "excerpt": "Ein Unternehmen hat sich monatelang auf eine staatliche Ausschreibung vorbereitet und alle Anforderungen erfüllt, doch gewonnen hat ein anderes – unter Umständen, die Zweifel an der Integrität des…",
       "author": ""
     }
   },
@@ -363,6 +435,12 @@ window.BLOG_POSTS = [
       "subtitle": "Какие обязанности есть у компании",
       "excerpt": "Кибератака для компании является одновременно технической и юридической проблемой.",
       "author": ""
+    },
+    "de": {
+      "title": "Cyberangriff und Datenpanne: Welche Pflichten hat ein Unternehmen?",
+      "subtitle": "",
+      "excerpt": "Ein Cyberangriff ist für ein Unternehmen zugleich ein technisches und ein rechtliches Problem.",
+      "author": ""
     }
   },
   {
@@ -388,6 +466,12 @@ window.BLOG_POSTS = [
       "title": "Правовое регулирование телемедицины в Грузии",
       "subtitle": "",
       "excerpt": "Онлайн-консультации с врачами, дистанционное обсуждение результатов анализов или консультации между региональным врачом и специалистом из Тбилиси уже стали обычной практикой.",
+      "author": ""
+    },
+    "de": {
+      "title": "Rechtliche Regulierung der Telemedizin in Georgien",
+      "subtitle": "",
+      "excerpt": "Online-Konsultationen beim Arzt, die Fernbesprechung von Laborbefunden oder die Beratung eines Arztes aus der Region mit einem Spezialisten in Tbilisi sind bereits gängige…",
       "author": ""
     }
   },
@@ -415,6 +499,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Спортивный спор часто решает время: сезон заканчивается, трансферное окно закрывается, возраст спортсмена ограничивает карьеру.",
       "author": ""
+    },
+    "de": {
+      "title": "Sportschiedsgerichtsbarkeit (CAS): Warum die Parteien sie wählen und wie man Berufung einlegt",
+      "subtitle": "",
+      "excerpt": "Über eine Sportstreitigkeit entscheidet oft die Zeit: Die Saison endet, das Transferfenster schließt sich, das Alter eines Sportlers begrenzt seine Karriere.",
+      "author": ""
     }
   },
   {
@@ -440,6 +530,12 @@ window.BLOG_POSTS = [
       "title": "Препараты для лечения СДВГ и правила их ввоза в Грузию из-за границы",
       "subtitle": "",
       "excerpt": "Некоторые препараты, используемые для лечения СДВГ, то есть синдрома дефицита внимания и гиперактивности, в Грузии подпадают под специальный правовой контроль.",
+      "author": ""
+    },
+    "de": {
+      "title": "ADHS-Medikamente und die Regeln für ihre Einfuhr nach Georgien aus dem Ausland",
+      "subtitle": "",
+      "excerpt": "Einige Medikamente zur Behandlung von ADHS, der Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung, unterliegen in Georgien einer besonderen rechtlichen Kontrolle.",
       "author": ""
     }
   },
@@ -467,6 +563,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Обвинение в совершении наркопреступления автоматически не означает, что лицо виновно.",
       "author": ""
+    },
+    "de": {
+      "title": "Die Rechte einer wegen eines Betäubungsmitteldelikts beschuldigten Person im Ermittlungsverfahren",
+      "subtitle": "",
+      "excerpt": "Wer einer Betäubungsmittelstraftat beschuldigt wird, ist damit nicht automatisch schuldig.",
+      "author": ""
     }
   },
   {
@@ -492,6 +594,12 @@ window.BLOG_POSTS = [
       "title": "Когда лекарственное средство считается наркотическим средством по законодательству Грузии?",
       "subtitle": "",
       "excerpt": "Лечебное назначение лекарственного средства само по себе не означает, что на него не распространяются правила оборота наркотических или психотропных веществ.",
+      "author": ""
+    },
+    "de": {
+      "title": "Wann gilt ein Arzneimittel nach georgischem Recht als Betäubungsmittel?",
+      "subtitle": "",
+      "excerpt": "Der therapeutische Zweck eines Arzneimittels bedeutet für sich genommen nicht, dass die Regeln über den Verkehr mit Betäubungsmitteln oder psychotropen Stoffen nicht für es gelten.",
       "author": ""
     }
   },
@@ -519,6 +627,12 @@ window.BLOG_POSTS = [
       "subtitle": "Какой существует риск",
       "excerpt": "Некоторые лекарственные препараты в Грузии подлежат специальному контролю, и их использование регулируется правилами, отличающимися от правил, применяемых к обычным…",
       "author": ""
+    },
+    "de": {
+      "title": "Einnahme psychotroper Arzneimittel ohne ärztliche Verordnung",
+      "subtitle": "Welches Risiko besteht",
+      "excerpt": "Einige Arzneimittel unterliegen in Georgien einer besonderen Kontrolle, und für ihre Verwendung gelten andere Regeln als für gewöhnliche Arzneimittel.",
+      "author": ""
     }
   },
   {
@@ -544,6 +658,12 @@ window.BLOG_POSTS = [
       "title": "Юридические условия получения государственной субсидии для фермерской деятельности",
       "subtitle": "",
       "excerpt": "Фермеры часто говорят о государственной субсидии, однако действующая программа формально предусматривает софинансирование.",
+      "author": ""
+    },
+    "de": {
+      "title": "Rechtliche Voraussetzungen für staatliche Subventionen in der Landwirtschaft",
+      "subtitle": "",
+      "excerpt": "Landwirte sprechen oft von staatlichen Subventionen, doch das geltende Programm sieht formal eine Kofinanzierung vor.",
       "author": ""
     }
   },
@@ -571,6 +691,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Сделки во время сбора винограда часто заключаются устно: виноградарь обещает поставить виноград, а винодел обещает цену и срок оплаты.",
       "author": ""
+    },
+    "de": {
+      "title": "Besonderheiten von Lieferverträgen in der Weinwirtschaft",
+      "subtitle": "",
+      "excerpt": "Geschäfte bei der Weinlese werden oft mündlich geschlossen: Der Winzer verspricht die Lieferung von Trauben, der Weinhersteller einen Preis und eine Zahlungsfrist.",
+      "author": ""
     }
   },
   {
@@ -596,6 +722,12 @@ window.BLOG_POSTS = [
       "title": "Право пользования оросительной водой и соседские споры",
       "subtitle": "",
       "excerpt": "Распределение оросительной воды часто становится источником напряжённости между соседними фермерами, особенно в засушливый период, когда количество воды ограничено.",
+      "author": ""
+    },
+    "de": {
+      "title": "Nutzungsrechte an Bewässerungswasser und Nachbarstreitigkeiten",
+      "subtitle": "",
+      "excerpt": "Die Verteilung von Bewässerungswasser sorgt oft für Spannungen zwischen benachbarten Landwirten, besonders in Dürreperioden, wenn die Wassermenge begrenzt ist.",
       "author": ""
     }
   },
@@ -623,6 +755,12 @@ window.BLOG_POSTS = [
       "subtitle": "Как закон защищает фермера от климатических рисков",
       "excerpt": "Климатические риски представляют собой ежегодный вызов для грузинского сельского хозяйства.",
       "author": ""
+    },
+    "de": {
+      "title": "Agrarversicherung",
+      "subtitle": "Wie das Gesetz Landwirte vor Klimarisiken schützt",
+      "excerpt": "Klimarisiken sind jedes Jahr eine Herausforderung für die georgische Landwirtschaft. Hagel, Überschwemmungen oder Stürme können in einer einzigen Saison die gesamte Ernte vernichten.",
+      "author": ""
     }
   },
   {
@@ -648,6 +786,12 @@ window.BLOG_POSTS = [
       "title": "Сертификация экохозяйств (органической продукции)",
       "subtitle": "Что требует закон",
       "excerpt": "Для потребителя надпись «био», «эко» или «органический» означает, что продукт произведён по особым правилам.",
+      "author": ""
+    },
+    "de": {
+      "title": "Zertifizierung des ökologischen Landbaus (Bio-Produkte)",
+      "subtitle": "Was das Gesetz verlangt",
+      "excerpt": "Für Verbraucher bedeutet die Aufschrift „bio“, „öko“ oder „organisch“, dass ein Produkt nach besonderen Regeln hergestellt wurde.",
       "author": ""
     }
   },
@@ -675,6 +819,12 @@ window.BLOG_POSTS = [
       "subtitle": "Этапы и сроки",
       "excerpt": "Добывать песок и гравий, минеральную воду или другие полезные ископаемые без лицензии нельзя.",
       "author": ""
+    },
+    "de": {
+      "title": "Lizenz zum Abbau von Bodenschätzen",
+      "subtitle": "Verfahrensschritte und Fristen",
+      "excerpt": "Der Abbau von Sand und Kies, Mineralwasser oder anderen Bodenschätzen ist ohne Lizenz nicht zulässig.",
+      "author": ""
     }
   },
   {
@@ -700,6 +850,12 @@ window.BLOG_POSTS = [
       "title": "Разрешение на пользование лесными ресурсами в Грузии",
       "subtitle": "Кому оно нужно и как его получить",
       "excerpt": "Рубка дров, сбор грибов или лекарственных растений, устройство временной пасеки, строительство туристического объекта в лесу: всё это лесопользование, но закон оценивает эти…",
+      "author": ""
+    },
+    "de": {
+      "title": "Genehmigung zur Nutzung von Waldressourcen in Georgien",
+      "subtitle": "Wer sie braucht und wie man sie erhält",
+      "excerpt": "Brennholz schlagen, Pilze oder Heilpflanzen sammeln, einen vorübergehenden Bienenstand einrichten, eine touristische Anlage im Wald errichten: All das ist Waldnutzung, doch das Gesetz…",
       "author": ""
     }
   },
@@ -727,6 +883,12 @@ window.BLOG_POSTS = [
       "subtitle": "На примере гидроэлектростанций",
       "excerpt": "Проект гидроэлектростанции (ГЭС) невозможен без воды, а в Грузии вода является собственностью государства.",
       "author": ""
+    },
+    "de": {
+      "title": "Genehmigung zur Nutzung von Wasserressourcen",
+      "subtitle": "Am Beispiel von Wasserkraftwerken",
+      "excerpt": "Ein Wasserkraftwerksprojekt ist ohne Wasser nicht denkbar, und in Georgien ist Wasser Eigentum des Staates.",
+      "author": ""
     }
   },
   {
@@ -752,6 +914,12 @@ window.BLOG_POSTS = [
       "title": "Арбитраж и разрешение международных споров в бизнесе в Грузии",
       "subtitle": "",
       "excerpt": "В деловых договорах стороны всё чаще выбирают альтернативный способ разрешения споров,арбитраж —-вместо судебного разбирательства, особенно в международных сделках, где…",
+      "author": ""
+    },
+    "de": {
+      "title": "Schiedsgerichtsbarkeit und internationale Streitbeilegung im Geschäftsverkehr in Georgien",
+      "subtitle": "",
+      "excerpt": "In Geschäftsverträgen wählen die Parteien zunehmend die Schiedsgerichtsbarkeit als alternative Methode der Streitbeilegung statt eines Gerichtsverfahrens, vor allem bei internationalen…",
       "author": ""
     }
   },
@@ -779,6 +947,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Продажа бизнеса в большинстве случаев не является простой процедурой - вопросы, возникающие в ходе этого процесса, зачастую сложнее, чем согласование цены.",
       "author": ""
+    },
+    "de": {
+      "title": "Verkauf oder Übertragung eines Unternehmens in Georgien",
+      "subtitle": "",
+      "excerpt": "Der Verkauf eines Unternehmens ist in den meisten Fällen kein einfaches Verfahren - die dabei auftretenden Fragen sind oft komplexer als die Einigung über den Preis.",
+      "author": ""
     }
   },
   {
@@ -804,6 +978,12 @@ window.BLOG_POSTS = [
       "title": "Ликвидация бизнеса в Грузии",
       "subtitle": "Что на самом деле означает закрытие компании",
       "excerpt": "Представьте, что деятельность вашего ООО больше не приносит прибыли, или вы просто переходите к другому проекту - и хотите, чтобы компания «просто закрылась».",
+      "author": ""
+    },
+    "de": {
+      "title": "Liquidation eines Unternehmens in Georgien",
+      "subtitle": "Was die Schließung einer Gesellschaft tatsächlich bedeutet",
+      "excerpt": "Stellen Sie sich vor, das Geschäft Ihrer GmbH (LLC) ist nicht mehr rentabel oder Sie wenden sich einem anderen Projekt zu – und Sie möchten, dass die Gesellschaft „einfach geschlossen“ wird.",
       "author": ""
     }
   },
@@ -831,6 +1011,12 @@ window.BLOG_POSTS = [
       "subtitle": "Что и когда нужно платить?",
       "excerpt": "Когда начинаешь бизнес, налоги чаще всего стоят в конце списка. Сначала идея, потом клиенты, потом продажи - а налоги?",
       "author": ""
+    },
+    "de": {
+      "title": "Steuerpflichten von Unternehmen in Georgien",
+      "subtitle": "Was müssen Sie wann zahlen?",
+      "excerpt": "Bei der Gründung eines Unternehmens stehen Steuern oft ganz unten auf der Liste. Zuerst die Idee, dann die Kunden, dann der Vertrieb - und die Steuern?",
+      "author": ""
     }
   },
   {
@@ -856,6 +1042,12 @@ window.BLOG_POSTS = [
       "title": "Субсидии для бизнеса и государственная поддержка",
       "subtitle": "Как их получить",
       "excerpt": "Государственная поддержка часто кажется чем-то далёким и бюрократическим.",
+      "author": ""
+    },
+    "de": {
+      "title": "Unternehmenssubventionen und staatliche Förderung",
+      "subtitle": "Wie Sie Zugang dazu erhalten",
+      "excerpt": "Staatliche Förderung erscheint oft als etwas Fernes und Bürokratisches.",
       "author": ""
     }
   },
@@ -883,6 +1075,12 @@ window.BLOG_POSTS = [
       "subtitle": "Требования и сроки",
       "excerpt": "Для иностранного инвестора, начинающего бизнес в Грузии, одним из первых практических вопросов является именно урегулирование разрешения на проживание.",
       "author": ""
+    },
+    "de": {
+      "title": "Aufenthaltserlaubnis für Investoren in Georgien",
+      "subtitle": "Voraussetzungen und Fristen",
+      "excerpt": "Für einen ausländischen Investor, der in Georgien ein Unternehmen gründet, ist eine der ersten praktischen Fragen die Regelung der Aufenthaltserlaubnis.",
+      "author": ""
     }
   },
   {
@@ -908,6 +1106,12 @@ window.BLOG_POSTS = [
       "title": "Экспорт в Европейский союз",
       "subtitle": "Какие сертификаты и правила необходимы",
       "excerpt": "Представьте, что всё уже решено, договор подписан, покупатель ждёт, груз почти готов - и только в последний момент выясняется, что продукции не хватает ветеринарного…",
+      "author": ""
+    },
+    "de": {
+      "title": "Export in die EU",
+      "subtitle": "Welche Zertifikate und Regeln erforderlich sind",
+      "excerpt": "Stellen Sie sich vor, alles ist entschieden, der Vertrag ist unterzeichnet, der Käufer wartet, die Sendung ist fast fertig — und erst im letzten Moment stellt sich heraus, dass das Produkt…",
       "author": ""
     }
   },
@@ -935,6 +1139,12 @@ window.BLOG_POSTS = [
       "subtitle": "Налоговые льготы и то, что должен знать инвестор",
       "excerpt": "Грузия годами остаётся одной из наиболее привлекательных юрисдикций для технологического бизнеса и бизнеса в сфере цифровых активов.",
       "author": ""
+    },
+    "de": {
+      "title": "Registrierung eines Unternehmens der Virtuellen Zone (IT/Tech/VASP) in Georgien",
+      "subtitle": "Steuervorteile und was Investoren wissen sollten",
+      "excerpt": "Georgien gehört seit Jahren zu den attraktivsten Rechtsordnungen für Technologie- und Digital-Asset-Unternehmen.",
+      "author": ""
     }
   },
   {
@@ -960,6 +1170,12 @@ window.BLOG_POSTS = [
       "title": "Мошенничество или недобросовестный партнер?",
       "subtitle": "Критерии уголовно-правовой оценки бизнес-сделок в Грузии",
       "excerpt": "Партнер не вернул долг. Поставщик не отгрузил товар.",
+      "author": ""
+    },
+    "de": {
+      "title": "Betrug oder unredlicher Partner?",
+      "subtitle": "Kriterien für die strafrechtliche Bewertung von Geschäftsvorgängen in Georgien",
+      "excerpt": "Ihr Partner hat die Schuld nicht zurückgezahlt. Der Lieferant hat die Ware nicht geliefert.",
       "author": ""
     }
   },
@@ -987,6 +1203,12 @@ window.BLOG_POSTS = [
       "subtitle": "Таможня, документы и расходы",
       "excerpt": "Бывают случаи, когда груз уже находится в пути в Грузию, а импортёр только тогда узнаёт, что не хватает какого-то документа, или вовсе не знал, что для его конкретного товара…",
       "author": ""
+    },
+    "de": {
+      "title": "Einstieg in den Import nach Georgien",
+      "subtitle": "Zoll, Dokumente und Kosten",
+      "excerpt": "Es kommt vor, dass die Ladung bereits unterwegs nach Georgien ist und der Importeur erst dann feststellt, dass ein Dokument fehlt, oder nicht wusste, dass eine Sondergenehmigung…",
+      "author": ""
     }
   },
   {
@@ -1012,6 +1234,12 @@ window.BLOG_POSTS = [
       "title": "Криптовалюта в бизнесе",
       "subtitle": "Правовое регулирование в Грузии",
       "excerpt": "Часто можно услышать мнение, что криптовалюта в Грузии никак не регулируется. Это утверждение не соответствует действительности уже более трёх лет.",
+      "author": ""
+    },
+    "de": {
+      "title": "Kryptowährungen im Geschäftsverkehr",
+      "subtitle": "Rechtliche Regelungen in Georgien",
+      "excerpt": "Oft heißt es, Kryptowährungen seien in Georgien nicht reguliert. Das stimmt seit mehr als drei Jahren nicht mehr.",
       "author": ""
     }
   },
@@ -1039,6 +1267,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Наряду с банковскими кредитами важное место в финансовом секторе Грузии занимают микрофинансовые организации (МФО) - альтернативный кредитный канал, особенно доступный малому…",
       "author": ""
+    },
+    "de": {
+      "title": "Mikrofinanzorganisationen und Kredite in Georgien",
+      "subtitle": "",
+      "excerpt": "Neben Bankkrediten nehmen Mikrofinanzorganisationen (MFO) einen wichtigen Platz im Finanzsektor Georgiens ein – als alternativer Kreditkanal, besonders zugänglich für kleine Unternehmen…",
+      "author": ""
     }
   },
   {
@@ -1064,6 +1298,12 @@ window.BLOG_POSTS = [
       "title": "Правовые требования к онлайн-магазинам в Грузии",
       "subtitle": "",
       "excerpt": "В течение долгого времени в Грузии не было специального закона, регулирующего онлайн-торговлю: бизнес работал на основании общих норм гражданского права и защиты прав…",
+      "author": ""
+    },
+    "de": {
+      "title": "Rechtliche Anforderungen an Online-Shops in Georgien",
+      "subtitle": "",
+      "excerpt": "Lange Zeit gab es in Georgien kein spezielles Gesetz für den Online-Handel: Unternehmen arbeiteten nach allgemeinem Zivilrecht und Verbraucherschutznormen, was in der Praxis viele Fragen offenließ…",
       "author": ""
     }
   },
@@ -1091,6 +1331,12 @@ window.BLOG_POSTS = [
       "subtitle": "Правила, похожие на GDPR",
       "excerpt": "Соглашение об ассоциации с Евросоюзом наложило на Грузию немало обязательств, но одним из самых практичных последствий для бизнеса стало обновление закона о защите…",
       "author": ""
+    },
+    "de": {
+      "title": "Schutz personenbezogener Daten in Georgien",
+      "subtitle": "Regeln nach dem Vorbild der DSGVO",
+      "excerpt": "Das Assoziierungsabkommen mit der EU hat Georgien viele Verpflichtungen auferlegt, doch eine der praktischsten Folgen für Unternehmen war die Novellierung des Datenschutzgesetzes…",
+      "author": ""
     }
   },
   {
@@ -1116,6 +1362,12 @@ window.BLOG_POSTS = [
       "title": "Как защитить ваш бренд, логотип и название в Грузии",
       "subtitle": "",
       "excerpt": "Представьте себе: годами вы создавали бренд, вкладывали время, деньги, репутацию, и в один день конкурент появляется на рынке точно с таким же названием или логотипом.",
+      "author": ""
+    },
+    "de": {
+      "title": "Wie Sie Ihre Marke, Ihr Logo und Ihren Namen in Georgien schützen",
+      "subtitle": "",
+      "excerpt": "Stellen Sie sich vor: Sie bauen jahrelang eine Marke auf, investieren Zeit, Geld und Ansehen – und eines Tages erscheint ein Wettbewerber mit genau demselben Namen oder Logo auf dem Markt.",
       "author": ""
     }
   },
@@ -1143,6 +1395,12 @@ window.BLOG_POSTS = [
       "subtitle": "Где проходит граница между коммерческим спором и преступлением",
       "excerpt": "Директор принял рискованное решение, компания понесла убытки, а партнер угрожает обратиться в полицию.",
       "author": ""
+    },
+    "de": {
+      "title": "Strafrechtliche Haftung des Geschäftsführers im Unternehmen",
+      "subtitle": "Wo die Grenze zwischen einem Handelsstreit und einer Straftat verläuft",
+      "excerpt": "Ein Geschäftsführer hat eine riskante Entscheidung getroffen, die Gesellschaft hat einen Verlust erlitten, und ein Gesellschafter droht mit der Polizei.",
+      "author": ""
     }
   },
   {
@@ -1168,6 +1426,12 @@ window.BLOG_POSTS = [
       "title": "Филиал иностранной компании или дочернее предприятие",
       "subtitle": "Регистрация в Грузии",
       "excerpt": "Представьте, что иностранная компания решила выйти на рынок Грузии. Скорее всего, первый вопрос, который возникает: открыть филиал или учредить независимую дочернюю компанию?",
+      "author": ""
+    },
+    "de": {
+      "title": "Zweigniederlassung oder Tochtergesellschaft eines ausländischen Unternehmens",
+      "subtitle": "Registrierung in Georgien",
+      "excerpt": "Stellen Sie sich vor, ein ausländisches Unternehmen beschließt, in den georgischen Markt einzutreten.",
       "author": ""
     }
   },
@@ -1195,6 +1459,12 @@ window.BLOG_POSTS = [
       "subtitle": "Правовая основа",
       "excerpt": "Представьте, что вы хотите открыть собственную сеть кафе или салонов красоты - не одну точку, а несколько в разных городах, управляемых чужими руками и за чужой счет.",
       "author": ""
+    },
+    "de": {
+      "title": "Franchisevertrag in Georgien",
+      "subtitle": "Rechtlicher Rahmen",
+      "excerpt": "Stellen Sie sich vor, Sie möchten Ihre eigene Kette von Cafés oder Schönheitssalons eröffnen – nicht nur einen Standort, sondern mehrere in verschiedenen Städten, mit fremdem Kapital…",
+      "author": ""
     }
   },
   {
@@ -1220,6 +1490,12 @@ window.BLOG_POSTS = [
       "title": "Передача доли в ООО",
       "subtitle": "Процедура и оговорки в договоре",
       "excerpt": "Бытует мнение, что продажа доли в ООО - процесс почти такой же бюрократический, как отчуждение недвижимости: требуется согласие остальных партнёров, беготня к нотариусу и так…",
+      "author": ""
+    },
+    "de": {
+      "title": "Übertragung eines Anteils an einer GmbH (LLC)",
+      "subtitle": "Verfahren und Vertragsklauseln",
+      "excerpt": "Es gibt die Ansicht, der Verkauf eines GmbH-Anteils sei fast so bürokratisch wie die Übertragung einer Immobilie – die Zustimmung der übrigen Gesellschafter sei erforderlich, man müsse zum Notar…",
       "author": ""
     }
   },
@@ -1247,6 +1523,12 @@ window.BLOG_POSTS = [
       "subtitle": "Может ли электронная переписка стать основанием возникновения обязательства?",
       "excerpt": "Представьте ситуацию: две стороны договариваются о цене, сроках и условиях поставки.",
       "author": ""
+    },
+    "de": {
+      "title": "Niemand hat den Vertrag unterschrieben",
+      "subtitle": "Kann elektronische Korrespondenz die Grundlage einer Verpflichtung sein?",
+      "excerpt": "Ein über WhatsApp oder E-Mail vereinbarter Preis und Termin kann von einem georgischen Gericht als verbindlicher Vertrag gewertet werden – worauf Richter tatsächlich achten.",
+      "author": ""
     }
   },
   {
@@ -1272,6 +1554,12 @@ window.BLOG_POSTS = [
       "title": "Криптовалютная биржа лишилась лицензии",
       "subtitle": "Кто несет ответственность за утраченные активы пользователей в Грузии",
       "excerpt": "Предположим ситуацию, при которой ваши криптоактивы годами хранились на бирже, зарегистрированной в Тбилиси, и в один день вы узнаете, что Национальный банк аннулировал…",
+      "author": ""
+    },
+    "de": {
+      "title": "Kryptobörse verliert ihre Lizenz",
+      "subtitle": "Wer in Georgien für verlorene Vermögenswerte der Nutzer haftet",
+      "excerpt": "Die Nationalbank widerruft die Registrierung einer Plattform, und das Konto ist nicht mehr erreichbar. Welche rechtlichen Mechanismen dem Nutzer tatsächlich bleiben.",
       "author": ""
     }
   },
@@ -1299,6 +1587,12 @@ window.BLOG_POSTS = [
       "subtitle": "Процедура и налоговые последствия",
       "excerpt": "Возьмём для примера немецкую инжиниринговую компанию, которая хочет работать над строительным проектом в Грузии, или турецкую торговую компанию, которой нужно местное…",
       "author": ""
+    },
+    "de": {
+      "title": "Registrierung der Zweigniederlassung eines ausländischen Unternehmens in Georgien",
+      "subtitle": "Verfahren und steuerliche Folgen",
+      "excerpt": "Zweigniederlassung oder Tochter-GmbH (LLC) – die Registrierungsschritte, die erforderlichen Dokumente und das anschließende Steuerregime der Betriebsstätte.",
+      "author": ""
     }
   },
   {
@@ -1324,6 +1618,12 @@ window.BLOG_POSTS = [
       "title": "Налоговый инспектор в компании",
       "subtitle": "Что делать в первые 10 минут",
       "excerpt": "Эту сцену уже знают многие компании, остальные рано или поздно с ней столкнутся: у дверей стоит человек, показывает удостоверение и заявляет, что пришёл из налоговой службы.",
+      "author": ""
+    },
+    "de": {
+      "title": "Ein Steuerprüfer ist im Unternehmen",
+      "subtitle": "Was Sie in den ersten 10 Minuten tun",
+      "excerpt": "Sechs Schritte in den ersten Minuten, die über den Verlauf des gesamten Steuerverfahrens entscheiden – und was Sie niemals sofort unterschreiben sollten.",
       "author": ""
     }
   },
@@ -1351,6 +1651,12 @@ window.BLOG_POSTS = [
       "subtitle": "Реформированное законодательство",
       "excerpt": "Речь идет о компании, которая после пандемии не смогла восстановить оборот, процентов по банковскому кредиту уже не хватает, а поставщики вместо скидок пишут иски.",
       "author": ""
+    },
+    "de": {
+      "title": "Insolvenzverfahren (Konkursverfahren) in Georgien",
+      "subtitle": "Die reformierte Gesetzgebung",
+      "excerpt": "Was das reformierte Gesetz einem Unternehmen bietet, das statt vereinzelter Rechtsstreitigkeiten eine geordnete, gleichzeitige Regelung mit allen Gläubigern benötigt.",
+      "author": ""
     }
   },
   {
@@ -1376,6 +1682,12 @@ window.BLOG_POSTS = [
       "title": "Сотрудник забрал клиентскую базу конкуренту",
       "subtitle": "Почему пункт о запрете конкуренции часто не работает",
       "excerpt": "Представьте ситуацию: менеджер по продажам, который проработал у вас три года и знает всю клиентскую базу, завтра переходит в конкурирующую компанию, и половина клиентов…",
+      "author": ""
+    },
+    "de": {
+      "title": "Ein Mitarbeiter hat den Kundenstamm zur Konkurrenz mitgenommen",
+      "subtitle": "Warum das Wettbewerbsverbot oft nicht greift",
+      "excerpt": "Sie haben ein Wettbewerbsverbot im Vertrag, und dennoch scheitert es vor Gericht – was tatsächlich darüber entscheidet, ob eine solche Klausel Bestand hat.",
       "author": ""
     }
   },
@@ -1403,6 +1715,12 @@ window.BLOG_POSTS = [
       "subtitle": "Что означает конфискация по законодательству Грузии",
       "excerpt": "Говоря об уголовном деле, мы обычно задаем два вопроса - сколько времени человек проведет в тюрьме или какой штраф заплатит.",
       "author": ""
+    },
+    "de": {
+      "title": "Vermögenseinziehung in Georgien",
+      "subtitle": "Was Einziehung nach georgischem Recht bedeutet",
+      "excerpt": "Ein Begriff, zwei völlig unterschiedliche Maßnahmen – und die Grenze, an der die Befugnis des Staates über das Vermögen eines Angeklagten endet.",
+      "author": ""
     }
   },
   {
@@ -1428,6 +1746,12 @@ window.BLOG_POSTS = [
       "title": "Депортация как вид наказания",
       "subtitle": "В каких случаях суд не выдворит осужденного иностранца из Грузии",
       "excerpt": "Ситуация, когда гражданин иностранного государства годами живет в Грузии, у него открыт бизнес, и однажды он оказывается замешан в правонарушении, которое предусматривает…",
+      "author": ""
+    },
+    "de": {
+      "title": "Ausweisung als Strafart",
+      "subtitle": "In welchen Fällen das Gericht einen verurteilten Ausländer nicht aus Georgien ausweist",
+      "excerpt": "Die Ausweisung nach Verbüßung der Strafe erfolgt nicht automatisch – das Gesetz nennt konkrete Gründe, bei denen sie überhaupt nicht angewendet wird.",
       "author": ""
     }
   },
@@ -1455,6 +1779,12 @@ window.BLOG_POSTS = [
       "subtitle": "Товарный знак, патент и авторское право",
       "excerpt": "Представьте ситуацию: вы два года работаете над стартапом, название и логотип уже узнаваемы, у вас есть клиенты, инвестор проявил интерес, и вдруг вы обнаруживаете, что…",
       "author": ""
+    },
+    "de": {
+      "title": "Schutz des geistigen Eigentums für Startups",
+      "subtitle": "Marke, Patent und Urheberrecht",
+      "excerpt": "Drei unterschiedliche Instrumente mit drei unterschiedlichen Zeitplänen – und der am günstigsten zu vermeidende Fehler im georgischen Startup-Umfeld.",
+      "author": ""
     }
   },
   {
@@ -1480,6 +1810,12 @@ window.BLOG_POSTS = [
       "title": "Прекращение трудового договора в Грузии",
       "subtitle": "Обязанности и риски работодателя",
       "excerpt": "Представьте ситуацию: вы увольняете сотрудника, думаете, что сделали всё в соответствии с законом, а через год суд обязывает вас восстановить его на работе и выплатить ему…",
+      "author": ""
+    },
+    "de": {
+      "title": "Beendigung des Arbeitsvertrags in Georgien",
+      "subtitle": "Pflichten und Risiken des Arbeitgebers",
+      "excerpt": "Das Arbeitsgesetzbuch legt eine abschließende Liste von Gründen fest. Der häufigste Fehler in der Praxis ist nicht der falsche Grund, sondern eine unzureichende Begründung.",
       "author": ""
     }
   },
@@ -1509,6 +1845,14 @@ window.BLOG_POSTS = [
       "author": "Иракли Тегадзе, LBP Law Office",
       "card": "/img/blog/03-company-forms-ru.png",
       "hero": "/img/blog/03-company-forms-ru.png"
+    },
+    "de": {
+      "title": "Die wichtigsten Gesellschaftsformen in Georgien",
+      "subtitle": "GmbH (LLC), Einzelunternehmer oder AG – welche Form ist die richtige?",
+      "excerpt": "GmbH (LLC), Einzelunternehmer oder AG – Haftung, Besteuerung und Unternehmensführung im direkten Vergleich in einer Tabelle.",
+      "author": "Irakli Tegadze, LBP Law Office",
+      "card": "/img/blog/03-company-forms-de.png",
+      "hero": "/img/blog/03-company-forms-de.png"
     }
   },
   {
@@ -1537,6 +1881,14 @@ window.BLOG_POSTS = [
       "author": "Тамар Мазанашвили, юрист LBP Law Office",
       "card": "/img/blog/04-arbitral-award-ru.png",
       "hero": "/img/blog/04-arbitral-award-ru.png"
+    },
+    "de": {
+      "title": "Anerkennung und Vollstreckung von Schiedssprüchen",
+      "subtitle": "Fünf praktische Hinweise",
+      "excerpt": "Fünf praktische Hinweise zu Gerichtsgebühren, Vollmachten, dem Original der Schiedsvereinbarung und Übersetzungen.",
+      "author": "Tamar Mazanashvili, Associate bei LBP Law Office",
+      "card": "/img/blog/04-arbitral-award-de.png",
+      "hero": "/img/blog/04-arbitral-award-de.png"
     }
   },
   {
@@ -1565,6 +1917,14 @@ window.BLOG_POSTS = [
       "author": "Тамар Мазанашвили, юрист LBP Law Office",
       "card": "/img/blog/05-due-diligence-ru.png",
       "hero": "/img/blog/05-due-diligence-ru.png"
+    },
+    "de": {
+      "title": "Wie Sie die Zuverlässigkeit eines georgischen Unternehmens prüfen",
+      "subtitle": "Due Diligence Schritt für Schritt",
+      "excerpt": "Due Diligence Schritt für Schritt: Registrierung, Eigentumsverhältnisse, Finanzlage, Prozesshistorie.",
+      "author": "Tamar Mazanashvili, Associate bei LBP Law Office",
+      "card": "/img/blog/05-due-diligence-de.png",
+      "hero": "/img/blog/05-due-diligence-de.png"
     }
   },
   {
@@ -1593,6 +1953,14 @@ window.BLOG_POSTS = [
       "author": "Тамар Мазанашвили, юрист LBP Law Office",
       "card": "/img/blog/06-debt-recovery-ru.png",
       "hero": "/img/blog/06-debt-recovery-ru.png"
+    },
+    "de": {
+      "title": "Forderungsbeitreibung & Unternehmenskredite",
+      "subtitle": "Ein praktischer Leitfaden für ausländische Unternehmen",
+      "excerpt": "Ein praktischer Leitfaden für ausländische Unternehmen zur Beitreibung von Forderungen und zur Finanzierung in Georgien.",
+      "author": "Tamar Mazanashvili, Associate bei LBP Law Office",
+      "card": "/img/blog/06-debt-recovery-de.png",
+      "hero": "/img/blog/06-debt-recovery-de.png"
     }
   },
   {
@@ -1621,6 +1989,14 @@ window.BLOG_POSTS = [
       "author": "Кета Медулашвили, помощник юриста LBP",
       "card": "/img/blog/07-internal-rules-ru.png",
       "hero": "/img/blog/07-internal-rules-ru.png"
+    },
+    "de": {
+      "title": "Interne Arbeitsordnung",
+      "subtitle": "Warum jedes Unternehmen eine braucht",
+      "excerpt": "Warum eine interne Arbeitsordnung für jedes Unternehmen mit Mitarbeitern in Georgien unverzichtbar ist.",
+      "author": "Keta Medulashvili, Legal Assistant bei LBP",
+      "card": "/img/blog/07-internal-rules-de.png",
+      "hero": "/img/blog/07-internal-rules-de.png"
     }
   },
   {
@@ -1649,6 +2025,14 @@ window.BLOG_POSTS = [
       "author": "Мариам Зауташвили, ведущий юрист LBP",
       "card": "/img/blog/08-virtual-assets-ru.png",
       "hero": "/img/blog/08-virtual-assets-ru.png"
+    },
+    "de": {
+      "title": "Virtuelle Vermögenswerte in Georgien",
+      "subtitle": "Regulierung und neue praktische Herausforderungen",
+      "excerpt": "Regulierung, Registrierung und praktische Herausforderungen für Anbieter von Kryptowährungsdienstleistungen nach georgischem Recht.",
+      "author": "Mariam Zautashvili, Leading Associate bei LBP",
+      "card": "/img/blog/08-virtual-assets-de.png",
+      "hero": "/img/blog/08-virtual-assets-de.png"
     }
   }
 ];

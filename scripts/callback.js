@@ -12,7 +12,7 @@
   window.__lbpCallback = true;
 
   var WEB3FORMS_KEY = "66e25aa4-b711-4842-aa1e-e455f79d34a0";
-  var lang = /^\/ru(\/|$)/.test(window.location.pathname) ? "ru" : (window.location.pathname.indexOf("/ka") === 0 ? "ka" : "en");
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de)(\/|$)/) || [0, "en"])[1];
 
   var T = {
     en: {
@@ -107,6 +107,53 @@
         "Спортивное право",
         "Налоги и частный капитал",
         "Другое",
+      ],
+    },
+    de: {
+      trigger: "Rückruf anfordern",
+      title: "Rückruf anfordern",
+      intro: "Ein qualifizierter Anwalt meldet sich noch heute bei Ihnen.",
+      practice: "Rechtsgebiet",
+      salutation: "Anrede",
+      firstName: "Vorname",
+      firstNamePh: "Vorname eingeben",
+      lastName: "Nachname",
+      lastNamePh: "Nachname eingeben",
+      nationality: "Staatsangehörigkeit",
+      residence: "Aktuelles Wohnsitzland",
+      phone: "Telefonnummer",
+      email: "E-Mail",
+      emailPh: "E-Mail-Adresse eingeben",
+      select: "Bitte wählen",
+      consent:
+        "Ich möchte per E-Mail Informationen und Neuigkeiten über LBP - Legal & Business Partners, Einladungen zu Veranstaltungen und Publikationen erhalten. Ausführliche Informationen zur Verarbeitung personenbezogener Daten finden Sie in unserer Datenschutzerklärung ",
+      here: "hier",
+      close: "Schließen",
+      submit: "Senden",
+      sending: "Wird gesendet...",
+      required: "Pflichtfeld",
+      invalidEmail: "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+      invalidPhone: "Bitte geben Sie eine gültige Telefonnummer ein",
+      error: "Senden fehlgeschlagen. Bitte versuchen Sie es erneut oder schreiben Sie an info@lbp.ge.",
+      successTitle: "Vielen Dank!",
+      successText: "Ihre Anfrage ist eingegangen. Unser Anwalt meldet sich in Kürze bei Ihnen.",
+      salutations: ["Herr", "Frau", "Dr.", "Prof."],
+      practices: [
+        "Verwaltungsrecht und Regulierung",
+        "Gesellschaftsrecht",
+        "Wettbewerbs- und Verbraucherschutzrecht",
+        "Strafrecht",
+        "Investitionen und Immobilien",
+        "Geistiges Eigentum und Datenschutz",
+        "Arbeitsrecht",
+        "Prozessvertretung, Schiedsverfahren und Mediation",
+        "Migration und Bankwesen",
+        "Öl und Gas",
+        "Projektfinanzierung",
+        "Restrukturierung und Insolvenz",
+        "Sportrecht",
+        "Steuern und Privatvermögen",
+        "Sonstiges",
       ],
     },
     ka: {
