@@ -3866,3 +3866,128 @@ html[lang="de"] button {
 @media (max-width: 768px) {
   html[lang="de"] .about .content .info p { text-align: left; }
 }
+
+/* ===== LANGUAGE SWITCHER (flags) ===== */
+.lang-switch {
+  position: relative;
+}
+.lang-switch-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--color-white);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  padding: 5px 8px;
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: border-color var(--transition), background var(--transition);
+}
+.lang-switch-btn:hover,
+.lang-switch-btn:focus-visible,
+.lang-switch.open .lang-switch-btn {
+  outline: none;
+  border-color: var(--color-accent);
+  background: rgba(255, 255, 255, 0.15);
+}
+.lang-flag {
+  width: 20px;
+  height: 14px;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.25);
+  flex-shrink: 0;
+}
+.lang-caret {
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform var(--transition);
+  opacity: 0.8;
+}
+.lang-switch.open .lang-caret {
+  transform: translateY(1px) rotate(-135deg);
+}
+.lang-switch-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 160px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--color-primary);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+  z-index: 1100;
+}
+.lang-switch.open .lang-switch-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.lang-switch-menu li {
+  margin: 0;
+  padding: 0;
+}
+.lang-switch-menu button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  background: none;
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--color-white);
+  font-family: 'Montserrat', 'Noto Sans Georgian', sans-serif;
+  font-size: 0.85rem;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.lang-switch-menu button:hover,
+.lang-switch-menu button:focus-visible {
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+}
+.lang-switch-menu button.active {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+[data-theme="dark"] .lang-switch-menu {
+  background: #0f1923;
+}
+@media (max-width: 900px) {
+  .nav li .lang-switch {
+    display: none;
+  }
+}
+
+/* Mobile menu: long CTA labels (RU/DE) wrap inside the 280px panel instead of overflowing it */
+@media (max-width: 900px) {
+  .header-cta {
+    white-space: normal;
+    line-height: 1.35;
+  }
+  .nav {
+    overflow-x: hidden;
+  }
+}
+@media (max-width: 900px) {
+  /* keep the mobile flag button under the open slide-in menu, like the old <select> */
+  .nav.open ~ .burder-content .lang-switch {
+    visibility: hidden;
+  }
+}

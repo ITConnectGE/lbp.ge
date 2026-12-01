@@ -92,6 +92,34 @@
   var header = document.querySelector(".header");
   if (!header) return;
 
+  var LANGS = [
+    { code: "en", label: "EN", name: "English", flag: "gb" },
+    { code: "ka", label: "KA", name: "ქართული", flag: "ge" },
+    { code: "ru", label: "RU", name: "Русский", flag: "ru" },
+    { code: "de", label: "DE", name: "Deutsch", flag: "de" }
+  ];
+
+  function flagImg(l) {
+    return '<img class="lang-flag" src="/img/flags/' + l.flag + '.svg" alt="" width="20" height="14" />';
+  }
+
+  function langSwitcher(id) {
+    var cur = LANGS.filter(function (l) { return l.code === lang; })[0] || LANGS[0];
+    var items = LANGS.map(function (l) {
+      return '<li><button type="button" role="option" data-lang="' + l.code + '"' +
+        (l.code === lang ? ' class="active" aria-selected="true"' : ' aria-selected="false"') +
+        ' lang="' + l.code + '">' + flagImg(l) + '<span>' + l.name + '</span></button></li>';
+    }).join('');
+    return (
+      '<div class="lang-switch" id="' + id + '">' +
+        '<button type="button" class="lang-switch-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language: ' + cur.name + '">' +
+          flagImg(cur) + '<span class="lang-code">' + cur.label + '</span><span class="lang-caret" aria-hidden="true"></span>' +
+        '</button>' +
+        '<ul class="lang-switch-menu" role="listbox">' + items + '</ul>' +
+      '</div>'
+    );
+  }
+
   function navItem(href, cls, label) {
     return '<li class="item-container"><a href="' + href + '" class="item ' + cls + '">' + label + '</a></li>';
   }
@@ -148,33 +176,44 @@
       insightsGroup +
       navItem(base + 'vacancies/', 'careers', t.careers) +
       navItem(base + 'contact/', 'contact', t.contact) +
-      '<li class="nav-right-start">' +
-        '<select id="languageSelector" class="dekstop-selector" onchange="changeLanguage(this.value)">' +
-          '<option value="en">En</option>' +
-          '<option value="ka">ქა</option>' +
-          '<option value="ru">Ру</option>' +
-          '<option value="de">De</option>' +
-        '</select>' +
-      '</li>' +
+      '<li class="nav-right-start">' + langSwitcher('lang-switch-desktop') + '</li>' +
       '<li><button id="themeToggle" aria-label="Switch to dark mode"></button></li>' +
     '</ul>' +
     '<div class="burder-content">' +
-      '<select id="languageSelectorMobile" onchange="changeLanguage(this.value)">' +
-        '<option value="en">En</option>' +
-        '<option value="ka">ქა</option>' +
-        '<option value="ru">Ру</option>' +
-        '<option value="de">De</option>' +
-      '</select>' +
+      langSwitcher('lang-switch-mobile') +
       '<button id="themeToggle" aria-label="Switch to dark mode"></button>' +
       '<div class="burger" onclick="toggleMenu()">' +
         '<span></span><span></span><span></span>' +
       '</div>' +
     '</div>';
 
-  var sel = document.getElementById("languageSelector");
-  if (sel) sel.value = lang;
-  var selM = document.getElementById("languageSelectorMobile");
-  if (selM) selM.value = lang;
+  // Language switcher: flag button + dropdown list (a native <select> can't show images).
+  document.querySelectorAll(".lang-switch").forEach(function (sw) {
+    var btn = sw.querySelector(".lang-switch-btn");
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = !sw.classList.contains("open");
+      document.querySelectorAll(".lang-switch.open").forEach(function (o) { o.classList.remove("open"); });
+      sw.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", open);
+    });
+    sw.querySelectorAll("[data-lang]").forEach(function (opt) {
+      opt.addEventListener("click", function (e) {
+        e.stopPropagation();
+        sw.classList.remove("open");
+        if (typeof changeLanguage === "function") changeLanguage(opt.getAttribute("data-lang"));
+      });
+    });
+  });
+  document.addEventListener("click", function () {
+    document.querySelectorAll(".lang-switch.open").forEach(function (o) {
+      o.classList.remove("open");
+      o.querySelector(".lang-switch-btn").setAttribute("aria-expanded", "false");
+    });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") document.querySelectorAll(".lang-switch.open").forEach(function (o) { o.classList.remove("open"); });
+  });
 
   // Dropdown toggle handling — click on mobile, hover on desktop (CSS).
   document.querySelectorAll(".has-dropdown .dropdown-toggle").forEach(function (btn) {
