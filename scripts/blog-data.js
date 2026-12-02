@@ -9,84 +9,96 @@ window.BLOG_CATEGORIES = [
     "ka": "კორპორაციული სამართალი",
     "en": "Corporate",
     "ru": "Корпоративное право",
-    "de": "Gesellschaftsrecht"
+    "de": "Gesellschaftsrecht",
+    "es": "Derecho societario"
   },
   {
     "key": "tax",
     "ka": "საგადასახადო",
     "en": "Tax",
     "ru": "Налоги",
-    "de": "Steuerrecht"
+    "de": "Steuerrecht",
+    "es": "Derecho tributario"
   },
   {
     "key": "labour",
     "ka": "შრომითი სამართალი",
     "en": "Employment",
     "ru": "Трудовое право",
-    "de": "Arbeitsrecht"
+    "de": "Arbeitsrecht",
+    "es": "Derecho laboral"
   },
   {
     "key": "disputes",
     "ka": "დავები და აღსრულება",
     "en": "Disputes",
     "ru": "Споры и исполнение",
-    "de": "Streitbeilegung & Vollstreckung"
+    "de": "Streitbeilegung & Vollstreckung",
+    "es": "Litigios y ejecución"
   },
   {
     "key": "crypto",
     "ka": "კრიპტო და ვირტ. აქტივები",
     "en": "Crypto",
     "ru": "Криптоактивы",
-    "de": "Krypto-Assets"
+    "de": "Krypto-Assets",
+    "es": "Criptoactivos"
   },
   {
     "key": "criminal",
     "ka": "სისხლის სამართალი",
     "en": "Criminal",
     "ru": "Уголовное право",
-    "de": "Strafrecht"
+    "de": "Strafrecht",
+    "es": "Derecho penal"
   },
   {
     "key": "ip",
     "ka": "ინტელექტუალური საკუთრება",
     "en": "IP",
     "ru": "Интеллектуальная собственность",
-    "de": "Geistiges Eigentum"
+    "de": "Geistiges Eigentum",
+    "es": "Propiedad intelectual"
   },
   {
     "key": "it",
     "ka": "IT და მონაცემთა დაცვა",
     "en": "IT & Data",
     "ru": "IT и защита данных",
-    "de": "IT & Datenschutz"
+    "de": "IT & Datenschutz",
+    "es": "TI y protección de datos"
   },
   {
     "key": "permits",
     "ka": "ნებართვები და ლიცენზიები",
     "en": "Permits & Licensing",
     "ru": "Разрешения и лицензии",
-    "de": "Genehmigungen & Lizenzen"
+    "de": "Genehmigungen & Lizenzen",
+    "es": "Permisos y licencias"
   },
   {
     "key": "agri",
     "ka": "სამეურნეო სამართალი",
     "en": "Agricultural",
     "ru": "Аграрное право",
-    "de": "Agrarrecht"
+    "de": "Agrarrecht",
+    "es": "Derecho agrario"
   },
   {
     "key": "health",
     "ka": "სამედიცინო სამართალი",
     "en": "Medical",
     "ru": "Медицинское право",
-    "de": "Medizinrecht"
+    "de": "Medizinrecht",
+    "es": "Derecho sanitario"
   },
   {
     "key": "sport",
     "ka": "სპორტის სამართალი",
     "en": "Sport",
     "ru": "Спортивное право",
-    "de": "Sportrecht"
+    "de": "Sportrecht",
+    "es": "Derecho deportivo"
   }
 ];
 
@@ -121,6 +133,12 @@ window.BLOG_POSTS = [
       "subtitle": "Welche Sanktionen Unternehmen drohen",
       "excerpt": "Eine verspätete Anmeldung, ein falsch gewählter Warencode, eine Ungenauigkeit in einem Begleitdokument – all das gilt oft als einfacher technischer Fehler.",
       "author": ""
+    },
+    "es": {
+      "title": "Infracciones de las normas aduaneras en la importación",
+      "subtitle": "Qué sanciones amenazan a las empresas",
+      "excerpt": "Una declaración tardía, un código de mercancía mal seleccionado, una inexactitud en un documento de acompañamiento: a menudo se considera un simple error técnico.",
+      "author": ""
     }
   },
   {
@@ -152,6 +170,12 @@ window.BLOG_POSTS = [
       "title": "Registrierung pharmazeutischer Produkte in Georgien",
       "subtitle": "Wie lange dauert das Verfahren?",
       "excerpt": "Eine der wichtigsten Fragen, die sich ein Pharmaunternehmen beim Eintritt in den georgischen Markt stellt, lautet: Wie lange dauert die Registrierung und wann kann es auf den Markt…",
+      "author": ""
+    },
+    "es": {
+      "title": "Registro de productos farmacéuticos en Georgia",
+      "subtitle": "Cuánto dura el proceso",
+      "excerpt": "Una de las preguntas principales que se plantea una empresa farmacéutica al entrar en el mercado georgiano es cuánto tardará el registro y cuándo podrá entrar en el…",
       "author": ""
     }
   },
@@ -185,6 +209,12 @@ window.BLOG_POSTS = [
       "subtitle": "Steuervorteile und Bedingungen",
       "excerpt": "Seit 2008 gibt es in Georgien Gebiete, in denen die gewöhnlichen Steuerregeln praktisch nicht mehr gelten.",
       "author": ""
+    },
+    "es": {
+      "title": "Zonas industriales francas en Georgia",
+      "subtitle": "Beneficios fiscales y condiciones",
+      "excerpt": "Desde 2008 funcionan en Georgia territorios en los que las normas tributarias ordinarias prácticamente dejan de aplicarse.",
+      "author": ""
     }
   },
   {
@@ -216,6 +246,12 @@ window.BLOG_POSTS = [
       "title": "Regulierung des Glücksspielgeschäfts in Georgien",
       "subtitle": "Wer eine Lizenz erhält und unter welchen Bedingungen",
       "excerpt": "Wer in Georgien ein Kasino oder eine Spielautomatenhalle eröffnen möchte, stößt zuerst auf das Gesetz Georgiens „Über die Veranstaltung von Lotterien, Glücksspielen und Gewinnspielen“…",
+      "author": ""
+    },
+    "es": {
+      "title": "Regulación del negocio del juego en Georgia",
+      "subtitle": "Quién obtiene una licencia y en qué condiciones",
+      "excerpt": "Quien piense en abrir un casino o un salón de máquinas tragaperras en Georgia se encontrará primero con una ley: la Ley de Georgia «Sobre la organización de loterías, juegos de azar y…",
       "author": ""
     }
   },
@@ -249,6 +285,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Das Urteil eines ausländischen Gerichts wird in Georgien nicht von selbst vollstreckt, selbst wenn es rechtskräftig geworden ist.",
       "author": ""
+    },
+    "es": {
+      "title": "Reconocimiento y ejecución de sentencias judiciales extranjeras en Georgia",
+      "subtitle": "",
+      "excerpt": "Una sentencia de un tribunal extranjero, aunque sea firme, no se ejecuta por sí sola en Georgia.",
+      "author": ""
     }
   },
   {
@@ -280,6 +322,12 @@ window.BLOG_POSTS = [
       "title": "Streitigkeiten über Miturheberschaft in kreativen Projekten",
       "subtitle": "Wem gehört das Endprodukt?",
       "excerpt": "Eine Gruppe von Menschen schreibt gemeinsam einen Song, dreht einen Kurzfilm, entwickelt das visuelle Erscheinungsbild einer Marke oder arbeitet an einem Buch.",
+      "author": ""
+    },
+    "es": {
+      "title": "Controversias de coautoría en proyectos creativos",
+      "subtitle": "A quién pertenece el producto final",
+      "excerpt": "Un grupo de personas escribe una canción juntas, rueda un cortometraje, crea la identidad visual de una marca o trabaja en un libro.",
       "author": ""
     }
   },
@@ -313,6 +361,12 @@ window.BLOG_POSTS = [
       "subtitle": "Welche Geldbußen einem Unternehmen drohen",
       "excerpt": "Die Fabrik läuft, Rauch steigt auf, die Anlagen der Nachtschicht lärmen mit voller Lautstärke, und das Nachbarviertel schreibt seit Monaten Beschwerden…",
       "author": ""
+    },
+    "es": {
+      "title": "Infracciones de las normas de ruido, emisiones y medio ambiente en una empresa",
+      "subtitle": "Qué multas afronta una empresa",
+      "excerpt": "La fábrica está en marcha, sale humo, la maquinaria del turno de noche hace ruido a pleno volumen y el barrio vecino lleva meses presentando quejas…",
+      "author": ""
     }
   },
   {
@@ -344,6 +398,12 @@ window.BLOG_POSTS = [
       "title": "Streit zwischen Online-Influencer und Marke",
       "subtitle": "Folgen der Verletzung eines Werbevertrags",
       "excerpt": "Die Marke bezahlt den Influencer für die Bewerbung eines Produkts, und der Influencer veröffentlicht den Beitrag nicht, zu spät oder anders als vereinbart…",
+      "author": ""
+    },
+    "es": {
+      "title": "Controversia entre un influencer y una marca",
+      "subtitle": "Consecuencias del incumplimiento de un contrato publicitario",
+      "excerpt": "La marca paga al influencer para que anuncie un producto, y el influencer no publica el post, lo publica tarde o publica algo distinto de lo acordado…",
       "author": ""
     }
   },
@@ -377,6 +437,12 @@ window.BLOG_POSTS = [
       "subtitle": "Zwei unterschiedliche Mechanismen",
       "excerpt": "Zwei Unternehmer eröffnen in derselben Woche ein Geschäft: der eine eine kleine Brauerei, der andere einen Supermarkt, der neben anderen Waren auch Wein und Zigaretten verkaufen wird.",
       "author": ""
+    },
+    "es": {
+      "title": "Alcohol y tabaco en Georgia",
+      "subtitle": "Dos mecanismos distintos",
+      "excerpt": "Dos empresarios abren sus negocios la misma semana: uno, una pequeña cervecería; el otro, un supermercado que, entre otros productos, también venderá vino y cigarrillos.",
+      "author": ""
     }
   },
   {
@@ -408,6 +474,12 @@ window.BLOG_POSTS = [
       "title": "Anfechtung der Ergebnisse öffentlicher Vergabeverfahren",
       "subtitle": "Welche Möglichkeiten hat ein unterlegener Bieter?",
       "excerpt": "Ein Unternehmen hat sich monatelang auf eine staatliche Ausschreibung vorbereitet und alle Anforderungen erfüllt, doch gewonnen hat ein anderes – unter Umständen, die Zweifel an der Integrität des…",
+      "author": ""
+    },
+    "es": {
+      "title": "Impugnación de los resultados de la contratación pública",
+      "subtitle": "Qué opciones tiene un licitador perdedor",
+      "excerpt": "Una empresa dedicó meses a preparar una licitación pública y cumplió todos los requisitos, pero ganó otra empresa, y en circunstancias que ponen en duda la integridad del…",
       "author": ""
     }
   },
@@ -441,6 +513,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Ein Cyberangriff ist für ein Unternehmen zugleich ein technisches und ein rechtliches Problem.",
       "author": ""
+    },
+    "es": {
+      "title": "Ciberataque y filtración de datos: qué obligaciones tiene una empresa",
+      "subtitle": "",
+      "excerpt": "Un ciberataque es, para una empresa, un problema tanto técnico como jurídico.",
+      "author": ""
     }
   },
   {
@@ -472,6 +550,12 @@ window.BLOG_POSTS = [
       "title": "Rechtliche Regulierung der Telemedizin in Georgien",
       "subtitle": "",
       "excerpt": "Online-Konsultationen beim Arzt, die Fernbesprechung von Laborbefunden oder die Beratung eines Arztes aus der Region mit einem Spezialisten in Tbilisi sind bereits gängige…",
+      "author": ""
+    },
+    "es": {
+      "title": "Regulación jurídica de la telemedicina en Georgia",
+      "subtitle": "",
+      "excerpt": "Las consultas en línea con médicos, el análisis a distancia de resultados o las consultas entre un médico regional y un especialista de Tbilisi ya son una práctica habitual…",
       "author": ""
     }
   },
@@ -505,6 +589,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Über eine Sportstreitigkeit entscheidet oft die Zeit: Die Saison endet, das Transferfenster schließt sich, das Alter eines Sportlers begrenzt seine Karriere.",
       "author": ""
+    },
+    "es": {
+      "title": "Arbitraje deportivo (TAS/CAS): por qué lo eligen las partes y cómo se presenta una apelación",
+      "subtitle": "",
+      "excerpt": "En una disputa deportiva, el tiempo suele ser decisivo: la temporada termina, el mercado de fichajes se cierra, la edad del deportista limita su carrera.",
+      "author": ""
     }
   },
   {
@@ -536,6 +626,12 @@ window.BLOG_POSTS = [
       "title": "ADHS-Medikamente und die Regeln für ihre Einfuhr nach Georgien aus dem Ausland",
       "subtitle": "",
       "excerpt": "Einige Medikamente zur Behandlung von ADHS, der Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung, unterliegen in Georgien einer besonderen rechtlichen Kontrolle.",
+      "author": ""
+    },
+    "es": {
+      "title": "Medicamentos para el TDAH y normas para introducirlos en Georgia desde el extranjero",
+      "subtitle": "",
+      "excerpt": "Algunos medicamentos utilizados para tratar el TDAH, o trastorno por déficit de atención e hiperactividad, están sujetos a un control legal especial en Georgia.",
       "author": ""
     }
   },
@@ -569,6 +665,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Wer einer Betäubungsmittelstraftat beschuldigt wird, ist damit nicht automatisch schuldig.",
       "author": ""
+    },
+    "es": {
+      "title": "Derechos de la persona acusada de un delito relacionado con drogas durante la fase de investigación",
+      "subtitle": "",
+      "excerpt": "Ser acusado de un delito relacionado con drogas no significa automáticamente que la persona sea culpable.",
+      "author": ""
     }
   },
   {
@@ -600,6 +702,12 @@ window.BLOG_POSTS = [
       "title": "Wann gilt ein Arzneimittel nach georgischem Recht als Betäubungsmittel?",
       "subtitle": "",
       "excerpt": "Der therapeutische Zweck eines Arzneimittels bedeutet für sich genommen nicht, dass die Regeln über den Verkehr mit Betäubungsmitteln oder psychotropen Stoffen nicht für es gelten.",
+      "author": ""
+    },
+    "es": {
+      "title": "¿Cuándo se considera estupefaciente un medicamento según la legislación georgiana?",
+      "subtitle": "",
+      "excerpt": "La finalidad terapéutica de un medicamento no significa por sí sola que no le sean aplicables las normas sobre la circulación de estupefacientes o psicotrópicos.",
       "author": ""
     }
   },
@@ -633,6 +741,12 @@ window.BLOG_POSTS = [
       "subtitle": "Welches Risiko besteht",
       "excerpt": "Einige Arzneimittel unterliegen in Georgien einer besonderen Kontrolle, und für ihre Verwendung gelten andere Regeln als für gewöhnliche Arzneimittel.",
       "author": ""
+    },
+    "es": {
+      "title": "Consumo de medicamentos psicotrópicos sin prescripción médica",
+      "subtitle": "Qué riesgo existe",
+      "excerpt": "Algunos medicamentos están sujetos a control especial en Georgia, y su uso se rige por normas distintas de las aplicables a los medicamentos ordinarios.",
+      "author": ""
     }
   },
   {
@@ -664,6 +778,12 @@ window.BLOG_POSTS = [
       "title": "Rechtliche Voraussetzungen für staatliche Subventionen in der Landwirtschaft",
       "subtitle": "",
       "excerpt": "Landwirte sprechen oft von staatlichen Subventionen, doch das geltende Programm sieht formal eine Kofinanzierung vor.",
+      "author": ""
+    },
+    "es": {
+      "title": "Condiciones legales para recibir subvenciones estatales para la actividad agraria",
+      "subtitle": "",
+      "excerpt": "Los agricultores suelen hablar de subvenciones estatales, pero el programa vigente prevé formalmente una cofinanciación.",
       "author": ""
     }
   },
@@ -697,6 +817,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Geschäfte bei der Weinlese werden oft mündlich geschlossen: Der Winzer verspricht die Lieferung von Trauben, der Weinhersteller einen Preis und eine Zahlungsfrist.",
       "author": ""
+    },
+    "es": {
+      "title": "Particularidades de los contratos de suministro en el sector vitivinícola",
+      "subtitle": "",
+      "excerpt": "En la vendimia, los acuerdos suelen hacerse de palabra: el viticultor promete suministrar uva y el bodeguero promete un precio y un plazo de pago.",
+      "author": ""
     }
   },
   {
@@ -728,6 +854,12 @@ window.BLOG_POSTS = [
       "title": "Nutzungsrechte an Bewässerungswasser und Nachbarstreitigkeiten",
       "subtitle": "",
       "excerpt": "Die Verteilung von Bewässerungswasser sorgt oft für Spannungen zwischen benachbarten Landwirten, besonders in Dürreperioden, wenn die Wassermenge begrenzt ist.",
+      "author": ""
+    },
+    "es": {
+      "title": "Derecho de uso del agua de riego y disputas entre vecinos",
+      "subtitle": "",
+      "excerpt": "El reparto del agua de riego suele ser fuente de tensión entre agricultores vecinos, sobre todo en periodos de sequía, cuando la cantidad de agua es limitada.",
       "author": ""
     }
   },
@@ -761,6 +893,12 @@ window.BLOG_POSTS = [
       "subtitle": "Wie das Gesetz Landwirte vor Klimarisiken schützt",
       "excerpt": "Klimarisiken sind jedes Jahr eine Herausforderung für die georgische Landwirtschaft. Hagel, Überschwemmungen oder Stürme können in einer einzigen Saison die gesamte Ernte vernichten.",
       "author": ""
+    },
+    "es": {
+      "title": "Seguro agrario",
+      "subtitle": "Cómo protege la ley a los agricultores frente a los riesgos climáticos",
+      "excerpt": "Los riesgos climáticos son un reto anual para la agricultura georgiana. El granizo, las inundaciones o las tormentas pueden destruir toda una cosecha en una sola temporada.",
+      "author": ""
     }
   },
   {
@@ -792,6 +930,12 @@ window.BLOG_POSTS = [
       "title": "Zertifizierung des ökologischen Landbaus (Bio-Produkte)",
       "subtitle": "Was das Gesetz verlangt",
       "excerpt": "Für Verbraucher bedeutet die Aufschrift „bio“, „öko“ oder „organisch“, dass ein Produkt nach besonderen Regeln hergestellt wurde.",
+      "author": ""
+    },
+    "es": {
+      "title": "Certificación de la agricultura ecológica (productos orgánicos)",
+      "subtitle": "Qué exige la ley",
+      "excerpt": "Para el consumidor, las indicaciones «bio», «eco» u «orgánico» significan que un producto se ha elaborado conforme a normas especiales.",
       "author": ""
     }
   },
@@ -825,6 +969,12 @@ window.BLOG_POSTS = [
       "subtitle": "Verfahrensschritte und Fristen",
       "excerpt": "Der Abbau von Sand und Kies, Mineralwasser oder anderen Bodenschätzen ist ohne Lizenz nicht zulässig.",
       "author": ""
+    },
+    "es": {
+      "title": "Licencia de extracción de minerales",
+      "subtitle": "Fases y plazos",
+      "excerpt": "No está permitido extraer arena y grava, agua mineral u otros minerales sin licencia.",
+      "author": ""
     }
   },
   {
@@ -856,6 +1006,12 @@ window.BLOG_POSTS = [
       "title": "Genehmigung zur Nutzung von Waldressourcen in Georgien",
       "subtitle": "Wer sie braucht und wie man sie erhält",
       "excerpt": "Brennholz schlagen, Pilze oder Heilpflanzen sammeln, einen vorübergehenden Bienenstand einrichten, eine touristische Anlage im Wald errichten: All das ist Waldnutzung, doch das Gesetz…",
+      "author": ""
+    },
+    "es": {
+      "title": "Permiso de uso de recursos forestales en Georgia",
+      "subtitle": "Quién lo necesita y cómo obtenerlo",
+      "excerpt": "Cortar leña, recoger setas o plantas medicinales, instalar un colmenar temporal, construir una instalación turística en el bosque: todo ello es uso forestal, pero la ley…",
       "author": ""
     }
   },
@@ -889,6 +1045,12 @@ window.BLOG_POSTS = [
       "subtitle": "Am Beispiel von Wasserkraftwerken",
       "excerpt": "Ein Wasserkraftwerksprojekt ist ohne Wasser nicht denkbar, und in Georgien ist Wasser Eigentum des Staates.",
       "author": ""
+    },
+    "es": {
+      "title": "Permiso de uso de recursos hídricos",
+      "subtitle": "El ejemplo de las centrales hidroeléctricas",
+      "excerpt": "Un proyecto de central hidroeléctrica (CHE) no puede existir sin agua, y en Georgia el agua es propiedad del Estado.",
+      "author": ""
     }
   },
   {
@@ -920,6 +1082,12 @@ window.BLOG_POSTS = [
       "title": "Schiedsgerichtsbarkeit und internationale Streitbeilegung im Geschäftsverkehr in Georgien",
       "subtitle": "",
       "excerpt": "In Geschäftsverträgen wählen die Parteien zunehmend die Schiedsgerichtsbarkeit als alternative Methode der Streitbeilegung statt eines Gerichtsverfahrens, vor allem bei internationalen…",
+      "author": ""
+    },
+    "es": {
+      "title": "Arbitraje y resolución internacional de disputas empresariales en Georgia",
+      "subtitle": "",
+      "excerpt": "En los acuerdos empresariales, las partes eligen cada vez más el arbitraje como alternativa a los procesos judiciales, sobre todo en las operaciones internacionales…",
       "author": ""
     }
   },
@@ -953,6 +1121,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Der Verkauf eines Unternehmens ist in den meisten Fällen kein einfaches Verfahren - die dabei auftretenden Fragen sind oft komplexer als die Einigung über den Preis.",
       "author": ""
+    },
+    "es": {
+      "title": "Venta o transmisión de una empresa en Georgia",
+      "subtitle": "",
+      "excerpt": "Vender una empresa no es, en la mayoría de los casos, un procedimiento sencillo: las cuestiones que surgen en el proceso suelen ser más complejas que acordar un precio.",
+      "author": ""
     }
   },
   {
@@ -984,6 +1158,12 @@ window.BLOG_POSTS = [
       "title": "Liquidation eines Unternehmens in Georgien",
       "subtitle": "Was die Schließung einer Gesellschaft tatsächlich bedeutet",
       "excerpt": "Stellen Sie sich vor, das Geschäft Ihrer GmbH (LLC) ist nicht mehr rentabel oder Sie wenden sich einem anderen Projekt zu – und Sie möchten, dass die Gesellschaft „einfach geschlossen“ wird.",
+      "author": ""
+    },
+    "es": {
+      "title": "Liquidación de empresas en Georgia",
+      "subtitle": "Qué significa realmente cerrar una sociedad",
+      "excerpt": "Imagine que el negocio de su SRL ya no es rentable, o que simplemente pasa a otro proyecto, y quiere que la sociedad «simplemente cierre».",
       "author": ""
     }
   },
@@ -1017,6 +1197,12 @@ window.BLOG_POSTS = [
       "subtitle": "Was müssen Sie wann zahlen?",
       "excerpt": "Bei der Gründung eines Unternehmens stehen Steuern oft ganz unten auf der Liste. Zuerst die Idee, dann die Kunden, dann der Vertrieb - und die Steuern?",
       "author": ""
+    },
+    "es": {
+      "title": "Obligaciones tributarias de las empresas en Georgia",
+      "subtitle": "¿Qué hay que pagar y cuándo?",
+      "excerpt": "Al poner en marcha un negocio, los impuestos suelen ser lo último de la lista. Primero la idea, luego los clientes, después las ventas… ¿y los impuestos?",
+      "author": ""
     }
   },
   {
@@ -1048,6 +1234,12 @@ window.BLOG_POSTS = [
       "title": "Unternehmenssubventionen und staatliche Förderung",
       "subtitle": "Wie Sie Zugang dazu erhalten",
       "excerpt": "Staatliche Förderung erscheint oft als etwas Fernes und Bürokratisches.",
+      "author": ""
+    },
+    "es": {
+      "title": "Subvenciones y apoyo estatal a las empresas",
+      "subtitle": "Cómo acceder a ellos",
+      "excerpt": "El apoyo estatal suele parecer algo lejano y burocrático.",
       "author": ""
     }
   },
@@ -1081,6 +1273,12 @@ window.BLOG_POSTS = [
       "subtitle": "Voraussetzungen und Fristen",
       "excerpt": "Für einen ausländischen Investor, der in Georgien ein Unternehmen gründet, ist eine der ersten praktischen Fragen die Regelung der Aufenthaltserlaubnis.",
       "author": ""
+    },
+    "es": {
+      "title": "Permiso de residencia para inversores en Georgia",
+      "subtitle": "Requisitos y plazos",
+      "excerpt": "Para un inversor extranjero que inicia un negocio en Georgia, una de las primeras cuestiones prácticas es tramitar un permiso de residencia.",
+      "author": ""
     }
   },
   {
@@ -1112,6 +1310,12 @@ window.BLOG_POSTS = [
       "title": "Export in die EU",
       "subtitle": "Welche Zertifikate und Regeln erforderlich sind",
       "excerpt": "Stellen Sie sich vor, alles ist entschieden, der Vertrag ist unterzeichnet, der Käufer wartet, die Sendung ist fast fertig — und erst im letzten Moment stellt sich heraus, dass das Produkt…",
+      "author": ""
+    },
+    "es": {
+      "title": "Exportar a la UE",
+      "subtitle": "Qué certificados y normas se exigen",
+      "excerpt": "Imagine que todo está decidido, el contrato firmado, el comprador esperando, el envío casi listo, y solo en el último momento resulta que al producto le falta…",
       "author": ""
     }
   },
@@ -1145,6 +1349,12 @@ window.BLOG_POSTS = [
       "subtitle": "Steuervorteile und was Investoren wissen sollten",
       "excerpt": "Georgien gehört seit Jahren zu den attraktivsten Rechtsordnungen für Technologie- und Digital-Asset-Unternehmen.",
       "author": ""
+    },
+    "es": {
+      "title": "Registro de una empresa de zona virtual (IT/Tech/VASP) en Georgia",
+      "subtitle": "Beneficios fiscales y lo que deben saber los inversores",
+      "excerpt": "Desde hace años, Georgia sigue siendo una de las jurisdicciones más atractivas para las empresas tecnológicas y de activos digitales.",
+      "author": ""
     }
   },
   {
@@ -1176,6 +1386,12 @@ window.BLOG_POSTS = [
       "title": "Betrug oder unredlicher Partner?",
       "subtitle": "Kriterien für die strafrechtliche Bewertung von Geschäftsvorgängen in Georgien",
       "excerpt": "Ihr Partner hat die Schuld nicht zurückgezahlt. Der Lieferant hat die Ware nicht geliefert.",
+      "author": ""
+    },
+    "es": {
+      "title": "¿Estafa o socio deshonesto?",
+      "subtitle": "Criterios para la valoración penal de las operaciones empresariales en Georgia",
+      "excerpt": "Su socio no devolvió la deuda. El proveedor no entregó la mercancía.",
       "author": ""
     }
   },
@@ -1209,6 +1425,12 @@ window.BLOG_POSTS = [
       "subtitle": "Zoll, Dokumente und Kosten",
       "excerpt": "Es kommt vor, dass die Ladung bereits unterwegs nach Georgien ist und der Importeur erst dann feststellt, dass ein Dokument fehlt, oder nicht wusste, dass eine Sondergenehmigung…",
       "author": ""
+    },
+    "es": {
+      "title": "Cómo empezar a importar a Georgia",
+      "subtitle": "Aduanas, documentos y costes",
+      "excerpt": "Hay casos en que la carga ya está en camino a Georgia y el importador descubre solo entonces que le falta algún documento, o ni siquiera sabía que se requería un permiso especial…",
+      "author": ""
     }
   },
   {
@@ -1240,6 +1462,12 @@ window.BLOG_POSTS = [
       "title": "Kryptowährungen im Geschäftsverkehr",
       "subtitle": "Rechtliche Regelungen in Georgien",
       "excerpt": "Oft heißt es, Kryptowährungen seien in Georgien nicht reguliert. Das stimmt seit mehr als drei Jahren nicht mehr.",
+      "author": ""
+    },
+    "es": {
+      "title": "Las criptomonedas en la empresa",
+      "subtitle": "Regulación jurídica en Georgia",
+      "excerpt": "A menudo se dice que las criptomonedas no están reguladas en Georgia. Esto hace ya más de tres años que no es cierto.",
       "author": ""
     }
   },
@@ -1273,6 +1501,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Neben Bankkrediten nehmen Mikrofinanzorganisationen (MFO) einen wichtigen Platz im Finanzsektor Georgiens ein – als alternativer Kreditkanal, besonders zugänglich für kleine Unternehmen…",
       "author": ""
+    },
+    "es": {
+      "title": "Organizaciones de microfinanzas y préstamos en Georgia",
+      "subtitle": "",
+      "excerpt": "Junto a los préstamos bancarios, las organizaciones de microfinanzas (OMF) ocupan un lugar importante en el sector financiero de Georgia como canal de crédito alternativo, especialmente accesible…",
+      "author": ""
     }
   },
   {
@@ -1304,6 +1538,12 @@ window.BLOG_POSTS = [
       "title": "Rechtliche Anforderungen an Online-Shops in Georgien",
       "subtitle": "",
       "excerpt": "Lange Zeit gab es in Georgien kein spezielles Gesetz für den Online-Handel: Unternehmen arbeiteten nach allgemeinem Zivilrecht und Verbraucherschutznormen, was in der Praxis viele Fragen offenließ…",
+      "author": ""
+    },
+    "es": {
+      "title": "Requisitos legales para las tiendas en línea en Georgia",
+      "subtitle": "",
+      "excerpt": "Durante mucho tiempo Georgia no tuvo una ley específica sobre el comercio en línea: las empresas operaban con arreglo al derecho civil general y a las normas de protección del consumidor…",
       "author": ""
     }
   },
@@ -1337,6 +1577,12 @@ window.BLOG_POSTS = [
       "subtitle": "Regeln nach dem Vorbild der DSGVO",
       "excerpt": "Das Assoziierungsabkommen mit der EU hat Georgien viele Verpflichtungen auferlegt, doch eine der praktischsten Folgen für Unternehmen war die Novellierung des Datenschutzgesetzes…",
       "author": ""
+    },
+    "es": {
+      "title": "Protección de datos personales en Georgia",
+      "subtitle": "Normas similares al RGPD",
+      "excerpt": "El Acuerdo de Asociación con la Unión Europea impuso a Georgia numerosas obligaciones, pero una de las consecuencias más prácticas para las empresas fue la actualización de la ley de…",
+      "author": ""
     }
   },
   {
@@ -1368,6 +1614,12 @@ window.BLOG_POSTS = [
       "title": "Wie Sie Ihre Marke, Ihr Logo und Ihren Namen in Georgien schützen",
       "subtitle": "",
       "excerpt": "Stellen Sie sich vor: Sie bauen jahrelang eine Marke auf, investieren Zeit, Geld und Ansehen – und eines Tages erscheint ein Wettbewerber mit genau demselben Namen oder Logo auf dem Markt.",
+      "author": ""
+    },
+    "es": {
+      "title": "Cómo proteger su marca, logotipo y nombre en Georgia",
+      "subtitle": "",
+      "excerpt": "Imagine que dedica años a construir una marca, invirtiendo tiempo, dinero y reputación, y un día aparece en el mercado un competidor con exactamente el mismo nombre o logotipo.",
       "author": ""
     }
   },
@@ -1401,6 +1653,12 @@ window.BLOG_POSTS = [
       "subtitle": "Wo die Grenze zwischen einem Handelsstreit und einer Straftat verläuft",
       "excerpt": "Ein Geschäftsführer hat eine riskante Entscheidung getroffen, die Gesellschaft hat einen Verlust erlitten, und ein Gesellschafter droht mit der Polizei.",
       "author": ""
+    },
+    "es": {
+      "title": "Responsabilidad penal del director en la empresa",
+      "subtitle": "Dónde está la línea entre una disputa comercial y un delito",
+      "excerpt": "Un director tomó una decisión arriesgada, la empresa sufrió pérdidas y un socio amenaza con acudir a la policía.",
+      "author": ""
     }
   },
   {
@@ -1432,6 +1690,12 @@ window.BLOG_POSTS = [
       "title": "Zweigniederlassung oder Tochtergesellschaft eines ausländischen Unternehmens",
       "subtitle": "Registrierung in Georgien",
       "excerpt": "Stellen Sie sich vor, ein ausländisches Unternehmen beschließt, in den georgischen Markt einzutreten.",
+      "author": ""
+    },
+    "es": {
+      "title": "Sucursal o filial de una empresa extranjera",
+      "subtitle": "Registro en Georgia",
+      "excerpt": "Imagine que una empresa extranjera decide entrar en el mercado georgiano.",
       "author": ""
     }
   },
@@ -1465,6 +1729,12 @@ window.BLOG_POSTS = [
       "subtitle": "Rechtlicher Rahmen",
       "excerpt": "Stellen Sie sich vor, Sie möchten Ihre eigene Kette von Cafés oder Schönheitssalons eröffnen – nicht nur einen Standort, sondern mehrere in verschiedenen Städten, mit fremdem Kapital…",
       "author": ""
+    },
+    "es": {
+      "title": "Contrato de franquicia en Georgia",
+      "subtitle": "Marco jurídico",
+      "excerpt": "Imagine que quiere abrir su propia cadena de cafeterías o salones de belleza: no un solo local, sino varios en distintas ciudades, gestionados por otras manos y con capital ajeno…",
+      "author": ""
     }
   },
   {
@@ -1496,6 +1766,12 @@ window.BLOG_POSTS = [
       "title": "Übertragung eines Anteils an einer GmbH (LLC)",
       "subtitle": "Verfahren und Vertragsklauseln",
       "excerpt": "Es gibt die Ansicht, der Verkauf eines GmbH-Anteils sei fast so bürokratisch wie die Übertragung einer Immobilie – die Zustimmung der übrigen Gesellschafter sei erforderlich, man müsse zum Notar…",
+      "author": ""
+    },
+    "es": {
+      "title": "Transmisión de una participación en una SRL (LLC)",
+      "subtitle": "Procedimiento y cláusulas del contrato",
+      "excerpt": "Existe la opinión de que vender una participación en una SRL (LLC) es un proceso casi tan burocrático como transmitir un inmueble: que se requiere el consentimiento de los demás socios, que…",
       "author": ""
     }
   },
@@ -1529,6 +1805,12 @@ window.BLOG_POSTS = [
       "subtitle": "Kann elektronische Korrespondenz die Grundlage einer Verpflichtung sein?",
       "excerpt": "Ein über WhatsApp oder E-Mail vereinbarter Preis und Termin kann von einem georgischen Gericht als verbindlicher Vertrag gewertet werden – worauf Richter tatsächlich achten.",
       "author": ""
+    },
+    "es": {
+      "title": "Nadie firmó el contrato",
+      "subtitle": "¿Puede la correspondencia electrónica convertirse en fundamento de una obligación?",
+      "excerpt": "Un precio y un plazo acordados por WhatsApp o por correo electrónico pueden ser considerados por un tribunal georgiano un contrato vinculante: esto es lo que realmente examinan los jueces.",
+      "author": ""
     }
   },
   {
@@ -1560,6 +1842,12 @@ window.BLOG_POSTS = [
       "title": "Kryptobörse verliert ihre Lizenz",
       "subtitle": "Wer in Georgien für verlorene Vermögenswerte der Nutzer haftet",
       "excerpt": "Die Nationalbank widerruft die Registrierung einer Plattform, und das Konto ist nicht mehr erreichbar. Welche rechtlichen Mechanismen dem Nutzer tatsächlich bleiben.",
+      "author": ""
+    },
+    "es": {
+      "title": "Un exchange de criptomonedas pierde su licencia",
+      "subtitle": "Quién responde de los activos perdidos de los usuarios en Georgia",
+      "excerpt": "El Banco Nacional revoca el registro de una plataforma y la cuenta deja de funcionar. Qué mecanismos jurídicos le quedan realmente al usuario.",
       "author": ""
     }
   },
@@ -1593,6 +1881,12 @@ window.BLOG_POSTS = [
       "subtitle": "Verfahren und steuerliche Folgen",
       "excerpt": "Zweigniederlassung oder Tochter-GmbH (LLC) – die Registrierungsschritte, die erforderlichen Dokumente und das anschließende Steuerregime der Betriebsstätte.",
       "author": ""
+    },
+    "es": {
+      "title": "Registro de la sucursal de una empresa extranjera en Georgia",
+      "subtitle": "Procedimiento y consecuencias fiscales",
+      "excerpt": "Sucursal o SRL (LLC) filial: los pasos del registro, los documentos necesarios y el régimen fiscal de establecimiento permanente que se deriva.",
+      "author": ""
     }
   },
   {
@@ -1624,6 +1918,12 @@ window.BLOG_POSTS = [
       "title": "Ein Steuerprüfer ist im Unternehmen",
       "subtitle": "Was Sie in den ersten 10 Minuten tun",
       "excerpt": "Sechs Schritte in den ersten Minuten, die über den Verlauf des gesamten Steuerverfahrens entscheiden – und was Sie niemals sofort unterschreiben sollten.",
+      "author": ""
+    },
+    "es": {
+      "title": "Un inspector de Hacienda en la empresa",
+      "subtitle": "Qué hacer en los primeros 10 minutos",
+      "excerpt": "Seis pasos en los primeros minutos que determinan cómo se desarrollará todo el procedimiento tributario, y lo que nunca debe firmar en el acto.",
       "author": ""
     }
   },
@@ -1657,6 +1957,12 @@ window.BLOG_POSTS = [
       "subtitle": "Die reformierte Gesetzgebung",
       "excerpt": "Was das reformierte Gesetz einem Unternehmen bietet, das statt vereinzelter Rechtsstreitigkeiten eine geordnete, gleichzeitige Regelung mit allen Gläubigern benötigt.",
       "author": ""
+    },
+    "es": {
+      "title": "Procedimiento de insolvencia (quiebra) en Georgia",
+      "subtitle": "Legislación reformada",
+      "excerpt": "Qué ofrece la ley reformada a una empresa que necesita un arreglo organizado y simultáneo con todos sus acreedores en lugar de litigios dispersos.",
+      "author": ""
     }
   },
   {
@@ -1688,6 +1994,12 @@ window.BLOG_POSTS = [
       "title": "Ein Mitarbeiter hat den Kundenstamm zur Konkurrenz mitgenommen",
       "subtitle": "Warum das Wettbewerbsverbot oft nicht greift",
       "excerpt": "Sie haben ein Wettbewerbsverbot im Vertrag, und dennoch scheitert es vor Gericht – was tatsächlich darüber entscheidet, ob eine solche Klausel Bestand hat.",
+      "author": ""
+    },
+    "es": {
+      "title": "Un empleado se llevó la cartera de clientes a la competencia",
+      "subtitle": "Por qué la cláusula de no competencia a menudo no funciona",
+      "excerpt": "Tiene una cláusula de no competencia en el contrato y aun así fracasa en los tribunales: qué determina realmente si una cláusula así se sostiene.",
       "author": ""
     }
   },
@@ -1721,6 +2033,12 @@ window.BLOG_POSTS = [
       "subtitle": "Was Einziehung nach georgischem Recht bedeutet",
       "excerpt": "Ein Begriff, zwei völlig unterschiedliche Maßnahmen – und die Grenze, an der die Befugnis des Staates über das Vermögen eines Angeklagten endet.",
       "author": ""
+    },
+    "es": {
+      "title": "Decomiso de bienes en Georgia",
+      "subtitle": "Qué significa el decomiso según la legislación georgiana",
+      "excerpt": "Un término, dos acciones totalmente distintas, y el límite en el que termina la facultad del Estado sobre los bienes de un acusado.",
+      "author": ""
     }
   },
   {
@@ -1752,6 +2070,12 @@ window.BLOG_POSTS = [
       "title": "Ausweisung als Strafart",
       "subtitle": "In welchen Fällen das Gericht einen verurteilten Ausländer nicht aus Georgien ausweist",
       "excerpt": "Die Ausweisung nach Verbüßung der Strafe erfolgt nicht automatisch – das Gesetz nennt konkrete Gründe, bei denen sie überhaupt nicht angewendet wird.",
+      "author": ""
+    },
+    "es": {
+      "title": "La expulsión como tipo de pena",
+      "subtitle": "En qué casos el tribunal no expulsará de Georgia a un extranjero condenado",
+      "excerpt": "La expulsión tras el cumplimiento de la condena no es automática: la ley establece motivos concretos por los que no se aplica en absoluto.",
       "author": ""
     }
   },
@@ -1785,6 +2109,12 @@ window.BLOG_POSTS = [
       "subtitle": "Marke, Patent und Urheberrecht",
       "excerpt": "Drei unterschiedliche Instrumente mit drei unterschiedlichen Zeitplänen – und der am günstigsten zu vermeidende Fehler im georgischen Startup-Umfeld.",
       "author": ""
+    },
+    "es": {
+      "title": "Protección de la propiedad intelectual para startups",
+      "subtitle": "Marca, patente y derechos de autor",
+      "excerpt": "Tres instrumentos distintos con tres plazos distintos, y el error más barato de evitar en el entorno de startups de Georgia.",
+      "author": ""
     }
   },
   {
@@ -1816,6 +2146,12 @@ window.BLOG_POSTS = [
       "title": "Beendigung des Arbeitsvertrags in Georgien",
       "subtitle": "Pflichten und Risiken des Arbeitgebers",
       "excerpt": "Das Arbeitsgesetzbuch legt eine abschließende Liste von Gründen fest. Der häufigste Fehler in der Praxis ist nicht der falsche Grund, sondern eine unzureichende Begründung.",
+      "author": ""
+    },
+    "es": {
+      "title": "Terminación del contrato de trabajo en Georgia",
+      "subtitle": "Obligaciones y riesgos del empleador",
+      "excerpt": "El Código del Trabajo establece una lista cerrada de causas. El fallo más común en la práctica no es la causa equivocada, sino una motivación insuficiente.",
       "author": ""
     }
   },
@@ -1853,6 +2189,14 @@ window.BLOG_POSTS = [
       "author": "Irakli Tegadze, LBP Law Office",
       "card": "/img/blog/03-company-forms-de.png",
       "hero": "/img/blog/03-company-forms-de.png"
+    },
+    "es": {
+      "title": "Las principales formas de empresa en Georgia",
+      "subtitle": "SRL, empresario individual o SA: ¿cuál conviene elegir?",
+      "excerpt": "SRL, empresario individual o SA: responsabilidad, tributación y gobierno corporativo comparados en una sola tabla.",
+      "author": "Irakli Tegadze, LBP Law Office",
+      "card": "/img/blog/03-company-forms-es.png",
+      "hero": "/img/blog/03-company-forms-es.png"
     }
   },
   {
@@ -1889,6 +2233,14 @@ window.BLOG_POSTS = [
       "author": "Tamar Mazanashvili, Associate bei LBP Law Office",
       "card": "/img/blog/04-arbitral-award-de.png",
       "hero": "/img/blog/04-arbitral-award-de.png"
+    },
+    "es": {
+      "title": "Reconocimiento y ejecución de laudos arbitrales",
+      "subtitle": "Cinco consejos prácticos",
+      "excerpt": "Cinco consejos prácticos sobre tasas judiciales, poderes de representación, convenios originales y traducciones.",
+      "author": "Tamar Mazanashvili, asociada en LBP Law Office",
+      "card": "/img/blog/04-arbitral-award-es.png",
+      "hero": "/img/blog/04-arbitral-award-es.png"
     }
   },
   {
@@ -1925,6 +2277,14 @@ window.BLOG_POSTS = [
       "author": "Tamar Mazanashvili, Associate bei LBP Law Office",
       "card": "/img/blog/05-due-diligence-de.png",
       "hero": "/img/blog/05-due-diligence-de.png"
+    },
+    "es": {
+      "title": "Cómo comprobar la fiabilidad de una empresa georgiana",
+      "subtitle": "Due diligence paso a paso",
+      "excerpt": "Due diligence paso a paso: registro, titularidad, situación financiera, historial de litigios.",
+      "author": "Tamar Mazanashvili, asociada en LBP Law Office",
+      "card": "/img/blog/05-due-diligence-es.png",
+      "hero": "/img/blog/05-due-diligence-es.png"
     }
   },
   {
@@ -1961,6 +2321,14 @@ window.BLOG_POSTS = [
       "author": "Tamar Mazanashvili, Associate bei LBP Law Office",
       "card": "/img/blog/06-debt-recovery-de.png",
       "hero": "/img/blog/06-debt-recovery-de.png"
+    },
+    "es": {
+      "title": "Cobro de deudas y préstamos empresariales",
+      "subtitle": "Guía práctica para empresas extranjeras",
+      "excerpt": "Guía práctica para empresas extranjeras sobre el cobro de deudas y la obtención de financiación en Georgia.",
+      "author": "Tamar Mazanashvili, asociada en LBP Law Office",
+      "card": "/img/blog/06-debt-recovery-es.png",
+      "hero": "/img/blog/06-debt-recovery-es.png"
     }
   },
   {
@@ -1997,6 +2365,14 @@ window.BLOG_POSTS = [
       "author": "Keta Medulashvili, Legal Assistant bei LBP",
       "card": "/img/blog/07-internal-rules-de.png",
       "hero": "/img/blog/07-internal-rules-de.png"
+    },
+    "es": {
+      "title": "Reglamento interno de trabajo",
+      "subtitle": "Por qué toda empresa lo necesita",
+      "excerpt": "Por qué el reglamento interno de trabajo es imprescindible para toda empresa con empleados en Georgia.",
+      "author": "Keta Medulashvili, asistente jurídica en LBP",
+      "card": "/img/blog/07-internal-rules-es.png",
+      "hero": "/img/blog/07-internal-rules-es.png"
     }
   },
   {
@@ -2033,6 +2409,14 @@ window.BLOG_POSTS = [
       "author": "Mariam Zautashvili, Leading Associate bei LBP",
       "card": "/img/blog/08-virtual-assets-de.png",
       "hero": "/img/blog/08-virtual-assets-de.png"
+    },
+    "es": {
+      "title": "Activos virtuales en Georgia",
+      "subtitle": "Regulación y nuevos retos prácticos",
+      "excerpt": "Regulación, licencias y retos prácticos para los proveedores de servicios de criptomonedas según la legislación georgiana.",
+      "author": "Mariam Zautashvili, asociada principal en LBP",
+      "card": "/img/blog/08-virtual-assets-es.png",
+      "hero": "/img/blog/08-virtual-assets-es.png"
     }
   }
 ];

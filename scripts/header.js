@@ -2,10 +2,31 @@
   "use strict";
 
   var path = window.location.pathname;
-  var lang = (path.match(/^\/(ka|ru|de)(\/|$)/) || [0, "en"])[1];
+  var lang = (path.match(/^\/(ka|ru|de|es)(\/|$)/) || [0, "en"])[1];
   var base = "/" + lang + "/";
 
-  var t = lang === "de"
+  var t = lang === "es"
+    ? {
+        home: "Inicio",
+        about: "Nosotros",
+        aboutGroup: "Nosotros",
+        founder: "Fundador",
+        keyPeople: "Equipo",
+        services: "Áreas de práctica",
+        clientsGroup: "Clientes",
+        clients: "Clientes",
+        results: "Resultados",
+        jurisdictions: "Jurisdicciones",
+        insightsGroup: "Recursos",
+        publications: "Publicaciones",
+        media: "Medios",
+        gallery: "Galería",
+        faq: "FAQ",
+        careers: "Empleo",
+        contact: "Contacto",
+        consultation: "Reservar consulta"
+      }
+    : lang === "de"
     ? {
         home: "Start",
         about: "Über uns",
@@ -96,7 +117,8 @@
     { code: "en", label: "EN", name: "English" },
     { code: "ka", label: "KA", name: "ქართული" },
     { code: "ru", label: "RU", name: "Русский" },
-    { code: "de", label: "DE", name: "Deutsch" }
+    { code: "de", label: "DE", name: "Deutsch" },
+    { code: "es", label: "ES", name: "Español" }
   ];
 
   function langSwitcher(id) {

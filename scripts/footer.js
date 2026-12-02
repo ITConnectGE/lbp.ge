@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var lang = (window.location.pathname.match(/^\/(ka|ru|de)(\/|$)/) || [0, "en"])[1];
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de|es)(\/|$)/) || [0, "en"])[1];
   var base = "/" + lang + "/";
 
   // Desktop footer

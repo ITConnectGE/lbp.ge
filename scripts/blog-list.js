@@ -7,7 +7,7 @@
   if (!list || !window.BLOG_POSTS) return;
 
   var PER_PAGE = 8;
-  var lang = (window.location.pathname.match(/^\/(ka|ru|de)(\/|$)/) || [0, "en"])[1];
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de|es)(\/|$)/) || [0, "en"])[1];
   var base = "/" + lang + "/blog/";
 
   var T = {
@@ -38,6 +38,20 @@
       reset: "Сбросить фильтры",
       countOne: "Найдена 1 публикация",
       countMany: "Найдено публикаций: {n}"
+    },
+    es: {
+      all: "Todas",
+      searchLabel: "Buscar publicaciones",
+      clear: "Borrar",
+      min: "min de lectura",
+      more: "Leer más",
+      prev: "Anterior",
+      next: "Siguiente",
+      emptyTitle: "No se encontraron resultados",
+      emptyText: "Pruebe con otra palabra clave o elija otra categoría.",
+      reset: "Borrar filtros",
+      countOne: "1 publicación encontrada",
+      countMany: "{n} publicaciones encontradas"
     },
     de: {
       all: "Alle",
@@ -74,6 +88,8 @@
          "ივლისი", "აგვისტო", "სექტემბერი", "ოქტომბერი", "ნოემბერი", "დეკემბერი"],
     ru: ["января", "февраля", "марта", "апреля", "мая", "июня",
          "июля", "августа", "сентября", "октября", "ноября", "декабря"],
+    es: ["enero", "febrero", "marzo", "abril", "mayo", "junio",
+         "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
     de: ["Januar", "Februar", "März", "April", "Mai", "Juni",
          "Juli", "August", "September", "Oktober", "November", "Dezember"],
     en: ["January", "February", "March", "April", "May", "June",
@@ -85,6 +101,7 @@
     var month = MONTHS[parseInt(p[1], 10) - 1];
     if (lang === "ka") return parseInt(p[2], 10) + " " + month + ", " + p[0];
     if (lang === "de") return parseInt(p[2], 10) + ". " + month + " " + p[0];
+    if (lang === "es") return parseInt(p[2], 10) + " de " + month + " de " + p[0];
     return parseInt(p[2], 10) + " " + month + " " + p[0];
   }
 

@@ -12,7 +12,7 @@
   window.__lbpCallback = true;
 
   var WEB3FORMS_KEY = "66e25aa4-b711-4842-aa1e-e455f79d34a0";
-  var lang = (window.location.pathname.match(/^\/(ka|ru|de)(\/|$)/) || [0, "en"])[1];
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de|es)(\/|$)/) || [0, "en"])[1];
 
   var T = {
     en: {
@@ -107,6 +107,53 @@
         "Спортивное право",
         "Налоги и частный капитал",
         "Другое",
+      ],
+    },
+    es: {
+      trigger: "Solicitar una llamada",
+      title: "Solicitar una llamada",
+      intro: "Uno de nuestros abogados cualificados se pondrá en contacto con usted hoy mismo.",
+      practice: "Área de interés",
+      salutation: "Tratamiento",
+      firstName: "Nombre",
+      firstNamePh: "Introduzca su nombre",
+      lastName: "Apellido",
+      lastNamePh: "Introduzca su apellido",
+      nationality: "Nacionalidad",
+      residence: "País de residencia actual",
+      phone: "Número de teléfono",
+      email: "Correo electrónico",
+      emailPh: "Introduzca su correo electrónico",
+      select: "Seleccione",
+      consent:
+        "Deseo recibir por correo electrónico información y novedades sobre LBP - Legal & Business Partners, invitaciones a eventos y publicaciones. Encontrará información detallada sobre el tratamiento de datos personales en nuestra Política de privacidad, ",
+      here: "aquí",
+      close: "Cerrar",
+      submit: "Enviar",
+      sending: "Enviando...",
+      required: "Campo obligatorio",
+      invalidEmail: "Introduzca un correo electrónico válido",
+      invalidPhone: "Introduzca un número de teléfono válido",
+      error: "No se pudo enviar. Inténtelo de nuevo o escríbanos a info@lbp.ge.",
+      successTitle: "¡Gracias!",
+      successText: "Hemos recibido su solicitud. Nuestro abogado se pondrá en contacto con usted en breve.",
+      salutations: ["Sr.", "Sra.", "Dr.", "Prof."],
+      practices: [
+        "Regulación administrativa",
+        "Derecho societario",
+        "Derecho de la competencia y protección del consumidor",
+        "Derecho penal",
+        "Inversiones e inmuebles",
+        "Propiedad intelectual y datos personales",
+        "Relaciones laborales",
+        "Representación procesal, arbitraje y mediación",
+        "Migración y banca",
+        "Petróleo y gas",
+        "Financiación de proyectos",
+        "Reestructuración e insolvencia",
+        "Derecho deportivo",
+        "Impuestos y patrimonio privado",
+        "Otro",
       ],
     },
     de: {

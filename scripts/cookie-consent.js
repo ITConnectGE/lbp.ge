@@ -3,7 +3,7 @@
 
   if (localStorage.getItem("cookie-consent")) return;
 
-  var lang = (window.location.pathname.match(/^\/(ka|ru|de)(\/|$)/) || [0, "en"])[1];
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de|es)(\/|$)/) || [0, "en"])[1];
 
   var t = {
     en: {
@@ -31,6 +31,19 @@
       analytics: "Аналитические",
       analyticsDesc: "Google Analytics помогает нам понять, как посетители используют сайт.",
       save: "Сохранить настройки"
+    },
+    es: {
+      title: "Preferencias de cookies",
+      text: 'Utilizamos cookies para mejorar su experiencia de navegación y analizar el tráfico del sitio mediante Google Analytics. Elija sus preferencias a continuación. <a href="/' + lang + '/cookie-policy/" style="color:rgba(201,167,108,.9);text-decoration:underline">Más información</a>',
+      accept: "Aceptar todas",
+      reject: "Rechazar todas",
+      manage: "Configurar",
+      necessary: "Necesarias",
+      necessaryBadge: "Siempre activas",
+      necessaryDesc: "Imprescindibles para el correcto funcionamiento del sitio.",
+      analytics: "Analíticas",
+      analyticsDesc: "Google Analytics nos ayuda a entender cómo utilizan el sitio los visitantes.",
+      save: "Guardar preferencias"
     },
     de: {
       title: "Cookie-Einstellungen",
