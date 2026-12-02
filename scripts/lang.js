@@ -1,6 +1,6 @@
 function getLanguageFromURL() {
   const path = window.location.pathname;
-  const m = path.match(/^\/(ka|ru|de)(\/|$)/);
+  const m = path.match(/^\/(ka|ru|de|es)(\/|$)/);
   return m ? m[1] : 'en';
 }
 
@@ -361,7 +361,7 @@ function applyText(languageData) {
   // Testimonials
   var titleTestimonials = document.querySelector("#titleTestimonials");
   if (titleTestimonials) titleTestimonials.textContent = languageData.titleTestimonials;
-  for (var t = 1; t <= 6; t++) {
+  for (var t = 1; t <= 7; t++) {
     var tText = document.querySelector("#testimonial" + t + "Text");
     if (tText) tText.textContent = languageData["testimonial" + t + "Text"];
     var tAuthor = document.querySelector("#testimonial" + t + "Author");
@@ -500,7 +500,7 @@ function changeLanguage(language) {
 
   if (language === currentLang) return;
 
-  const newPath = path.replace(/^\/(en|ka|ru|de)(\/|$)/, '/' + language + '$2');
+  const newPath = path.replace(/^\/(en|ka|ru|de|es)(\/|$)/, '/' + language + '$2');
 
   window.location.href = newPath + window.location.hash;
 }
