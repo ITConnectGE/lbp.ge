@@ -2,10 +2,31 @@
   "use strict";
 
   var path = window.location.pathname;
-  var lang = (path.match(/^\/(ka|ru|de|es)(\/|$)/) || [0, "en"])[1];
+  var lang = (path.match(/^\/(ka|ru|de|es|zh)(\/|$)/) || [0, "en"])[1];
   var base = "/" + lang + "/";
 
-  var t = lang === "es"
+  var t = lang === "zh"
+    ? {
+        home: "首页",
+        about: "关于我们",
+        aboutGroup: "关于我们",
+        founder: "创始人",
+        keyPeople: "团队",
+        services: "业务领域",
+        clientsGroup: "客户",
+        clients: "客户",
+        results: "案例成果",
+        jurisdictions: "司法管辖区",
+        insightsGroup: "资讯",
+        publications: "文章",
+        media: "媒体报道",
+        gallery: "图库",
+        faq: "常见问题",
+        careers: "招聘",
+        contact: "联系我们",
+        consultation: "预约咨询"
+      }
+    : lang === "es"
     ? {
         home: "Inicio",
         about: "Nosotros",
@@ -118,7 +139,8 @@
     { code: "ka", label: "KA", name: "ქართული" },
     { code: "ru", label: "RU", name: "Русский" },
     { code: "de", label: "DE", name: "Deutsch" },
-    { code: "es", label: "ES", name: "Español" }
+    { code: "es", label: "ES", name: "Español" },
+    { code: "zh", label: "ZH", name: "简体中文" }
   ];
 
   function langSwitcher(id) {

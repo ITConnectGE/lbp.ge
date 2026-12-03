@@ -7,7 +7,7 @@
   if (!list || !window.BLOG_POSTS) return;
 
   var PER_PAGE = 8;
-  var lang = (window.location.pathname.match(/^\/(ka|ru|de|es)(\/|$)/) || [0, "en"])[1];
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de|es|zh)(\/|$)/) || [0, "en"])[1];
   var base = "/" + lang + "/blog/";
 
   var T = {
@@ -38,6 +38,20 @@
       reset: "Сбросить фильтры",
       countOne: "Найдена 1 публикация",
       countMany: "Найдено публикаций: {n}"
+    },
+    zh: {
+      all: "全部",
+      searchLabel: "搜索文章",
+      clear: "清除",
+      min: "分钟阅读",
+      more: "阅读更多",
+      prev: "上一页",
+      next: "下一页",
+      emptyTitle: "未找到结果",
+      emptyText: "请尝试其他关键词或选择其他类别。",
+      reset: "清除筛选",
+      countOne: "找到 1 篇文章",
+      countMany: "找到 {n} 篇文章"
     },
     es: {
       all: "Todas",
@@ -88,6 +102,8 @@
          "ივლისი", "აგვისტო", "სექტემბერი", "ოქტომბერი", "ნოემბერი", "დეკემბერი"],
     ru: ["января", "февраля", "марта", "апреля", "мая", "июня",
          "июля", "августа", "сентября", "октября", "ноября", "декабря"],
+    zh: ["1月", "2月", "3月", "4月", "5月", "6月",
+         "7月", "8月", "9月", "10月", "11月", "12月"],
     es: ["enero", "febrero", "marzo", "abril", "mayo", "junio",
          "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
     de: ["Januar", "Februar", "März", "April", "Mai", "Juni",
@@ -102,6 +118,7 @@
     if (lang === "ka") return parseInt(p[2], 10) + " " + month + ", " + p[0];
     if (lang === "de") return parseInt(p[2], 10) + ". " + month + " " + p[0];
     if (lang === "es") return parseInt(p[2], 10) + " de " + month + " de " + p[0];
+    if (lang === "zh") return p[0] + "年" + parseInt(p[1], 10) + "月" + parseInt(p[2], 10) + "日";
     return parseInt(p[2], 10) + " " + month + " " + p[0];
   }
 

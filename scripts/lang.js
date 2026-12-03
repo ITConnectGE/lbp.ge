@@ -1,6 +1,6 @@
 function getLanguageFromURL() {
   const path = window.location.pathname;
-  const m = path.match(/^\/(ka|ru|de|es)(\/|$)/);
+  const m = path.match(/^\/(ka|ru|de|es|zh)(\/|$)/);
   return m ? m[1] : 'en';
 }
 
@@ -500,7 +500,7 @@ function changeLanguage(language) {
 
   if (language === currentLang) return;
 
-  const newPath = path.replace(/^\/(en|ka|ru|de|es)(\/|$)/, '/' + language + '$2');
+  const newPath = path.replace(/^\/(en|ka|ru|de|es|zh)(\/|$)/, '/' + language + '$2');
 
   window.location.href = newPath + window.location.hash;
 }
@@ -515,6 +515,10 @@ function applyLanguage(language) {
     if (language === "ka") {
       document.documentElement.style.setProperty('--font-body', "'Noto Sans Georgian', sans-serif");
       document.body.style.fontFamily = "'Noto Sans Georgian', sans-serif";
+    } else if (language === "zh") {
+      var zhFont = "'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif";
+      document.documentElement.style.setProperty('--font-body', zhFont);
+      document.body.style.fontFamily = zhFont;
     } else {
       document.documentElement.style.setProperty('--font-body', "'Montserrat', sans-serif");
       document.body.style.fontFamily = "'Montserrat', sans-serif";

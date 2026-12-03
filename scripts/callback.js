@@ -12,7 +12,7 @@
   window.__lbpCallback = true;
 
   var WEB3FORMS_KEY = "66e25aa4-b711-4842-aa1e-e455f79d34a0";
-  var lang = (window.location.pathname.match(/^\/(ka|ru|de|es)(\/|$)/) || [0, "en"])[1];
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de|es|zh)(\/|$)/) || [0, "en"])[1];
 
   var T = {
     en: {
@@ -107,6 +107,53 @@
         "Спортивное право",
         "Налоги и частный капитал",
         "Другое",
+      ],
+    },
+    zh: {
+      trigger: "申请回电",
+      title: "申请回电",
+      intro: "我们的专业律师将于今天与您联系。",
+      practice: "咨询领域",
+      salutation: "称谓",
+      firstName: "名",
+      firstNamePh: "请输入您的名",
+      lastName: "姓",
+      lastNamePh: "请输入您的姓",
+      nationality: "国籍",
+      residence: "目前居住国家",
+      phone: "电话号码",
+      email: "电子邮箱",
+      emailPh: "请输入您的电子邮箱",
+      select: "请选择",
+      consent:
+        "我希望通过电子邮件接收有关 LBP - Legal & Business Partners 的信息和动态、活动邀请及出版物。有关个人数据处理的详细信息，请参阅我们的隐私政策，",
+      here: "点击此处",
+      close: "关闭",
+      submit: "提交",
+      sending: "正在发送...",
+      required: "此项为必填项",
+      invalidEmail: "请输入有效的电子邮箱",
+      invalidPhone: "请输入有效的电话号码",
+      error: "发送失败。请重试或发送邮件至 info@lbp.ge。",
+      successTitle: "谢谢！",
+      successText: "我们已收到您的申请，律师将尽快与您联系。",
+      salutations: ["先生", "女士", "博士", "教授"],
+      practices: [
+        "行政监管",
+        "公司法",
+        "竞争法与消费者保护",
+        "刑法",
+        "投资与房地产",
+        "知识产权与个人数据",
+        "劳动关系",
+        "诉讼代理、仲裁与调解",
+        "移民与银行业务",
+        "石油与天然气",
+        "项目融资",
+        "重组与破产",
+        "体育法",
+        "税务与私人财富",
+        "其他",
       ],
     },
     es: {

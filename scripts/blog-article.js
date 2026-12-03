@@ -6,7 +6,7 @@
   var article = document.querySelector(".article[data-slug]");
   if (!article) return;
 
-  var lang = (window.location.pathname.match(/^\/(ka|ru|de|es)(\/|$)/) || [0, "en"])[1];
+  var lang = (window.location.pathname.match(/^\/(ka|ru|de|es|zh)(\/|$)/) || [0, "en"])[1];
   var base = "/" + lang + "/blog/";
 
   var T = {
@@ -23,6 +23,13 @@
       prev: "Предыдущая статья",
       next: "Следующая статья",
       min: "мин"
+    },
+    zh: {
+      related: "相关文章",
+      all: "全部文章",
+      prev: "上一篇",
+      next: "下一篇",
+      min: "分钟阅读"
     },
     es: {
       related: "Publicaciones relacionadas",
@@ -52,6 +59,8 @@
          "ივლისი", "აგვისტო", "სექტემბერი", "ოქტომბერი", "ნოემბერი", "დეკემბერი"],
     ru: ["января", "февраля", "марта", "апреля", "мая", "июня",
          "июля", "августа", "сентября", "октября", "ноября", "декабря"],
+    zh: ["1月", "2月", "3月", "4月", "5月", "6月",
+         "7月", "8月", "9月", "10月", "11月", "12月"],
     es: ["enero", "febrero", "marzo", "abril", "mayo", "junio",
          "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
     de: ["Januar", "Februar", "März", "April", "Mai", "Juni",
@@ -66,6 +75,7 @@
     if (lang === "ka") return parseInt(p[2], 10) + " " + month + ", " + p[0];
     if (lang === "de") return parseInt(p[2], 10) + ". " + month + " " + p[0];
     if (lang === "es") return parseInt(p[2], 10) + " de " + month + " de " + p[0];
+    if (lang === "zh") return p[0] + "年" + parseInt(p[1], 10) + "月" + parseInt(p[2], 10) + "日";
     return parseInt(p[2], 10) + " " + month + " " + p[0];
   }
 

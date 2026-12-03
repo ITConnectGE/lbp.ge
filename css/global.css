@@ -87,6 +87,14 @@ input, button, textarea, select {
   --font-body: "Noto Sans Georgian", sans-serif;
 }
 
+/* ===== CHINESE FONT OVERRIDES =====
+   Latin text keeps the brand fonts; CJK glyphs fall through to Noto SC
+   (loaded on /zh/ pages) and then to the system Chinese fonts. */
+:lang(zh) {
+  --font-heading: "Cormorant Garamond", "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --font-body: "Montserrat", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
 /* ===== BASE ===== */
 html {
   scroll-behavior: smooth;
