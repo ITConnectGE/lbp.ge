@@ -10,7 +10,8 @@ window.BLOG_CATEGORIES = [
     "en": "Corporate",
     "ru": "Корпоративное право",
     "de": "Gesellschaftsrecht",
-    "es": "Derecho societario"
+    "es": "Derecho societario",
+    "zh": "公司法"
   },
   {
     "key": "tax",
@@ -18,7 +19,8 @@ window.BLOG_CATEGORIES = [
     "en": "Tax",
     "ru": "Налоги",
     "de": "Steuerrecht",
-    "es": "Derecho tributario"
+    "es": "Derecho tributario",
+    "zh": "税法"
   },
   {
     "key": "labour",
@@ -26,7 +28,8 @@ window.BLOG_CATEGORIES = [
     "en": "Employment",
     "ru": "Трудовое право",
     "de": "Arbeitsrecht",
-    "es": "Derecho laboral"
+    "es": "Derecho laboral",
+    "zh": "劳动法"
   },
   {
     "key": "disputes",
@@ -34,7 +37,8 @@ window.BLOG_CATEGORIES = [
     "en": "Disputes",
     "ru": "Споры и исполнение",
     "de": "Streitbeilegung & Vollstreckung",
-    "es": "Litigios y ejecución"
+    "es": "Litigios y ejecución",
+    "zh": "争议解决与执行"
   },
   {
     "key": "crypto",
@@ -42,7 +46,8 @@ window.BLOG_CATEGORIES = [
     "en": "Crypto",
     "ru": "Криптоактивы",
     "de": "Krypto-Assets",
-    "es": "Criptoactivos"
+    "es": "Criptoactivos",
+    "zh": "加密资产"
   },
   {
     "key": "criminal",
@@ -50,7 +55,8 @@ window.BLOG_CATEGORIES = [
     "en": "Criminal",
     "ru": "Уголовное право",
     "de": "Strafrecht",
-    "es": "Derecho penal"
+    "es": "Derecho penal",
+    "zh": "刑法"
   },
   {
     "key": "ip",
@@ -58,7 +64,8 @@ window.BLOG_CATEGORIES = [
     "en": "IP",
     "ru": "Интеллектуальная собственность",
     "de": "Geistiges Eigentum",
-    "es": "Propiedad intelectual"
+    "es": "Propiedad intelectual",
+    "zh": "知识产权"
   },
   {
     "key": "it",
@@ -66,7 +73,8 @@ window.BLOG_CATEGORIES = [
     "en": "IT & Data",
     "ru": "IT и защита данных",
     "de": "IT & Datenschutz",
-    "es": "TI y protección de datos"
+    "es": "TI y protección de datos",
+    "zh": "信息技术与数据保护"
   },
   {
     "key": "permits",
@@ -74,7 +82,8 @@ window.BLOG_CATEGORIES = [
     "en": "Permits & Licensing",
     "ru": "Разрешения и лицензии",
     "de": "Genehmigungen & Lizenzen",
-    "es": "Permisos y licencias"
+    "es": "Permisos y licencias",
+    "zh": "许可与执照"
   },
   {
     "key": "agri",
@@ -82,7 +91,8 @@ window.BLOG_CATEGORIES = [
     "en": "Agricultural",
     "ru": "Аграрное право",
     "de": "Agrarrecht",
-    "es": "Derecho agrario"
+    "es": "Derecho agrario",
+    "zh": "农业法"
   },
   {
     "key": "health",
@@ -90,7 +100,8 @@ window.BLOG_CATEGORIES = [
     "en": "Medical",
     "ru": "Медицинское право",
     "de": "Medizinrecht",
-    "es": "Derecho sanitario"
+    "es": "Derecho sanitario",
+    "zh": "医疗卫生法"
   },
   {
     "key": "sport",
@@ -98,7 +109,8 @@ window.BLOG_CATEGORIES = [
     "en": "Sport",
     "ru": "Спортивное право",
     "de": "Sportrecht",
-    "es": "Derecho deportivo"
+    "es": "Derecho deportivo",
+    "zh": "体育法"
   }
 ];
 
@@ -139,6 +151,12 @@ window.BLOG_POSTS = [
       "subtitle": "Qué sanciones amenazan a las empresas",
       "excerpt": "Una declaración tardía, un código de mercancía mal seleccionado, una inexactitud en un documento de acompañamiento: a menudo se considera un simple error técnico.",
       "author": ""
+    },
+    "zh": {
+      "title": "进口过程中违反海关规则",
+      "subtitle": "企业面临哪些处罚",
+      "excerpt": "申报逾期、商品编码选错、随附单据有误，这些常被视为简单的技术性失误。",
+      "author": ""
     }
   },
   {
@@ -176,6 +194,12 @@ window.BLOG_POSTS = [
       "title": "Registro de productos farmacéuticos en Georgia",
       "subtitle": "Cuánto dura el proceso",
       "excerpt": "Una de las preguntas principales que se plantea una empresa farmacéutica al entrar en el mercado georgiano es cuánto tardará el registro y cuándo podrá entrar en el…",
+      "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚药品注册",
+      "subtitle": "注册流程需要多长时间",
+      "excerpt": "制药公司进入格鲁吉亚市场时，最主要也最重要的问题之一是：注册需要多长时间，何时才能进入市场……",
       "author": ""
     }
   },
@@ -215,6 +239,12 @@ window.BLOG_POSTS = [
       "subtitle": "Beneficios fiscales y condiciones",
       "excerpt": "Desde 2008 funcionan en Georgia territorios en los que las normas tributarias ordinarias prácticamente dejan de aplicarse.",
       "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚自由工业区",
+      "subtitle": "税收优惠与条件",
+      "excerpt": "自2008年起，格鲁吉亚设有一些普通税收规则实际上不再适用的区域。",
+      "author": ""
     }
   },
   {
@@ -252,6 +282,12 @@ window.BLOG_POSTS = [
       "title": "Regulación del negocio del juego en Georgia",
       "subtitle": "Quién obtiene una licencia y en qué condiciones",
       "excerpt": "Quien piense en abrir un casino o un salón de máquinas tragaperras en Georgia se encontrará primero con una ley: la Ley de Georgia «Sobre la organización de loterías, juegos de azar y…",
+      "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚博彩业监管",
+      "subtitle": "谁能获得执照，需满足哪些条件",
+      "excerpt": "在格鲁吉亚考虑开设赌场或老虎机厅的人，首先会遇到一部法律——《格鲁吉亚彩票、赌博及其他营利性游戏组织法》……",
       "author": ""
     }
   },
@@ -291,6 +327,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Una sentencia de un tribunal extranjero, aunque sea firme, no se ejecuta por sí sola en Georgia.",
       "author": ""
+    },
+    "zh": {
+      "title": "外国法院判决在格鲁吉亚的承认与执行",
+      "subtitle": "",
+      "excerpt": "外国法院的判决即使已经生效，也不会在格鲁吉亚自动得到执行。",
+      "author": ""
     }
   },
   {
@@ -328,6 +370,12 @@ window.BLOG_POSTS = [
       "title": "Controversias de coautoría en proyectos creativos",
       "subtitle": "A quién pertenece el producto final",
       "excerpt": "Un grupo de personas escribe una canción juntas, rueda un cortometraje, crea la identidad visual de una marca o trabaja en un libro.",
+      "author": ""
+    },
+    "zh": {
+      "title": "创作项目中的合作作者争议",
+      "subtitle": "最终作品归谁所有",
+      "excerpt": "几个人一起写一首歌、拍一部短片、打造品牌的视觉形象，或者合著一本书。",
       "author": ""
     }
   },
@@ -367,6 +415,12 @@ window.BLOG_POSTS = [
       "subtitle": "Qué multas afronta una empresa",
       "excerpt": "La fábrica está en marcha, sale humo, la maquinaria del turno de noche hace ruido a pleno volumen y el barrio vecino lleva meses presentando quejas…",
       "author": ""
+    },
+    "zh": {
+      "title": "企业违反噪声、排放及环境标准",
+      "subtitle": "企业将面临哪些罚款",
+      "excerpt": "工厂在运转，烟雾升腾，夜班设备满负荷轰鸣，而邻近街区几个月来一直在投诉……",
+      "author": ""
     }
   },
   {
@@ -404,6 +458,12 @@ window.BLOG_POSTS = [
       "title": "Controversia entre un influencer y una marca",
       "subtitle": "Consecuencias del incumplimiento de un contrato publicitario",
       "excerpt": "La marca paga al influencer para que anuncie un producto, y el influencer no publica el post, lo publica tarde o publica algo distinto de lo acordado…",
+      "author": ""
+    },
+    "zh": {
+      "title": "网红与品牌之间的纠纷",
+      "subtitle": "违反广告合同的后果",
+      "excerpt": "品牌付费请网红推广产品，网红却没有发布帖子、延迟发布，或发布的内容与约定不符……",
       "author": ""
     }
   },
@@ -443,6 +503,12 @@ window.BLOG_POSTS = [
       "subtitle": "Dos mecanismos distintos",
       "excerpt": "Dos empresarios abren sus negocios la misma semana: uno, una pequeña cervecería; el otro, un supermercado que, entre otros productos, también venderá vino y cigarrillos.",
       "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚的酒类与烟草监管",
+      "subtitle": "两种不同的机制",
+      "excerpt": "两位创业者在同一周开业：一位开了一家小型啤酒厂，另一位开了一家超市，除其他商品外还将销售葡萄酒和香烟。",
+      "author": ""
     }
   },
   {
@@ -480,6 +546,12 @@ window.BLOG_POSTS = [
       "title": "Impugnación de los resultados de la contratación pública",
       "subtitle": "Qué opciones tiene un licitador perdedor",
       "excerpt": "Una empresa dedicó meses a preparar una licitación pública y cumplió todos los requisitos, pero ganó otra empresa, y en circunstancias que ponen en duda la integridad del…",
+      "author": ""
+    },
+    "zh": {
+      "title": "如何对政府采购结果提出异议",
+      "subtitle": "落选投标人有哪些救济途径",
+      "excerpt": "一家公司花了数月时间准备国家招标，满足了全部要求，最终却由另一家公司中标，而且中标情形令人对程序的公正性产生怀疑。",
       "author": ""
     }
   },
@@ -519,6 +591,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Un ciberataque es, para una empresa, un problema tanto técnico como jurídico.",
       "author": ""
+    },
+    "zh": {
+      "title": "遭遇网络攻击和数据泄露，公司负有哪些义务",
+      "subtitle": "",
+      "excerpt": "对公司而言，网络攻击既是技术问题，也是法律问题。",
+      "author": ""
     }
   },
   {
@@ -556,6 +634,12 @@ window.BLOG_POSTS = [
       "title": "Regulación jurídica de la telemedicina en Georgia",
       "subtitle": "",
       "excerpt": "Las consultas en línea con médicos, el análisis a distancia de resultados o las consultas entre un médico regional y un especialista de Tbilisi ya son una práctica habitual…",
+      "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚远程医疗的法律规制",
+      "subtitle": "",
+      "excerpt": "在线问诊、远程讨论检查结果，或地方医生与第比利斯专科医生之间的会诊，都已成为常见做法。",
       "author": ""
     }
   },
@@ -595,6 +679,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "En una disputa deportiva, el tiempo suele ser decisivo: la temporada termina, el mercado de fichajes se cierra, la edad del deportista limita su carrera.",
       "author": ""
+    },
+    "zh": {
+      "title": "国际体育仲裁院（CAS）：各方为何选择它以及如何提起上诉",
+      "subtitle": "",
+      "excerpt": "体育争议往往由时间决定：赛季结束、转会窗口关闭、运动员的年龄限制着职业生涯。",
+      "author": ""
     }
   },
   {
@@ -632,6 +722,12 @@ window.BLOG_POSTS = [
       "title": "Medicamentos para el TDAH y normas para introducirlos en Georgia desde el extranjero",
       "subtitle": "",
       "excerpt": "Algunos medicamentos utilizados para tratar el TDAH, o trastorno por déficit de atención e hiperactividad, están sujetos a un control legal especial en Georgia.",
+      "author": ""
+    },
+    "zh": {
+      "title": "ADHD 药物及从国外携带入境格鲁吉亚的规则",
+      "subtitle": "",
+      "excerpt": "在格鲁吉亚，部分用于治疗 ADHD（注意缺陷多动障碍）的药物受到特殊的法律管制。",
       "author": ""
     }
   },
@@ -671,6 +767,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Ser acusado de un delito relacionado con drogas no significa automáticamente que la persona sea culpable.",
       "author": ""
+    },
+    "zh": {
+      "title": "毒品犯罪被告人在侦查阶段的权利",
+      "subtitle": "",
+      "excerpt": "被指控犯有毒品相关罪行，并不自动意味着当事人有罪。",
+      "author": ""
     }
   },
   {
@@ -708,6 +810,12 @@ window.BLOG_POSTS = [
       "title": "¿Cuándo se considera estupefaciente un medicamento según la legislación georgiana?",
       "subtitle": "",
       "excerpt": "La finalidad terapéutica de un medicamento no significa por sí sola que no le sean aplicables las normas sobre la circulación de estupefacientes o psicotrópicos.",
+      "author": ""
+    },
+    "zh": {
+      "title": "根据格鲁吉亚法律，药品在什么情况下被视为麻醉药品？",
+      "subtitle": "",
+      "excerpt": "药品具有治疗用途，并不意味着麻醉药品或精神药物流通规则对其不适用。",
       "author": ""
     }
   },
@@ -747,6 +855,12 @@ window.BLOG_POSTS = [
       "subtitle": "Qué riesgo existe",
       "excerpt": "Algunos medicamentos están sujetos a control especial en Georgia, y su uso se rige por normas distintas de las aplicables a los medicamentos ordinarios.",
       "author": ""
+    },
+    "zh": {
+      "title": "无医生处方使用精神类药物",
+      "subtitle": "存在哪些风险",
+      "excerpt": "在格鲁吉亚，某些药品受到特殊管制，其使用适用不同于普通药品的规则。",
+      "author": ""
     }
   },
   {
@@ -784,6 +898,12 @@ window.BLOG_POSTS = [
       "title": "Condiciones legales para recibir subvenciones estatales para la actividad agraria",
       "subtitle": "",
       "excerpt": "Los agricultores suelen hablar de subvenciones estatales, pero el programa vigente prevé formalmente una cofinanciación.",
+      "author": ""
+    },
+    "zh": {
+      "title": "获得农业经营国家补贴的法律条件",
+      "subtitle": "",
+      "excerpt": "农民常常谈论国家补贴，但现行计划在形式上规定的是共同融资。",
       "author": ""
     }
   },
@@ -823,6 +943,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "En la vendimia, los acuerdos suelen hacerse de palabra: el viticultor promete suministrar uva y el bodeguero promete un precio y un plazo de pago.",
       "author": ""
+    },
+    "zh": {
+      "title": "葡萄酒酿造行业供货合同的特点",
+      "subtitle": "",
+      "excerpt": "葡萄采收季的交易往往以口头方式达成：种植者承诺供应葡萄，酿酒商承诺价格和付款期限。",
+      "author": ""
     }
   },
   {
@@ -860,6 +986,12 @@ window.BLOG_POSTS = [
       "title": "Derecho de uso del agua de riego y disputas entre vecinos",
       "subtitle": "",
       "excerpt": "El reparto del agua de riego suele ser fuente de tensión entre agricultores vecinos, sobre todo en periodos de sequía, cuando la cantidad de agua es limitada.",
+      "author": ""
+    },
+    "zh": {
+      "title": "灌溉用水权与相邻纠纷",
+      "subtitle": "",
+      "excerpt": "灌溉用水的分配常常引发相邻农户之间的矛盾，在干旱时期水量有限时尤为突出。",
       "author": ""
     }
   },
@@ -899,6 +1031,12 @@ window.BLOG_POSTS = [
       "subtitle": "Cómo protege la ley a los agricultores frente a los riesgos climáticos",
       "excerpt": "Los riesgos climáticos son un reto anual para la agricultura georgiana. El granizo, las inundaciones o las tormentas pueden destruir toda una cosecha en una sola temporada.",
       "author": ""
+    },
+    "zh": {
+      "title": "农业保险",
+      "subtitle": "法律如何保护农民免受气候风险影响",
+      "excerpt": "气候风险每年都给格鲁吉亚农业带来挑战。冰雹、洪水或风暴可能在一季之内毁掉全部收成。",
+      "author": ""
     }
   },
   {
@@ -936,6 +1074,12 @@ window.BLOG_POSTS = [
       "title": "Certificación de la agricultura ecológica (productos orgánicos)",
       "subtitle": "Qué exige la ley",
       "excerpt": "Para el consumidor, las indicaciones «bio», «eco» u «orgánico» significan que un producto se ha elaborado conforme a normas especiales.",
+      "author": ""
+    },
+    "zh": {
+      "title": "生态农业（有机产品）认证",
+      "subtitle": "法律有哪些要求",
+      "excerpt": "对消费者而言，“bio”“eco”或“有机”标签意味着产品是按照特殊规则生产的。",
       "author": ""
     }
   },
@@ -975,6 +1119,12 @@ window.BLOG_POSTS = [
       "subtitle": "Fases y plazos",
       "excerpt": "No está permitido extraer arena y grava, agua mineral u otros minerales sin licencia.",
       "author": ""
+    },
+    "zh": {
+      "title": "矿产开采许可证",
+      "subtitle": "办理阶段与期限",
+      "excerpt": "未经许可，不得开采砂石、矿泉水或其他矿产资源。",
+      "author": ""
     }
   },
   {
@@ -1012,6 +1162,12 @@ window.BLOG_POSTS = [
       "title": "Permiso de uso de recursos forestales en Georgia",
       "subtitle": "Quién lo necesita y cómo obtenerlo",
       "excerpt": "Cortar leña, recoger setas o plantas medicinales, instalar un colmenar temporal, construir una instalación turística en el bosque: todo ello es uso forestal, pero la ley…",
+      "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚森林资源利用许可",
+      "subtitle": "谁需要，如何取得",
+      "excerpt": "砍伐薪柴、采集蘑菇或药用植物、设置临时养蜂场、在林中建造旅游设施：这些都属于森林利用，但法律……",
       "author": ""
     }
   },
@@ -1051,6 +1207,12 @@ window.BLOG_POSTS = [
       "subtitle": "El ejemplo de las centrales hidroeléctricas",
       "excerpt": "Un proyecto de central hidroeléctrica (CHE) no puede existir sin agua, y en Georgia el agua es propiedad del Estado.",
       "author": ""
+    },
+    "zh": {
+      "title": "水资源使用许可",
+      "subtitle": "以水电站为例",
+      "excerpt": "水电站（HPP）项目离不开水，而在格鲁吉亚，水是国家财产。",
+      "author": ""
     }
   },
   {
@@ -1088,6 +1250,12 @@ window.BLOG_POSTS = [
       "title": "Arbitraje y resolución internacional de disputas empresariales en Georgia",
       "subtitle": "",
       "excerpt": "En los acuerdos empresariales, las partes eligen cada vez más el arbitraje como alternativa a los procesos judiciales, sobre todo en las operaciones internacionales…",
+      "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚商业领域的仲裁与国际争议解决",
+      "subtitle": "",
+      "excerpt": "在商业协议中，越来越多的当事方选择仲裁这一替代性争议解决方式，而非诉讼，尤其是在国际交易中……",
       "author": ""
     }
   },
@@ -1127,6 +1295,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Vender una empresa no es, en la mayoría de los casos, un procedimiento sencillo: las cuestiones que surgen en el proceso suelen ser más complejas que acordar un precio.",
       "author": ""
+    },
+    "zh": {
+      "title": "在格鲁吉亚出售或转让企业",
+      "subtitle": "",
+      "excerpt": "在大多数情况下，出售企业并非简单的程序——这一过程中出现的问题往往比商定价格复杂得多。",
+      "author": ""
     }
   },
   {
@@ -1164,6 +1338,12 @@ window.BLOG_POSTS = [
       "title": "Liquidación de empresas en Georgia",
       "subtitle": "Qué significa realmente cerrar una sociedad",
       "excerpt": "Imagine que el negocio de su SRL ya no es rentable, o que simplemente pasa a otro proyecto, y quiere que la sociedad «simplemente cierre».",
+      "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚的企业清算",
+      "subtitle": "关闭公司究竟意味着什么",
+      "excerpt": "设想您的有限责任公司已不再盈利，或者您只是要转向另一个项目，于是希望公司“直接关闭”。",
       "author": ""
     }
   },
@@ -1203,6 +1383,12 @@ window.BLOG_POSTS = [
       "subtitle": "¿Qué hay que pagar y cuándo?",
       "excerpt": "Al poner en marcha un negocio, los impuestos suelen ser lo último de la lista. Primero la idea, luego los clientes, después las ventas… ¿y los impuestos?",
       "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚企业的纳税义务",
+      "subtitle": "需要缴纳哪些税、何时缴纳？",
+      "excerpt": "创业时，税收往往排在清单的最后。先有想法，再有客户，然后是销售——那么税呢？",
+      "author": ""
     }
   },
   {
@@ -1240,6 +1426,12 @@ window.BLOG_POSTS = [
       "title": "Subvenciones y apoyo estatal a las empresas",
       "subtitle": "Cómo acceder a ellos",
       "excerpt": "El apoyo estatal suele parecer algo lejano y burocrático.",
+      "author": ""
+    },
+    "zh": {
+      "title": "企业补贴与国家支持",
+      "subtitle": "如何获得",
+      "excerpt": "国家支持往往看起来遥远而繁琐。",
       "author": ""
     }
   },
@@ -1279,6 +1471,12 @@ window.BLOG_POSTS = [
       "subtitle": "Requisitos y plazos",
       "excerpt": "Para un inversor extranjero que inicia un negocio en Georgia, una de las primeras cuestiones prácticas es tramitar un permiso de residencia.",
       "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚投资者居留许可",
+      "subtitle": "条件与期限",
+      "excerpt": "对于在格鲁吉亚创业的外国投资者而言，首先需要解决的实际问题之一就是办理居留许可。",
+      "author": ""
     }
   },
   {
@@ -1316,6 +1514,12 @@ window.BLOG_POSTS = [
       "title": "Exportar a la UE",
       "subtitle": "Qué certificados y normas se exigen",
       "excerpt": "Imagine que todo está decidido, el contrato firmado, el comprador esperando, el envío casi listo, y solo en el último momento resulta que al producto le falta…",
+      "author": ""
+    },
+    "zh": {
+      "title": "向欧盟出口",
+      "subtitle": "需要哪些证书、遵守哪些规则",
+      "excerpt": "设想一切都已敲定：合同已签署，买方在等待，货物几乎已备好——却在最后一刻发现，产品……",
       "author": ""
     }
   },
@@ -1355,6 +1559,12 @@ window.BLOG_POSTS = [
       "subtitle": "Beneficios fiscales y lo que deben saber los inversores",
       "excerpt": "Desde hace años, Georgia sigue siendo una de las jurisdicciones más atractivas para las empresas tecnológicas y de activos digitales.",
       "author": ""
+    },
+    "zh": {
+      "title": "在格鲁吉亚注册虚拟区（IT/Tech/VASP）企业",
+      "subtitle": "税收优惠及投资者须知",
+      "excerpt": "多年来，格鲁吉亚一直是科技和数字资产企业最具吸引力的司法管辖区之一。",
+      "author": ""
     }
   },
   {
@@ -1392,6 +1602,12 @@ window.BLOG_POSTS = [
       "title": "¿Estafa o socio deshonesto?",
       "subtitle": "Criterios para la valoración penal de las operaciones empresariales en Georgia",
       "excerpt": "Su socio no devolvió la deuda. El proveedor no entregó la mercancía.",
+      "author": ""
+    },
+    "zh": {
+      "title": "是诈骗，还是不诚信的合作伙伴？",
+      "subtitle": "格鲁吉亚商业交易刑事评价的标准",
+      "excerpt": "您的合作伙伴没有偿还债务，供应商没有交付货物。",
       "author": ""
     }
   },
@@ -1431,6 +1647,12 @@ window.BLOG_POSTS = [
       "subtitle": "Aduanas, documentos y costes",
       "excerpt": "Hay casos en que la carga ya está en camino a Georgia y el importador descubre solo entonces que le falta algún documento, o ni siquiera sabía que se requería un permiso especial…",
       "author": ""
+    },
+    "zh": {
+      "title": "开始向格鲁吉亚进口",
+      "subtitle": "海关、文件与费用",
+      "excerpt": "有时货物已在运往格鲁吉亚途中，进口商才发现缺少某份文件，或根本不知道其商品需要专门许可。",
+      "author": ""
     }
   },
   {
@@ -1468,6 +1690,12 @@ window.BLOG_POSTS = [
       "title": "Las criptomonedas en la empresa",
       "subtitle": "Regulación jurídica en Georgia",
       "excerpt": "A menudo se dice que las criptomonedas no están reguladas en Georgia. Esto hace ya más de tres años que no es cierto.",
+      "author": ""
+    },
+    "zh": {
+      "title": "商业活动中的加密货币",
+      "subtitle": "格鲁吉亚的法律规制",
+      "excerpt": "人们常说加密货币在格鲁吉亚不受监管。这种说法早在三年多以前就已不再成立。",
       "author": ""
     }
   },
@@ -1507,6 +1735,12 @@ window.BLOG_POSTS = [
       "subtitle": "",
       "excerpt": "Junto a los préstamos bancarios, las organizaciones de microfinanzas (OMF) ocupan un lugar importante en el sector financiero de Georgia como canal de crédito alternativo, especialmente accesible…",
       "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚的小额信贷组织与贷款",
+      "subtitle": "",
+      "excerpt": "除银行贷款外，小额信贷组织（MFO）作为另一种信贷渠道，在格鲁吉亚金融业中占有重要地位，尤其便于中小企业获得融资……",
+      "author": ""
     }
   },
   {
@@ -1544,6 +1778,12 @@ window.BLOG_POSTS = [
       "title": "Requisitos legales para las tiendas en línea en Georgia",
       "subtitle": "",
       "excerpt": "Durante mucho tiempo Georgia no tuvo una ley específica sobre el comercio en línea: las empresas operaban con arreglo al derecho civil general y a las normas de protección del consumidor…",
+      "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚网店的法律要求",
+      "subtitle": "",
+      "excerpt": "长期以来，格鲁吉亚没有专门调整网络交易的法律：企业依据一般民法和消费者权益规范经营，这在实践中留下了许多悬而未决的问题……",
       "author": ""
     }
   },
@@ -1583,6 +1823,12 @@ window.BLOG_POSTS = [
       "subtitle": "Normas similares al RGPD",
       "excerpt": "El Acuerdo de Asociación con la Unión Europea impuso a Georgia numerosas obligaciones, pero una de las consecuencias más prácticas para las empresas fue la actualización de la ley de…",
       "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚的个人数据保护",
+      "subtitle": "类似 GDPR 的规则",
+      "excerpt": "与欧盟签订的联系国协定为格鲁吉亚带来了诸多义务，而对企业影响最为实际的后果之一，是个人数据保护法的更新……",
+      "author": ""
     }
   },
   {
@@ -1620,6 +1866,12 @@ window.BLOG_POSTS = [
       "title": "Cómo proteger su marca, logotipo y nombre en Georgia",
       "subtitle": "",
       "excerpt": "Imagine que dedica años a construir una marca, invirtiendo tiempo, dinero y reputación, y un día aparece en el mercado un competidor con exactamente el mismo nombre o logotipo.",
+      "author": ""
+    },
+    "zh": {
+      "title": "如何在格鲁吉亚保护您的品牌、标志和名称",
+      "subtitle": "",
+      "excerpt": "设想一下：您花费数年时间打造品牌，投入了时间、金钱和声誉，而有一天，竞争对手带着完全相同的名称或标志出现在市场上。",
       "author": ""
     }
   },
@@ -1659,6 +1911,12 @@ window.BLOG_POSTS = [
       "subtitle": "Dónde está la línea entre una disputa comercial y un delito",
       "excerpt": "Un director tomó una decisión arriesgada, la empresa sufrió pérdidas y un socio amenaza con acudir a la policía.",
       "author": ""
+    },
+    "zh": {
+      "title": "企业经营中董事的刑事责任",
+      "subtitle": "商业纠纷与犯罪的界线在哪里",
+      "excerpt": "董事作出了一项有风险的决定，公司蒙受了损失，而合伙人威胁要报警。",
+      "author": ""
     }
   },
   {
@@ -1696,6 +1954,12 @@ window.BLOG_POSTS = [
       "title": "Sucursal o filial de una empresa extranjera",
       "subtitle": "Registro en Georgia",
       "excerpt": "Imagine que una empresa extranjera decide entrar en el mercado georgiano.",
+      "author": ""
+    },
+    "zh": {
+      "title": "外国公司分支机构与子公司之比较",
+      "subtitle": "在格鲁吉亚注册",
+      "excerpt": "设想一家外国公司决定进入格鲁吉亚市场。",
       "author": ""
     }
   },
@@ -1735,6 +1999,12 @@ window.BLOG_POSTS = [
       "subtitle": "Marco jurídico",
       "excerpt": "Imagine que quiere abrir su propia cadena de cafeterías o salones de belleza: no un solo local, sino varios en distintas ciudades, gestionados por otras manos y con capital ajeno…",
       "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚的特许经营合同",
+      "subtitle": "法律框架",
+      "excerpt": "设想您想开设自己的咖啡馆或美容院连锁——不只一家门店，而是在不同城市开设多家，由他人经营、使用他人的资本……",
+      "author": ""
     }
   },
   {
@@ -1772,6 +2042,12 @@ window.BLOG_POSTS = [
       "title": "Transmisión de una participación en una SRL (LLC)",
       "subtitle": "Procedimiento y cláusulas del contrato",
       "excerpt": "Existe la opinión de que vender una participación en una SRL (LLC) es un proceso casi tan burocrático como transmitir un inmueble: que se requiere el consentimiento de los demás socios, que…",
+      "author": ""
+    },
+    "zh": {
+      "title": "有限责任公司（LLC）份额的转让",
+      "subtitle": "转让程序及协议中应约定的条款",
+      "excerpt": "有一种观点认为，出售有限责任公司的份额几乎和转让不动产一样繁琐：需要其他合伙人同意，还要跑公证处等等。而实际上，法律的设计恰恰相反。",
       "author": ""
     }
   },
@@ -1811,6 +2087,12 @@ window.BLOG_POSTS = [
       "subtitle": "¿Puede la correspondencia electrónica convertirse en fundamento de una obligación?",
       "excerpt": "Un precio y un plazo acordados por WhatsApp o por correo electrónico pueden ser considerados por un tribunal georgiano un contrato vinculante: esto es lo que realmente examinan los jueces.",
       "author": ""
+    },
+    "zh": {
+      "title": "没有人签署合同",
+      "subtitle": "电子往来函件能否成为债务的依据？",
+      "excerpt": "通过 WhatsApp 或电子邮件约定的价格和期限，可能被格鲁吉亚法院认定为具有约束力的合同。本文介绍法官实际关注的要点。",
+      "author": ""
     }
   },
   {
@@ -1848,6 +2130,12 @@ window.BLOG_POSTS = [
       "title": "Un exchange de criptomonedas pierde su licencia",
       "subtitle": "Quién responde de los activos perdidos de los usuarios en Georgia",
       "excerpt": "El Banco Nacional revoca el registro de una plataforma y la cuenta deja de funcionar. Qué mecanismos jurídicos le quedan realmente al usuario.",
+      "author": ""
+    },
+    "zh": {
+      "title": "加密货币交易所失去牌照",
+      "subtitle": "在格鲁吉亚，用户资产损失由谁承担责任",
+      "excerpt": "国家银行注销了平台的登记，账户随之无法访问。用户实际上还剩下哪些法律救济途径？",
       "author": ""
     }
   },
@@ -1887,6 +2175,12 @@ window.BLOG_POSTS = [
       "subtitle": "Procedimiento y consecuencias fiscales",
       "excerpt": "Sucursal o SRL (LLC) filial: los pasos del registro, los documentos necesarios y el régimen fiscal de establecimiento permanente que se deriva.",
       "author": ""
+    },
+    "zh": {
+      "title": "外国公司在格鲁吉亚设立分支机构的登记",
+      "subtitle": "程序与税务后果",
+      "excerpt": "分支机构还是子公司（LLC）——登记步骤、所需文件以及随之而来的常设机构税收制度。",
+      "author": ""
     }
   },
   {
@@ -1924,6 +2218,12 @@ window.BLOG_POSTS = [
       "title": "Un inspector de Hacienda en la empresa",
       "subtitle": "Qué hacer en los primeros 10 minutos",
       "excerpt": "Seis pasos en los primeros minutos que determinan cómo se desarrollará todo el procedimiento tributario, y lo que nunca debe firmar en el acto.",
+      "author": ""
+    },
+    "zh": {
+      "title": "税务稽查人员来到公司",
+      "subtitle": "最初 10 分钟内您应该做什么",
+      "excerpt": "最初几分钟内采取的六个步骤，决定了整个税务程序将如何展开，以及哪些文件您绝不应当场签字。",
       "author": ""
     }
   },
@@ -1963,6 +2263,12 @@ window.BLOG_POSTS = [
       "subtitle": "Legislación reformada",
       "excerpt": "Qué ofrece la ley reformada a una empresa que necesita un arreglo organizado y simultáneo con todos sus acreedores en lugar de litigios dispersos.",
       "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚的无力偿债（破产）程序",
+      "subtitle": "改革后的立法",
+      "excerpt": "对于需要与全体债权人进行有组织的同步清偿、而非零散诉讼的公司，改革后的法律能提供什么。",
+      "author": ""
     }
   },
   {
@@ -2000,6 +2306,12 @@ window.BLOG_POSTS = [
       "title": "Un empleado se llevó la cartera de clientes a la competencia",
       "subtitle": "Por qué la cláusula de no competencia a menudo no funciona",
       "excerpt": "Tiene una cláusula de no competencia en el contrato y aun así fracasa en los tribunales: qué determina realmente si una cláusula así se sostiene.",
+      "author": ""
+    },
+    "zh": {
+      "title": "员工将客户资源带到了竞争对手那里",
+      "subtitle": "为什么竞业禁止条款常常不起作用",
+      "excerpt": "合同中订有竞业禁止条款，却仍在法院败诉——究竟是什么决定了此类条款是否有效。",
       "author": ""
     }
   },
@@ -2039,6 +2351,12 @@ window.BLOG_POSTS = [
       "subtitle": "Qué significa el decomiso según la legislación georgiana",
       "excerpt": "Un término, dos acciones totalmente distintas, y el límite en el que termina la facultad del Estado sobre los bienes de un acusado.",
       "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚的财产没收",
+      "subtitle": "格鲁吉亚法律中的没收意味着什么",
+      "excerpt": "同一个术语，两种截然不同的行为——以及国家对被告财产的权力边界在哪里。",
+      "author": ""
     }
   },
   {
@@ -2076,6 +2394,12 @@ window.BLOG_POSTS = [
       "title": "La expulsión como tipo de pena",
       "subtitle": "En qué casos el tribunal no expulsará de Georgia a un extranjero condenado",
       "excerpt": "La expulsión tras el cumplimiento de la condena no es automática: la ley establece motivos concretos por los que no se aplica en absoluto.",
+      "author": ""
+    },
+    "zh": {
+      "title": "作为刑罚种类的驱逐出境",
+      "subtitle": "在哪些情况下法院不会将被定罪的外国人驱逐出格鲁吉亚",
+      "excerpt": "服刑完毕后的驱逐出境并非自动执行——法律规定了完全不适用驱逐出境的具体情形。",
       "author": ""
     }
   },
@@ -2115,6 +2439,12 @@ window.BLOG_POSTS = [
       "subtitle": "Marca, patente y derechos de autor",
       "excerpt": "Tres instrumentos distintos con tres plazos distintos, y el error más barato de evitar en el entorno de startups de Georgia.",
       "author": ""
+    },
+    "zh": {
+      "title": "初创企业的知识产权保护",
+      "subtitle": "商标、专利与著作权",
+      "excerpt": "三种不同的工具，三种不同的时间节点，以及在格鲁吉亚创业环境中成本最低、最容易避免的错误。",
+      "author": ""
     }
   },
   {
@@ -2152,6 +2482,12 @@ window.BLOG_POSTS = [
       "title": "Terminación del contrato de trabajo en Georgia",
       "subtitle": "Obligaciones y riesgos del empleador",
       "excerpt": "El Código del Trabajo establece una lista cerrada de causas. El fallo más común en la práctica no es la causa equivocada, sino una motivación insuficiente.",
+      "author": ""
+    },
+    "zh": {
+      "title": "格鲁吉亚劳动合同的解除",
+      "subtitle": "雇主的义务与风险",
+      "excerpt": "《格鲁吉亚劳动法典》规定了封闭式的解除理由清单。实践中最常见的失误不是理由选错，而是论证不充分。",
       "author": ""
     }
   },
@@ -2197,6 +2533,14 @@ window.BLOG_POSTS = [
       "author": "Irakli Tegadze, LBP Law Office",
       "card": "/img/blog/03-company-forms-es.png",
       "hero": "/img/blog/03-company-forms-es.png"
+    },
+    "zh": {
+      "title": "格鲁吉亚公司的主要组织形式",
+      "subtitle": "有限责任公司、个体经营者还是股份公司——应该如何选择？",
+      "excerpt": "有限责任公司、个体经营者还是股份公司——一张对比表看清责任、税收与治理结构的差异。",
+      "author": "Irakli Tegadze, LBP Law Office",
+      "card": "/img/blog/03-company-forms-zh.png",
+      "hero": "/img/blog/03-company-forms-zh.png"
     }
   },
   {
@@ -2241,6 +2585,14 @@ window.BLOG_POSTS = [
       "author": "Tamar Mazanashvili, asociada en LBP Law Office",
       "card": "/img/blog/04-arbitral-award-es.png",
       "hero": "/img/blog/04-arbitral-award-es.png"
+    },
+    "zh": {
+      "title": "仲裁裁决的承认与执行",
+      "subtitle": "五条实用建议",
+      "excerpt": "关于国家规费、授权委托书、协议原件及翻译的五条实用建议。",
+      "author": "Tamar Mazanashvili，LBP Law Office 律师",
+      "card": "/img/blog/04-arbitral-award-zh.png",
+      "hero": "/img/blog/04-arbitral-award-zh.png"
     }
   },
   {
@@ -2285,6 +2637,14 @@ window.BLOG_POSTS = [
       "author": "Tamar Mazanashvili, asociada en LBP Law Office",
       "card": "/img/blog/05-due-diligence-es.png",
       "hero": "/img/blog/05-due-diligence-es.png"
+    },
+    "zh": {
+      "title": "如何核查格鲁吉亚公司是否可靠",
+      "subtitle": "分步尽职调查指南",
+      "excerpt": "分步尽职调查：注册信息、股权结构、财务状况、诉讼记录。",
+      "author": "Tamar Mazanashvili，LBP Law Office 律师",
+      "card": "/img/blog/05-due-diligence-zh.png",
+      "hero": "/img/blog/05-due-diligence-zh.png"
     }
   },
   {
@@ -2329,6 +2689,14 @@ window.BLOG_POSTS = [
       "author": "Tamar Mazanashvili, asociada en LBP Law Office",
       "card": "/img/blog/06-debt-recovery-es.png",
       "hero": "/img/blog/06-debt-recovery-es.png"
+    },
+    "zh": {
+      "title": "债务追收与企业贷款",
+      "subtitle": "外国企业实务指南",
+      "excerpt": "面向外国企业的实务指南：如何在格鲁吉亚追收债务并获得融资。",
+      "author": "Tamar Mazanashvili，LBP Law Office 律师",
+      "card": "/img/blog/06-debt-recovery-zh.png",
+      "hero": "/img/blog/06-debt-recovery-zh.png"
     }
   },
   {
@@ -2373,6 +2741,14 @@ window.BLOG_POSTS = [
       "author": "Keta Medulashvili, asistente jurídica en LBP",
       "card": "/img/blog/07-internal-rules-es.png",
       "hero": "/img/blog/07-internal-rules-es.png"
+    },
+    "zh": {
+      "title": "内部劳动规章",
+      "subtitle": "为什么每家企业都需要它",
+      "excerpt": "为什么对于在格鲁吉亚雇用员工的每一家企业而言，内部劳动规章都必不可少。",
+      "author": "Keta Medulashvili，LBP 法律助理",
+      "card": "/img/blog/07-internal-rules-zh.png",
+      "hero": "/img/blog/07-internal-rules-zh.png"
     }
   },
   {
@@ -2417,6 +2793,14 @@ window.BLOG_POSTS = [
       "author": "Mariam Zautashvili, asociada principal en LBP",
       "card": "/img/blog/08-virtual-assets-es.png",
       "hero": "/img/blog/08-virtual-assets-es.png"
+    },
+    "zh": {
+      "title": "格鲁吉亚的虚拟资产",
+      "subtitle": "监管与新的实务挑战",
+      "excerpt": "格鲁吉亚法律框架下加密货币服务提供商的监管、许可及实务挑战。",
+      "author": "Mariam Zautashvili，LBP 资深律师",
+      "card": "/img/blog/08-virtual-assets-zh.png",
+      "hero": "/img/blog/08-virtual-assets-zh.png"
     }
   }
 ];

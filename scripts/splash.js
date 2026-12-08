@@ -29,6 +29,6 @@
         if (splash.parentNode) splash.parentNode.removeChild(splash);
         document.documentElement.removeAttribute("data-splash");
       }, 400);
-    }, 4000);
+    }, 2000);
   });
 })();

@@ -148,11 +148,13 @@
     var items = LANGS.map(function (l) {
       return '<li><button type="button" role="option" data-lang="' + l.code + '"' +
         (l.code === lang ? ' class="active" aria-selected="true"' : ' aria-selected="false"') +
-        ' lang="' + l.code + '"><span class="lang-item-code">' + l.label + '</span><span>' + l.name + '</span></button></li>';
+        ' lang="' + l.code + '"><span class="lang-item-code">' + l.label + '</span><span class="lang-item-name">' + l.name + '</span>' +
+        (l.code === lang ? '<span class="lang-item-check" aria-hidden="true"></span>' : '') + '</button></li>';
     }).join('');
     return (
       '<div class="lang-switch" id="' + id + '">' +
         '<button type="button" class="lang-switch-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language: ' + cur.name + '">' +
+          '<svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>' +
           '<span class="lang-code">' + cur.label + '</span><span class="lang-caret" aria-hidden="true"></span>' +
         '</button>' +
         '<ul class="lang-switch-menu" role="listbox">' + items + '</ul>' +
