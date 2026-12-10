@@ -116,6 +116,50 @@ window.BLOG_CATEGORIES = [
 
 window.BLOG_POSTS = [
   {
+    "slug": "ConstructionProductsRegulation",
+    "date": "2026-12-10",
+    "cat": "permits",
+    "card": "/img/blog/41-construction-products-banner.jpg",
+    "hero": "/img/blog/41-construction-products-banner.jpg",
+    "read": 7,
+    "ka": {
+      "title": "სამშენებლო პროდუქტების ტექნიკური რეგლამენტი",
+      "subtitle": "რა იცვლება 15 დეკემბრიდან",
+      "excerpt": "15 დეკემბრიდან სამშენებლო პროდუქტების ტექნიკური რეგლამენტი სრული ძალით გავრცელდება პროდუქტების კიდევ ერთ დიდ ჯგუფზე: იატაკის მოსაპირკეთებელ და მოსაჭიმ მასალებზე, მინის პროდუქტებზე, სანიტარიულ…",
+      "author": ""
+    },
+    "en": {
+      "title": "Technical Regulation on Construction Products",
+      "subtitle": "What Changes from December 15",
+      "excerpt": "From December 15, the Technical Regulation on Construction Products will apply in full to another large group of products: floor covering and screed materials, glass products, sanitary ware…",
+      "author": ""
+    },
+    "ru": {
+      "title": "Технический регламент по строительным продуктам",
+      "subtitle": "Что меняется с 15 декабря",
+      "excerpt": "С 15 декабря технический регламент по строительным продуктам будет действовать в полную силу ещё в отношении одной большой группы продуктов: материалов для покрытия и стяжки полов, стеклянных…",
+      "author": ""
+    },
+    "de": {
+      "title": "Technisches Reglement über Bauprodukte",
+      "subtitle": "Was sich ab dem 15. Dezember ändert",
+      "excerpt": "Ab dem 15. Dezember gilt das Technische Reglement über Bauprodukte in vollem Umfang für eine weitere große Produktgruppe: Bodenbelags- und Estrichmaterialien, Glaserzeugnisse, Sanitärkeramik…",
+      "author": ""
+    },
+    "es": {
+      "title": "Reglamento Técnico sobre Productos de Construcción",
+      "subtitle": "Qué cambia a partir del 15 de diciembre",
+      "excerpt": "A partir del 15 de diciembre, el Reglamento Técnico sobre Productos de Construcción se aplicará plenamente a otro amplio grupo de productos: suelos, vidrio, sanitarios, selladores, puertas y ventanas…",
+      "author": ""
+    },
+    "zh": {
+      "title": "建筑产品技术法规",
+      "subtitle": "12月15日起有哪些变化",
+      "excerpt": "自12月15日起，《建筑产品技术法规》将全面适用于又一大类产品：地面铺装与找平材料、玻璃制品、卫生洁具、密封胶、门窗及其配件，以及建筑胶粘剂。",
+      "author": ""
+    }
+  },
+  {
     "slug": "CustomsViolations",
     "date": "2026-11-27",
     "cat": "tax",
